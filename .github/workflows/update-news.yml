@@ -2,12 +2,8 @@ name: Update CyberWeer News
 
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
-
-concurrency:
-  group: cyberweer-feed-update
-  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -20,9 +16,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/fetch_news.py
-      - run: |
-          git config user.name "CyberWeer Bot"
-          git config user.email "bot@cyberweer.github.io"
-          git add -f data/news.json data/videos.json
-          git diff --staged --quiet || (git commit -m "chore: update news & videos feed" && git push)
+      - name: Fetch news and videos
+        run: python scripts/fetch_news.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json data/videos.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update news and videos"
+            git push
+          else
+            echo "No changes to commit"
+          fi
