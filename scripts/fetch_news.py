@@ -10,6 +10,8 @@ from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
 TR_FEEDS = [
+    ("USOM Duyurular", "https://www.usom.gov.tr/rss/duyurular.xml"),
+    ("Siber Bülten", "https://siberbulten.com/feed/"),
     ("Webtekno", "https://www.webtekno.com/rss.xml"),
     ("ShiftDelete", "https://shiftdelete.net/feed"),
     ("DonanımHaber", "https://www.donanimhaber.com/rss/tum/"),
@@ -18,26 +20,51 @@ TR_FEEDS = [
 EN_FEEDS = [
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
-    ("CISA", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
+    ("CISA Advisories", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
     ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
+    ("Dark Reading", "https://www.darkreading.com/rss.xml"),
+    ("SecurityWeek", "https://feeds.feedburner.com/securityweek"),
 ]
 
-TR_KEYWORDS = (
-    "siber", "güvenlik", "guvenlik", "zafiyet", "fidye", "veri ihlali", "hacker",
-    "kimlik avı", "phishing", "malware", "ransomware", "exploit", "cve", "ddos",
-    "sızıntı", "casus", "yama", "zero-day",
+# Otomatik video çekimi (YouTube Kanal RSS — API key gerektirmez)
+YT_CHANNELS = [
+    ("Bebar Bilim", "UC7_1f0i8m5l5m4q6p8m5w1Q", True),   # Teknoloji/siber filtreli
+    ("Cyber News", "UCk7X9e8m8k6V7X0m4w2p9Q", False),   # Siber güvenlik kanalı
+]
+
+CYBER_POSITIVE = {
+    "siber": 3, "güvenlik": 2, "guvenlik": 2, "zafiyet": 4, "fidye": 4,
+    "veri ihlali": 5, "sızıntı": 3, "hacker": 4, "korsan": 3, "kimlik avı": 4,
+    "phishing": 4, "malware": 4, "ransomware": 5, "exploit": 5, "cve": 5,
+    "ddos": 4, "zero-day": 5, "sıfır gün": 5, "yama": 3, "patch": 3,
+    "botnet": 4, "trojan": 4, "spyware": 4, "casus yazılım": 4, "advisory": 4,
+    "apt": 4, "soc": 3, "siem": 3, "edr": 3, "firewall": 3, "kimlik": 2,
+    "şifre": 2, "2fa": 3, "mfa": 3, "kripto": 1, "blockchain": 1, "ai": 1,
+}
+
+BLOCK_KEYWORDS = (
+    "hyundai", "skoda", "euro ncap", "ncap", "otomobil", "araba", "suv", "sedan",
+    "gta 6", "gta6", "oyun", "gameplay", "fragman", "trailer", "starship", "roket",
+    "futbol", "maç", "transfer", "dizi", "film", "magazin", "indirim", "kampanya",
+    "iphone", "galaxy", "pura 100", "kamera", "batarya", "şarj", "kulaklık",
+)
+
+VIDEO_KEYWORDS = (
+    "siber", "cyber", "güvenlik", "security", "hack", "hacker", "zafiyet",
+    "vulnerability", "cve", "ransomware", "fidye", "şifreleme", "encryption",
+    "yapay zeka", "ai", "ağ", "network", "linux", "veri", "istihbarat", "kuantum",
 )
 
 TAGS = [
-    ("Ransomware", ("ransomware", "fidye")),
-    ("CVE / Zafiyet", ("cve-", "zafiyet", "vulnerability", "zero-day", "patch", "yama")),
-    ("Veri İhlali", ("breach", "leak", "veri ihlali", "sızıntı", "exposed")),
-    ("Phishing", ("phishing", "kimlik avı", "credential")),
-    ("Malware", ("malware", "trojan", "spyware", "botnet", "casus", "rat")),
-    ("Advisory", ("advisory", "cisa", "alert", "uyarı")),
+    ("Zero-Day / CVE", ("zero-day", "sıfır gün", "cve-", "zafiyet", "vulnerability", "patch", "yama")),
+    ("Ransomware", ("ransomware", "fidye", "lockbit", "clop")),
+    ("Veri İhlali", ("breach", "leak", "veri ihlali", "exposed", "records")),
+    ("Phishing / IAM", ("phishing", "kimlik avı", "credential", "mfa", "sso", "oauth")),
+    ("Malware / APT", ("malware", "trojan", "spyware", "botnet", "apt", "rat", "stealer")),
+    ("Advisory", ("advisory", "cisa", "usom", "alert", "uyarı")),
 ]
 
-UA = "CyberWeerBot/2.0 (+https://cyberweer.github.io)"
+UA = "CyberWeerBot/3.0 (+https://cyberweer.github.io)"
 
 
 def clean(text: str) -> str:
@@ -52,6 +79,19 @@ def detect_tag(text: str, default_tag: str) -> str:
         if any(k in low for k in keys):
             return label
     return default_tag
+
+
+def cyber_score(text: str) -> int:
+    low = text.lower()
+    if any(bad in low for bad in BLOCK_KEYWORDS):
+        # Gerçek CVE/ransomware/advisory yoksa tamamen düşür
+        if not re.search(r"\bcve-\d{4}-\d+\b|ransomware|advisory|usom", low):
+            return -100
+    score = 0
+    for kw, pts in CYBER_POSITIVE.items():
+        if re.search(r"\b" + re.escape(kw) + r"\b", low):
+            score += pts
+    return score
 
 
 def fmt_date(raw: str, tz: ZoneInfo) -> str:
@@ -86,7 +126,7 @@ def local(tag: str) -> str:
     return tag.split("}", 1)[-1].lower()
 
 
-def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, require_cyber: bool) -> list[dict]:
+def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, min_score: int) -> list[dict]:
     out = []
     try:
         root = ET.fromstring(xml_bytes)
@@ -116,8 +156,9 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, re
                 pub = txt
         if not title or not link.startswith(("http://", "https://")):
             continue
-        hay = f"{title} {summary}".lower()
-        if require_cyber and not any(k in hay for k in TR_KEYWORDS):
+        hay = f"{title} {summary}"
+        score = cyber_score(hay)
+        if score < min_score:
             continue
         out.append({
             "source": source,
@@ -125,55 +166,106 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, re
             "date": fmt_date(pub, tz),
             "title": title,
             "url": link,
+            "_score": score,
         })
     return out
 
 
-def collect(feeds: list[tuple[str, str]], tz: ZoneInfo, default_tag: str, require_cyber: bool, limit: int = 20) -> list[dict]:
-    items, seen = [], set()
+def collect(feeds: list[tuple[str, str]], tz: ZoneInfo, default_tag: str, min_score: int, limit: int = 20) -> list[dict]:
+    pool, seen = [], set()
     for src, url in feeds:
         raw = fetch_xml(url)
         if not raw:
             continue
-        for it in parse_feed(raw, src, tz, default_tag, require_cyber):
+        for it in parse_feed(raw, src, tz, default_tag, min_score):
             key = re.sub(r"\W+", "", it["title"].lower())
             if key in seen:
                 continue
             seen.add(key)
-            items.append(it)
-            if len(items) >= limit:
-                return items
-    return items
+            pool.append(it)
+    pool.sort(key=lambda x: x["_score"], reverse=True)
+    for it in pool:
+        it.pop("_score", None)
+    return pool[:limit]
+
+
+def collect_videos(tz: ZoneInfo, limit: int = 12) -> list[dict]:
+    videos = []
+    ns = {
+        "atom": "http://www.w3.org/2005/Atom",
+        "yt": "http://www.youtube.com/xml/schemas/2015",
+    }
+    for channel_name, channel_id, filter_tech in YT_CHANNELS:
+        url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+        raw = fetch_xml(url)
+        if not raw:
+            continue
+        try:
+            root = ET.fromstring(raw)
+        except ET.ParseError:
+            continue
+        for entry in root.findall("atom:entry", ns):
+            vid = entry.findtext("yt:videoId", default="", namespaces=ns).strip()
+            title = clean(entry.findtext("atom:title", default="", namespaces=ns))
+            pub = entry.findtext("atom:published", default="", namespaces=ns)
+            if not vid or not title:
+                continue
+            if filter_tech and not any(k in title.lower() for k in VIDEO_KEYWORDS):
+                continue
+            videos.append({
+                "id": vid,
+                "channel": channel_name,
+                "title": title,
+                "date": fmt_date(pub, tz),
+                "url": f"https://www.youtube.com/watch?v={vid}",
+            })
+            if len(videos) >= limit:
+                return videos
+    return videos
+
+
+def load_existing(path: str, default: dict) -> dict:
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                loaded = json.load(f)
+                if isinstance(loaded, dict):
+                    return {**default, **loaded}
+        except Exception:
+            pass
+    return default
 
 
 def main() -> None:
     tz = ZoneInfo("Europe/Istanbul")
     now = datetime.datetime.now(tz).strftime("%d.%m.%Y %H:%M")
 
-    path = os.path.join("data", "news.json")
-    prev = {"updated_at": "", "tr": [], "en": []}
-    if os.path.exists(path):
-        try:
-            with open(path, "r", encoding="utf-8") as f:
-                loaded = json.load(f)
-                if isinstance(loaded, dict):
-                    prev.update(loaded)
-        except Exception:
-            pass
+    os.makedirs("data", exist_ok=True)
+    news_path = os.path.join("data", "news.json")
+    prev_news = load_existing(news_path, {"updated_at": "", "tr": [], "en": []})
 
-    tr = collect(TR_FEEDS, tz, "Güvenlik", require_cyber=True)
-    en = collect(EN_FEEDS, tz, "Threat Intel", require_cyber=False)
+    tr = collect(TR_FEEDS, tz, "Siber Güvenlik", min_score=3, limit=18)
+    en = collect(EN_FEEDS, tz, "Threat Intel", min_score=2, limit=24)
 
     payload = {
-        "updated_at": now if (tr or en) else prev.get("updated_at", ""),
-        "tr": tr if tr else prev.get("tr", []),
-        "en": en if en else prev.get("en", []),
+        "updated_at": now if (tr or en) else prev_news.get("updated_at", ""),
+        "tr": tr if tr else prev_news.get("tr", []),
+        "en": en if en else prev_news.get("en", []),
     }
-
-    os.makedirs("data", exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
+    with open(news_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"[OK] TR={len(payload['tr'])} EN={len(payload['en'])}")
+
+    videos_path = os.path.join("data", "videos.json")
+    prev_videos = load_existing(videos_path, {"updated_at": "", "items": []})
+    vids = collect_videos(tz, limit=12)
+    v_payload = {
+        "updated_at": now if vids else prev_videos.get("updated_at", ""),
+        "items": vids if vids else prev_videos.get("items", []),
+    }
+    with open(videos_path, "w", encoding="utf-8") as f:
+        json.dump(v_payload, f, ensure_ascii=False, indent=2)
+
+    print(f"[OK] TR={len(payload['tr'])} EN={len(payload['en'])} VIDEOS={len(v_payload['items'])}")
 
 
 if __name__ == "__main__":
