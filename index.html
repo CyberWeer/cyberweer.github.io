@@ -34,92 +34,43 @@
     }
 
     .side-rail {
-      position: fixed;
-      top: 0;
-      bottom: 0;
-      width: var(--rail-w);
-      z-index: 3;
-      pointer-events: none;
-      overflow: hidden;
-      background: #120b07;
-      box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.65);
+      position: fixed; top: 0; bottom: 0; width: var(--rail-w);
+      z-index: 3; pointer-events: none; overflow: hidden;
+      background: #120b07; box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.65);
     }
-    .side-rail img {
-      position: absolute;
-      top: 0;
-      height: 100%;
-      width: auto;
-      max-width: none;
-      object-fit: cover;
-      filter: contrast(1.06) saturate(1.08);
-    }
+    .side-rail img { position: absolute; top: 0; height: 100%; width: auto; max-width: none; object-fit: cover; filter: contrast(1.06) saturate(1.08); }
     .side-rail.left { left: 0; border-right: 1px solid var(--rule-strong); }
     .side-rail.left img { left: 0; }
     .side-rail.right { right: 0; border-left: 1px solid var(--rule-strong); }
     .side-rail.right img { right: 0; }
 
-    .stage {
-      position: relative;
-      z-index: 1;
-      margin-left: var(--rail-w);
-      margin-right: var(--rail-w);
-      padding: 20px 28px 68px;
-    }
+    .stage { position: relative; z-index: 1; margin-left: var(--rail-w); margin-right: var(--rail-w); padding: 20px 28px 68px; }
     .container { max-width: 1120px; margin: 0 auto; }
 
     .masthead {
-      position: sticky;
-      top: 10px;
-      z-index: 10;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 12px 18px;
-      border-radius: 12px;
-      background: rgba(14, 10, 7, 0.88);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--rule);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-      flex-wrap: wrap;
+      position: sticky; top: 10px; z-index: 10;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 12px 18px; border-radius: 12px;
+      background: rgba(14, 10, 7, 0.88); backdrop-filter: blur(12px);
+      border: 1px solid var(--rule); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45); flex-wrap: wrap;
     }
     .brand { display: flex; align-items: center; gap: 12px; cursor: pointer; }
-    .brand img {
-      width: 40px; height: 40px; border-radius: 8px; object-fit: cover;
-      border: 1px solid var(--rule-strong);
-    }
-    .brand-title {
-      font-family: "Newsreader", Georgia, serif;
-      font-size: 27px; font-weight: 700; letter-spacing: -0.02em;
-      color: var(--copper-bright); line-height: 1;
-    }
+    .brand img { width: 40px; height: 40px; border-radius: 8px; object-fit: cover; border: 1px solid var(--rule-strong); }
+    .brand-title { font-family: "Newsreader", Georgia, serif; font-size: 27px; font-weight: 700; letter-spacing: -0.02em; color: var(--copper-bright); line-height: 1; }
 
     .nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
     .nav button, .lang-btn, .page-btn {
-      background: transparent;
-      border: 1px solid transparent;
-      color: var(--muted);
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 13.5px;
-      font-weight: 600;
-      padding: 8px 13px;
-      border-radius: 8px;
-      cursor: pointer;
-      transition: all 0.18s ease;
+      background: transparent; border: 1px solid transparent; color: var(--muted);
+      font-family: "Space Grotesk", sans-serif; font-size: 13.5px; font-weight: 600;
+      padding: 8px 13px; border-radius: 8px; cursor: pointer; transition: all 0.18s ease;
     }
-    .nav button:hover, .lang-btn:hover, .page-btn:hover {
-      color: var(--ink);
-      background: rgba(213, 151, 92, 0.1);
-      border-color: var(--rule);
-    }
+    .nav button:hover, .lang-btn:hover, .page-btn:hover { color: var(--ink); background: rgba(213, 151, 92, 0.1); border-color: var(--rule); }
     .nav button.active, .lang-btn.active, .page-btn.active {
-      color: #140c07;
-      background: linear-gradient(135deg, var(--copper-bright), var(--copper));
+      color: #140c07; background: linear-gradient(135deg, var(--copper-bright), var(--copper));
       box-shadow: 0 4px 16px rgba(213, 151, 92, 0.28);
     }
     .page-btn { border-color: var(--rule); padding: 6px 12px; font-size: 12.5px; }
     .page-btn:disabled { opacity: 0.35; cursor: not-allowed; }
-
     .lang-switch { display: inline-flex; gap: 6px; padding: 4px; border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); }
 
     .subnav {
@@ -131,111 +82,54 @@
 
     .page { display: none; animation: fadeUp 0.24s ease; }
     .page.active { display: block; }
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 
-    .section-banner {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 16px; margin-bottom: 22px; flex-wrap: wrap;
-    }
-    .section-banner h1 {
-      font-family: "Newsreader", Georgia, serif;
-      font-size: clamp(30px, 3.8vw, 42px);
-      font-weight: 700; letter-spacing: -0.02em;
-    }
+    .section-banner { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; }
+    .section-banner h1 { font-family: "Newsreader", Georgia, serif; font-size: clamp(30px, 3.8vw, 42px); font-weight: 700; letter-spacing: -0.02em; }
 
-    .search {
-      background: var(--paper); border: 1px solid var(--rule);
-      color: var(--ink); padding: 9px 14px; border-radius: 8px;
-      font-size: 13.5px; width: 260px; outline: none;
-    }
+    .search { background: var(--paper); border: 1px solid var(--rule); color: var(--ink); padding: 9px 14px; border-radius: 8px; font-size: 13.5px; width: 260px; outline: none; }
     .search:focus { border-color: var(--copper-bright); box-shadow: 0 0 0 3px rgba(213, 151, 92, 0.16); }
 
-    .editorial-grid {
-      display: grid; grid-template-columns: minmax(0, 1fr) 308px;
-      gap: 32px; align-items: start;
-    }
-
+    .editorial-grid { display: grid; grid-template-columns: minmax(0, 1fr) 308px; gap: 32px; align-items: start; }
     .story-row {
-      display: grid; grid-template-columns: 108px minmax(0, 1fr);
-      gap: 18px; padding: 18px 16px; margin-bottom: 6px;
-      border-radius: 10px; border: 1px solid transparent; border-bottom-color: var(--rule);
+      display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 18px;
+      padding: 18px 16px; margin-bottom: 6px; border-radius: 10px;
+      border: 1px solid transparent; border-bottom-color: var(--rule);
       text-decoration: none; color: inherit; transition: all 0.18s ease;
     }
     .story-row:hover { background: var(--paper-2); border-color: var(--rule-strong); transform: translateX(4px); }
     .story-date { font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding-top: 4px; }
-    .story-tag {
-      display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 0.03em;
-      color: var(--copper-bright); background: rgba(213, 151, 92, 0.13);
-      padding: 2px 8px; border-radius: 4px; margin-bottom: 7px;
-    }
+    .story-tag { display: inline-block; font-size: 11px; font-weight: 600; color: var(--copper-bright); background: rgba(213, 151, 92, 0.13); padding: 2px 8px; border-radius: 4px; margin-bottom: 7px; }
     .story-title { font-family: "Newsreader", Georgia, serif; font-size: 21px; font-weight: 700; line-height: 1.28; margin-bottom: 6px; }
     .story-row:hover .story-title { color: var(--copper-bright); }
     .story-meta { font-size: 12px; color: var(--muted); }
 
-    .sidebar {
-      background: var(--paper); border: 1px solid var(--rule);
-      border-radius: 12px; padding: 18px 20px; position: sticky; top: 86px;
-    }
-    .sidebar h2 {
-      font-family: "Space Grotesk", sans-serif; font-size: 15px;
-      padding-bottom: 10px; border-bottom: 2px solid var(--copper); margin-bottom: 12px;
-    }
-    .ranked-item {
-      display: grid; grid-template-columns: 24px minmax(0, 1fr);
-      gap: 10px; padding: 12px 6px; border-radius: 8px;
-      border-bottom: 1px solid var(--rule); text-decoration: none; color: inherit;
-    }
+    .sidebar { background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 20px; position: sticky; top: 86px; }
+    .sidebar h2 { font-family: "Space Grotesk", sans-serif; font-size: 15px; padding-bottom: 10px; border-bottom: 2px solid var(--copper); margin-bottom: 12px; }
+    .ranked-item { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px; padding: 12px 6px; border-radius: 8px; border-bottom: 1px solid var(--rule); text-decoration: none; color: inherit; }
     .ranked-item:last-child { border-bottom: 0; }
     .ranked-item:hover { background: var(--paper-2); }
     .ranked-num { font-family: "Newsreader", Georgia, serif; font-size: 20px; font-weight: 700; color: var(--copper); }
     .ranked-title { font-family: "Newsreader", Georgia, serif; font-size: 15px; line-height: 1.3; }
 
-    .pagination {
-      display: flex; align-items: center; justify-content: center;
-      gap: 8px; margin-top: 22px; flex-wrap: wrap;
-    }
-
-    .videos {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 18px;
-    }
-    .video-card, .channel-card {
-      background: var(--paper); border: 1px solid var(--rule);
-      border-radius: 12px; overflow: hidden; transition: all 0.2s ease;
-    }
+    .pagination { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 22px; flex-wrap: wrap; }
+    .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
+    .video-card, .channel-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; transition: all 0.2s ease; }
     .video-card:hover, .channel-card:hover { transform: translateY(-3px); border-color: var(--rule-strong); }
     .video-card iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
     .video-body { padding: 12px 14px; }
     .video-meta { font-size: 11.5px; color: var(--copper); margin-bottom: 4px; }
     .video-title { font-family: "Newsreader", Georgia, serif; font-size: 17px; }
 
-    .channels-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 16px;
-    }
+    .channels-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
     .channel-card { padding: 18px 20px; text-decoration: none; color: inherit; display: block; }
     .channel-card h3 { font-family: "Newsreader", Georgia, serif; font-size: 22px; color: var(--copper-bright); margin-bottom: 6px; }
     .channel-card p { font-size: 13.5px; color: var(--muted); line-height: 1.55; margin-bottom: 10px; }
-    .channel-group-title {
-      font-family: "Space Grotesk", sans-serif; font-size: 14px; text-transform: uppercase;
-      letter-spacing: 0.08em; color: var(--copper); margin: 22px 0 12px;
-      padding-bottom: 6px; border-bottom: 1px solid var(--rule);
-    }
 
-    .prose {
-      max-width: 720px; background: var(--paper); border: 1px solid var(--rule);
-      border-radius: 12px; padding: 24px; color: var(--muted); line-height: 1.7;
-    }
+    .prose { max-width: 720px; background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 24px; color: var(--muted); line-height: 1.7; }
     .empty { padding: 28px; border: 1px dashed var(--rule); border-radius: 10px; color: var(--muted); text-align: center; }
 
-    footer {
-      margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule);
-      display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted);
-      flex-wrap: wrap; gap: 12px;
-    }
+    footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); flex-wrap: wrap; gap: 12px; }
 
     @media (max-width: 1220px) { :root { --rail-w: 110px; } }
     @media (max-width: 920px) {
@@ -272,8 +166,8 @@
       </header>
 
       <div class="subnav">
-        <span>İstihbarat &rsaquo; <strong>Siber Güvenlik</strong></span>
-        <span>TR: <strong id="c-tr">0</strong> &nbsp;|&nbsp; Global: <strong id="c-en">0</strong> &nbsp;|&nbsp; Güncelleme: <strong id="c-upd">—</strong></span>
+        <span id="subnav-crumb">İstihbarat &rsaquo; <strong>Siber Güvenlik</strong></span>
+        <span id="subnav-meta">—</span>
       </div>
 
       <main id="page-home" class="page active">
@@ -337,17 +231,20 @@
       </section>
 
       <section id="page-channels" class="page">
-        <div class="section-banner"><h1>Rehber Kanallar</h1></div>
-        <div class="channel-group-title">Türkçe Kanallar</div>
-        <div id="channels-tr" class="channels-grid"></div>
-        <div class="channel-group-title">Global (İngilizce) Kanallar</div>
-        <div id="channels-en" class="channels-grid"></div>
+        <div class="section-banner">
+          <h1>Rehber Kanallar</h1>
+          <div class="lang-switch">
+            <button id="cbtn-tr" class="lang-btn active" onclick="setChannelLang('tr')">Türkçe</button>
+            <button id="cbtn-en" class="lang-btn" onclick="setChannelLang('en')">Global</button>
+          </div>
+        </div>
+        <div id="channels-grid" class="channels-grid"></div>
       </section>
 
       <section id="page-about" class="page">
         <div class="section-banner"><h1>Hakkında</h1></div>
         <div class="prose">
-          <p>CyberWeer; gürültü ve alakasız teknoloji haberlerini eleyerek yalnızca son 30 güne ait siber güvenlik, zafiyet, tehdit istihbaratı ve seçkin video/kanal arşivini tek ekranda sunar.</p>
+          <p>CyberWeer; son 30 güne ait siber güvenlik haberlerini, tehdit istihbaratını, seçkin video arşivini ve rehber kanalları tek merkezde toplar.</p>
         </div>
       </section>
 
@@ -362,11 +259,16 @@
     const PER_PAGE = 5;
     const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
 
-    let DATA = { updated_at: "", tr: [], en: [] };
-    let VIDEOS = { tr: [], en: [], items: [] };
-    let videoLang = "tr";
-    const pages = { home: 1, tr: 1, en: 1, videos: 1 };
-    const queries = { tr: "", en: "" };
+    const FALLBACK_VIDEOS = {
+      tr: [
+        { id: "Za7CbWkS9WM", lang: "tr", channel: "Bebar Bilim", title: "Kuantum Kıyameti: Kuantum Bilgisayar Bütün Şifreleri Kırdığında", date: "13.12 00:00", ts: 1797110400 },
+        { id: "Q3Q526CvRUg", lang: "tr", channel: "Bebar Bilim", title: "Bu Hafta Dünya Değişti - Kriptografi ve Yapay Zeka", date: "03.12 00:00", ts: 1796246400 },
+        { id: "F1QNk9lABwI", lang: "tr", channel: "siberköprü", title: "Şifre Kırma Sanatı | Kriptografi Nedir?", date: "06.07 00:00", ts: 1751750400 },
+      ],
+      en: [
+        { id: "inWWhr5tnEA", lang: "en", channel: "NetworkChuck", title: "What is Networking? | Network Fundamentals", date: "01.12 00:00", ts: 1796073600 },
+      ],
+    };
 
     const GUIDE_CHANNELS = {
       tr: [
@@ -380,154 +282,119 @@
         { name: "David Bombal", tag: "Etik Hackerlık", desc: "Siber güvenlik uzmanlarıyla röportajlar, ağ analizi ve pratik güvenlik rehberleri.", url: "https://www.youtube.com/channel/UCP7WmQ_U4GB3K51Od9QvM0w" },
         { name: "John Hammond", tag: "Malware & CTF", desc: "Zararlı yazılım analizi, CTF çözümleri ve güncel zafiyet incelemeleri.", url: "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw" },
         { name: "LiveOverflow", tag: "Reverse Engineering", desc: "Zafiyet analizi, tersine mühendislik ve derin teknik siber güvenlik içerikleri.", url: "https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w" },
+        { name: "InfoSec Institute", tag: "Sertifika & SOC", desc: "Kurumsal siber güvenlik, farkındalık ve kariyer eğitimleri.", url: "https://www.youtube.com/c/InfoSecInstitute" },
+        { name: "Security Onion", tag: "Threat Hunting", desc: "NSM, log yönetimi ve tehdit avcılığı pratikleri.", url: "https://www.youtube.com/channel/UCNBFTyYCdjT5hnm7uW25vGQ" },
+        { name: "The CyberWire", tag: "Günlük İstihbarat", desc: "Zafiyetler, fidye yazılımları ve küresel siber güvenlik bültenleri.", url: "https://www.youtube.com/c/Thecyberwire" },
       ],
     };
 
+    let currentPage = "home";
+    let DATA = { updated_at: "", tr: [], en: [] };
+    let VIDEOS = { updated_at: "", tr: [], en: [], items: [] };
+    let videoLang = "tr";
+    let channelLang = "tr";
+    const pages = { home: 1, tr: 1, en: 1, videos: 1 };
+    const queries = { tr: "", en: "" };
+
     function esc(s) {
-      return String(s || "").replace(/[&<>"']/g, m => ({
-        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-      }[m]));
+      return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
     }
     function safeUrl(u) {
-      try {
-        const p = new URL(u);
-        return (p.protocol === "https:" || p.protocol === "http:") ? p.href : "#";
-      } catch { return "#"; }
+      try { const p = new URL(u); return (p.protocol === "https:" || p.protocol === "http:") ? p.href : "#"; } catch { return "#"; }
     }
     function itemMs(item) {
       if (typeof item?.ts === "number" && Number.isFinite(item.ts)) return item.ts * 1000;
-      const raw = String(item?.date || "").trim();
-      const m = raw.match(/^(\d{2})\.(\d{2})(?:\.(\d{4}))?(?:\s+(\d{2}):(\d{2}))?$/);
+      const m = String(item?.date || "").trim().match(/^(\d{2})\.(\d{2})(?:\.(\d{4}))?(?:\s+(\d{2}):(\d{2}))?$/);
       if (!m) return 0;
       return new Date(Number(m[3] || new Date().getFullYear()), Number(m[2]) - 1, Number(m[1]), Number(m[4] || 0), Number(m[5] || 0)).getTime();
     }
     function freshSorted(list) {
       const cutoff = Date.now() - THIRTY_DAYS_MS;
-      return [...(list || [])]
-        .filter(it => {
-          const t = itemMs(it);
-          return t === 0 || t >= cutoff;
-        })
-        .sort((a, b) => itemMs(b) - itemMs(a));
+      return [...(list || [])].filter(it => { const t = itemMs(it); return t === 0 || t >= cutoff; }).sort((a, b) => itemMs(b) - itemMs(a));
+    }
+
+    function updateSubnav(trCount, enCount, vidCount) {
+      const upd = DATA.updated_at || VIDEOS.updated_at || "Bekleniyor";
+      const map = {
+        home: [`İstihbarat › <strong>Ana Akış</strong>`, `TR: <strong>${trCount}</strong> | Global: <strong>${enCount}</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
+        tr: [`İstihbarat › <strong>Türkiye</strong>`, `Kaynaklar: <strong>Mynet, USOM, Bülten, Google</strong> | Kayıt: <strong>${trCount}</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
+        en: [`Intel › <strong>Global</strong>`, `Feeds: <strong>17+ Sources</strong> | Items: <strong>${enCount}</strong> | Updated: <strong>${esc(upd)}</strong>`],
+        videos: [`Arşiv › <strong>Videolar (${videoLang.toUpperCase()})</strong>`, `Aktif Liste: <strong>${vidCount}</strong> | Pencere: <strong>30 Gün / 5'li Sayfa</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
+        channels: [`Rehber › <strong>Kanallar (${channelLang === "tr" ? "TR" : "Global"})</strong>`, `TR: <strong>${GUIDE_CHANNELS.tr.length}</strong> | Global: <strong>${GUIDE_CHANNELS.en.length}</strong> | Son Güncelleme: <strong>${esc(upd)}</strong>`],
+        about: [`Bilgi › <strong>Hakkında</strong>`, `Filtre: <strong>Son 30 Gün</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
+      };
+      const [crumb, meta] = map[currentPage] || map.home;
+      document.getElementById("subnav-crumb").innerHTML = crumb;
+      document.getElementById("subnav-meta").innerHTML = meta;
+      document.getElementById("foot-upd").textContent = `Son güncelleme: ${upd}`;
     }
 
     function rowHTML(item) {
-      return `
-        <a class="story-row" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">
-          <div class="story-date">${esc(item.date || "")}</div>
-          <div>
-            <div class="story-tag">${esc(item.tag || "Siber Güvenlik")} · ${esc(item.source || "")}</div>
-            <div class="story-title">${esc(item.title)}</div>
-            <div class="story-meta">Kaynağa git ↗</div>
-          </div>
-        </a>
-      `;
+      return `<a class="story-row" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer"><div class="story-date">${esc(item.date || "")}</div><div><div class="story-tag">${esc(item.tag || "Siber Güvenlik")} · ${esc(item.source || "")}</div><div class="story-title">${esc(item.title)}</div><div class="story-meta">Kaynağa git ↗</div></div></a>`;
     }
-
     function rankedHTML(list) {
       if (!list.length) return `<div class="empty">Kayıt yok.</div>`;
-      return list.slice(0, 6).map((item, i) => `
-        <a class="ranked-item" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">
-          <div class="ranked-num">${i + 1}</div>
-          <div>
-            <div class="story-tag" style="margin-bottom:3px;">${esc(item.tag || item.source || "")}</div>
-            <div class="ranked-title">${esc(item.title)}</div>
-          </div>
-        </a>
-      `).join("");
+      return list.slice(0, 6).map((item, i) => `<a class="ranked-item" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer"><div class="ranked-num">${i + 1}</div><div><div class="story-tag" style="margin-bottom:3px;">${esc(item.tag || item.source || "")}</div><div class="ranked-title">${esc(item.title)}</div></div></a>`).join("");
     }
-
     function renderPager(elId, key, totalItems) {
       const totalPages = Math.max(1, Math.ceil(totalItems / PER_PAGE));
       if (pages[key] > totalPages) pages[key] = totalPages;
       const cur = pages[key];
       const el = document.getElementById(elId);
       if (totalPages <= 1) { el.innerHTML = ""; return; }
-
       let html = `<button class="page-btn" ${cur <= 1 ? "disabled" : ""} onclick="changePage('${key}', ${cur - 1})">‹ Önceki</button>`;
       for (let i = 1; i <= totalPages; i++) {
-        if (i === 1 || i === totalPages || Math.abs(i - cur) <= 2) {
-          html += `<button class="page-btn ${i === cur ? "active" : ""}" onclick="changePage('${key}', ${i})">${i}</button>`;
-        } else if (Math.abs(i - cur) === 3) {
-          html += `<span style="color:var(--muted)">…</span>`;
-        }
+        if (i === 1 || i === totalPages || Math.abs(i - cur) <= 2) html += `<button class="page-btn ${i === cur ? "active" : ""}" onclick="changePage('${key}', ${i})">${i}</button>`;
+        else if (Math.abs(i - cur) === 3) html += `<span style="color:var(--muted)">…</span>`;
       }
       html += `<button class="page-btn" ${cur >= totalPages ? "disabled" : ""} onclick="changePage('${key}', ${cur + 1})">Sonraki ›</button>`;
       el.innerHTML = html;
     }
-
-    function changePage(key, p) {
-      pages[key] = p;
-      render();
-      scrollTo({ top: 0, behavior: "smooth" });
-    }
-
-    function setQuery(lang, q) {
-      queries[lang] = q.trim().toLowerCase();
-      pages[lang] = 1;
-      render();
-    }
-
+    function changePage(key, p) { pages[key] = p; render(); scrollTo({ top: 0, behavior: "smooth" }); }
+    function setQuery(lang, q) { queries[lang] = q.trim().toLowerCase(); pages[lang] = 1; render(); }
     function setVideoLang(lang) {
-      videoLang = lang;
-      pages.videos = 1;
+      videoLang = lang; pages.videos = 1;
       document.getElementById("vbtn-tr").classList.toggle("active", lang === "tr");
       document.getElementById("vbtn-en").classList.toggle("active", lang === "en");
-      renderVideos();
+      render();
+    }
+    function setChannelLang(lang) {
+      channelLang = lang;
+      document.getElementById("cbtn-tr").classList.toggle("active", lang === "tr");
+      document.getElementById("cbtn-en").classList.toggle("active", lang === "en");
+      render();
+    }
+
+    function getVideoList(lang) {
+      const fromJson = Array.isArray(VIDEOS[lang]) && VIDEOS[lang].length
+        ? VIDEOS[lang]
+        : (VIDEOS.items || []).filter(v => (v.lang || "tr") === lang);
+      const merged = [...(fromJson.length ? fromJson : FALLBACK_VIDEOS[lang] || [])];
+      return merged.sort((a, b) => itemMs(b) - itemMs(a));
     }
 
     function renderVideos() {
-      const source = Array.isArray(VIDEOS[videoLang]) && VIDEOS[videoLang].length
-        ? VIDEOS[videoLang]
-        : (VIDEOS.items || []).filter(v => (v.lang || "tr") === videoLang);
-      const list = [...source].sort((a, b) => itemMs(b) - itemMs(a));
+      const list = getVideoList(videoLang);
       const start = (pages.videos - 1) * PER_PAGE;
       const slice = list.slice(start, start + PER_PAGE);
-      const vg = document.getElementById("videos-grid");
-      vg.innerHTML = slice.length
-        ? slice.map(v => `
-            <article class="video-card">
-              <iframe src="https://www.youtube.com/embed/${encodeURIComponent(v.id)}" title="${esc(v.title)}" loading="lazy" allowfullscreen></iframe>
-              <div class="video-body">
-                <div class="video-meta">${esc(v.channel || "YouTube")} · ${esc(v.date || "")}</div>
-                <div class="video-title">${esc(v.title)}</div>
-              </div>
-            </article>
-          `).join("")
-        : `<div class="empty">Bu dilde henüz video yok. Workflow çalıştığında otomatik dolacak.</div>`;
+      document.getElementById("videos-grid").innerHTML = slice.length
+        ? slice.map(v => `<article class="video-card"><iframe src="https://www.youtube.com/embed/${encodeURIComponent(v.id)}" title="${esc(v.title)}" loading="lazy" allowfullscreen></iframe><div class="video-body"><div class="video-meta">${esc(v.channel || "YouTube")} · ${esc(v.date || "")}</div><div class="video-title">${esc(v.title)}</div></div></article>`).join("")
+        : `<div class="empty">Video bulunamadı.</div>`;
       renderPager("videos-pager", "videos", list.length);
+      return list.length;
     }
 
     function renderChannels() {
-      const card = c => `
-        <a class="channel-card" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer">
-          <div class="story-tag">${esc(c.tag)}</div>
-          <h3>${esc(c.name)}</h3>
-          <p>${esc(c.desc)}</p>
-          <div class="story-meta">Kanala git ↗</div>
-        </a>
-      `;
-      document.getElementById("channels-tr").innerHTML = GUIDE_CHANNELS.tr.map(card).join("");
-      document.getElementById("channels-en").innerHTML = GUIDE_CHANNELS.en.map(card).join("");
+      const list = GUIDE_CHANNELS[channelLang] || GUIDE_CHANNELS.tr;
+      document.getElementById("channels-grid").innerHTML = list.map(c => `<a class="channel-card" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer"><div class="story-tag">${esc(c.tag)}</div><h3>${esc(c.name)}</h3><p>${esc(c.desc)}</p><div class="story-meta">Kanala git ↗</div></a>`).join("");
     }
 
     function render() {
       const trAll = freshSorted(DATA.tr);
       const enAll = freshSorted(DATA.en);
       const combined = freshSorted([...trAll, ...enAll]);
-
-      const trFiltered = queries.tr
-        ? trAll.filter(i => [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(queries.tr)))
-        : trAll;
-      const enFiltered = queries.en
-        ? enAll.filter(i => [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(queries.en)))
-        : enAll;
-
-      document.getElementById("c-tr").textContent = trAll.length;
-      document.getElementById("c-en").textContent = enAll.length;
-      document.getElementById("c-upd").textContent = DATA.updated_at || "Bekleniyor";
-      document.getElementById("foot-upd").textContent = DATA.updated_at ? `Son güncelleme: ${DATA.updated_at}` : "";
-
+      const trFiltered = queries.tr ? trAll.filter(i => [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(queries.tr))) : trAll;
+      const enFiltered = queries.en ? enAll.filter(i => [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(queries.en))) : enAll;
       const sliceOf = (list, key) => list.slice((pages[key] - 1) * PER_PAGE, pages[key] * PER_PAGE);
 
       const hSlice = sliceOf(combined, "home");
@@ -545,38 +412,34 @@
       renderPager("en-pager", "en", enFiltered.length);
       document.getElementById("en-sidebar").innerHTML = rankedHTML(trAll);
 
-      renderVideos();
+      const vidCount = renderVideos();
       renderChannels();
+      updateSubnav(trAll.length, enAll.length, vidCount);
     }
 
     function go(page) {
+      currentPage = page;
       document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
       document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("active", b.dataset.nav === page));
       document.getElementById("page-" + page)?.classList.add("active");
       location.hash = page;
+      render();
       scrollTo({ top: 0, behavior: "smooth" });
     }
 
     async function init() {
       try {
-        const [nr, vr] = await Promise.all([
-          fetch("data/news.json", { cache: "no-store" }),
-          fetch("data/videos.json", { cache: "no-store" }),
-        ]);
-        if (nr.ok) {
-          const j = await nr.json();
-          if (j && typeof j === "object") DATA = j;
-        }
-        if (vr.ok) {
-          const vj = await vr.json();
-          if (vj && typeof vj === "object") VIDEOS = vj;
-        }
+        const [nr, vr] = await Promise.all([fetch("data/news.json", { cache: "no-store" }), fetch("data/videos.json", { cache: "no-store" })]);
+        if (nr.ok) { const j = await nr.json(); if (j && typeof j === "object") DATA = j; }
+        if (vr.ok) { const vj = await vr.json(); if (vj && typeof vj === "object") VIDEOS = vj; }
       } catch (_) {}
       render();
     }
 
     const h = location.hash.replace("#", "");
-    if (["home", "tr", "en", "videos", "channels", "about"].includes(h)) go(h);
+    if (["home", "tr", "en", "videos", "channels", "about"].includes(h)) currentPage = h;
+    document.querySelectorAll(".page").forEach(p => p.classList.toggle("active", p.id === "page-" + currentPage));
+    document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("active", b.dataset.nav === currentPage));
     init();
     setInterval(init, 5 * 60 * 1000);
   </script>
