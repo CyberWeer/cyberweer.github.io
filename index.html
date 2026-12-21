@@ -1,1 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberWeer — Canlı Siber Güvenlik Haberleri</title>
+  <style>
+    :root {
+      --bg: #0b0806;
+      --panel: #16100c;
+      --copper: #c68b59;
+      --copper-dim: #5a3b24;
+      --text: #f3ece6;
+      --muted: #b5a395;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top, #24160e 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr) 180px;
+      gap: 16px;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .rail {
+      background: linear-gradient(180deg, rgba(198,139,89,0.12), rgba(22,16,12,0.9));
+      border: 1px solid var(--copper-dim);
+      border-radius: 12px;
+      min-height: 75vh;
+      position: sticky;
+      top: 16px;
+      padding: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--panel);
+      border: 1px solid var(--copper-dim);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { width: 48px; height: 48px; border-radius: 10px; object-fit: cover; }
+    .tabs { display: flex; gap: 8px; }
+    button {
+      background: #221710;
+      color: var(--text);
+      border: 1px solid var(--copper-dim);
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button.active { background: var(--copper); color: #120b07; font-weight: 700; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--copper-dim);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .card h3 { color: var(--copper); margin-bottom: 8px; font-size: 16px; }
+    .card p { color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .yt { margin-top: 18px; background: var(--panel); border: 1px solid var(--copper-dim); border-radius: 12px; padding: 16px; }
+    .yt iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 10px; margin-top: 10px; }
+    @media (max-width: 980px) {
+      .layout { grid-template-columns: 1fr; }
+      .rail { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside class="rail">SOL PANEL<br/>THREAT FEED</aside>
+    <main>
+      <header>
+        <div class="brand">
+          <img src="assets/logo.png" alt="CyberWeer Logo" />
+          <div>
+            <strong>CyberWeer</strong>
+            <div style="font-size:12px;color:var(--muted)">Cybersecurity News &amp; Media</div>
+          </div>
+        </div>
+        <div class="tabs">
+          <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
+          <button id="btn-en" onclick="setLang('en')">English</button>
+        </div>
+      </header>
 
+      <section id="news" class="grid"></section>
+
+      <section class="yt">
+        <strong>Öne Çıkan YouTube Yayını</strong>
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+      </section>
+    </main>
+    <aside class="rail">SAĞ PANEL<br/>LIVE INTEL</aside>
+  </div>
+
+  <script>
+    const sampleData = {
+      tr: [
+        { title: "Canlı Akış Hazırlanıyor", desc: "RSS/API otomasyonu bağlandığında son Türkçe siber güvenlik haberleri burada listelenecek." }
+      ],
+      en: [
+        { title: "Live Feed Initializing", desc: "International cybersecurity headlines will appear here once the feed workflow runs." }
+      ]
+    };
+    let currentLang = "tr";
+    async function loadNews() {
+      let data = sampleData;
+      try {
+        const res = await fetch("data/news.json", { cache: "no-store" });
+        if (res.ok) data = await res.json();
+      } catch (_) {}
+      render(data);
+    }
+    function render(data) {
+      const box = document.getElementById("news");
+      const list = data[currentLang] || [];
+      box.innerHTML = list.map(item => `
+        <article class="card">
+          <h3>${item.title}</h3>
+          <p>${item.desc}</p>
+        </article>
+      `).join("");
+    }
+    function setLang(lang) {
+      currentLang = lang;
+      document.getElementById("btn-tr").classList.toggle("active", lang === "tr");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      loadNews();
+    }
+    loadNews();
+  </script>
+</body>
+</html>
