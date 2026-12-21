@@ -1,217 +1,247 @@
 {
-  "updated_at": "21.12.2026 20:49",
+  "updated_at": "21.12.2026 21:00",
   "tr": [
     {
       "source": "Siber Bülten",
       "tag": "Zero-Day / CVE",
-      "date": "25.11 16:26",
-      "title": "Zafiyet Günlüğü, 25 Kasım: 2008’den beri yetim bırakılmış ASP.NET kütüphanesi yamasız vuruluyor",
-      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-25-kasim-2008den-beri-yetim-birakilmis-asp-net-kutuphanesi-yamasiz-vuruluyor/"
+      "date": "21.12 18:20",
+      "ts": 1797866416,
+      "title": "21 Aralık Zafiyet Günlüğü",
+      "url": "https://siberbulten.com/teknik/aciklik/21-aralik-zafiyet-gunlugu/"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "11.12 19:04",
-      "title": "Zafiyet Günlüğü, 11 Aralık: Microsoft IIS’te ikinci açık da sömürüldü, F5 BIG-IP’deki kritik açık saldırılarda kullanıldı",
-      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-11-aralik-microsoft-iiste-ikinci-acik-da-somuruldu-f5-big-ipdeki-kritik-acik-saldirilarda-kullanildi/"
-    },
-    {
-      "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "13.12 10:09",
-      "title": "Fidye yazılım grubu Qilin, İstanbul merkezli lojistik şirketi BATI’yı kurban listesine koydu",
-      "url": "https://siberbulten.com/sektorel/trky/fidye-yazilim-grubu-qilin-istanbul-merkezli-lojistik-sirketi-batiyi-kurban-listesine-koydu/"
+      "tag": "Siber Güvenlik",
+      "date": "21.12 09:48",
+      "ts": 1797835734,
+      "title": "“Siber Güvenlik Kümelenmesi kapandı” iddiasıyla ilgili bilmeniz gereken 6 şey",
+      "url": "https://siberbulten.com/sektorel/trky/siber-guvenlik-kumelenmesi-kapandi-iddiasiyla-ilgili-bilmeniz-gereken-6-sey/"
     },
     {
       "source": "Siber Bülten",
       "tag": "Ransomware",
       "date": "21.12 09:43",
+      "ts": 1797835399,
       "title": "Ransomware grupları Türkiye’yi hedef almaya devam ediyor, iki şirket daha listede",
       "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "11.12 11:18",
-      "title": "Fidye yazılım grubu Türk havacılık şirketini kurban listesine koydu",
-      "url": "https://siberbulten.com/sektorel/trky/fidye-yazilim-grubu-turk-havacilik-sirketini-kurban-listesine-koydu/"
+      "tag": "Siber Güvenlik",
+      "date": "19.12 09:38",
+      "ts": 1797662280,
+      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
+      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "10.12 11:11",
-      "title": "Siber saldırı 5 liman kapattırdı!",
-      "url": "https://siberbulten.com/kritik-altyapi-guvenligi/siber-saldiri-5-liman-kapattirdi/"
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 16:20",
+      "ts": 1797600051,
+      "title": "Zafiyet Günlüğü, 18 Aralık: Cisco ASA’daki 10 puanlık açık sahada sömürülüyor, Barracuda ESG’de Kasım’dan bu yana üçüncü sömürü",
+      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Siber Güvenlik",
+      "date": "18.12 09:10",
+      "ts": 1797574210,
+      "title": "19 yaşındaki Efe Işık’ın projesi İngilizlerin radarında",
+      "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
     }
   ],
   "en": [
     {
-      "source": "CISA",
+      "source": "BleepingComputer",
+      "tag": "Phishing / IAM",
+      "date": "21.12 19:01",
+      "ts": 1797868881,
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Veri İhlali",
+      "date": "21.12 18:10",
+      "ts": 1797865841,
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+    },
+    {
+      "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "15.12 15:00",
-      "title": "Siemens Polarion",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+      "date": "21.12 13:40",
+      "ts": 1797849610,
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+    },
+    {
+      "source": "BleepingComputer",
+      "tag": "Zero-Day / CVE",
+      "date": "21.12 06:53",
+      "ts": 1797825234,
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    },
+    {
+      "source": "BleepingComputer",
+      "tag": "Veri İhlali",
+      "date": "20.12 18:26",
+      "ts": 1797780404,
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    },
+    {
+      "source": "SecurityWeek",
+      "tag": "Zero-Day / CVE",
+      "date": "20.12 14:00",
+      "ts": 1797764400,
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+    },
+    {
+      "source": "BleepingComputer",
+      "tag": "Malware / APT",
+      "date": "19.12 18:26",
+      "ts": 1797693992,
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "19.12 09:57",
+      "ts": 1797663424,
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Advisory",
+      "date": "19.12 09:49",
+      "ts": 1797662946,
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 21:38",
+      "ts": 1797619106,
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 20:44",
+      "ts": 1797615875,
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
     },
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "15.12 15:00",
-      "title": "Siemens Private Mendix Platform",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+      "date": "18.12 15:00",
+      "ts": 1797595200,
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     },
     {
-      "source": "CISA",
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "18.12 14:25",
+      "ts": 1797593119,
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+    },
+    {
+      "source": "BleepingComputer",
       "tag": "Zero-Day / CVE",
-      "date": "15.12 15:00",
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+      "date": "18.12 14:24",
+      "ts": 1797593088,
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 11:56",
+      "ts": 1797584168,
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     },
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
+      "ts": 1797508800,
       "title": "Lantronix Inc. EDS5000",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
     },
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "15.12 15:00",
-      "title": "Siemens SICAM FCM Configurator",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
     },
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "15.12 15:00",
-      "title": "Siemens SIMATIC S7-1500",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
     },
     {
-      "source": "The Hacker News",
-      "tag": "Advisory",
-      "date": "19.12 09:49",
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
-    },
-    {
-      "source": "The Hacker News",
+      "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "18.12 20:44",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
     },
     {
-      "source": "The Hacker News",
+      "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "18.12 11:56",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    },
-    {
-      "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "17.12 08:16",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-    },
-    {
-      "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "16.12 22:26",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-    },
-    {
-      "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "16.12 13:24",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
     },
     {
       "source": "Dark Reading",
-      "tag": "Zero-Day / CVE",
-      "date": "07.12 18:55",
-      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+      "tag": "Threat Intel",
+      "date": "17.12 01:23",
+      "ts": 1797459797,
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
     },
     {
       "source": "Dark Reading",
-      "tag": "Ransomware",
-      "date": "16.12 01:27",
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
-    },
-    {
-      "source": "Krebs on Security",
-      "tag": "Zero-Day / CVE",
-      "date": "09.12 03:42",
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
-    },
-    {
-      "source": "Krebs on Security",
-      "tag": "Zero-Day / CVE",
-      "date": "11.11 00:55",
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/"
-    },
-    {
-      "source": "Dark Reading",
-      "tag": "Zero-Day / CVE",
-      "date": "18.12 21:38",
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+      "tag": "Malware / APT",
+      "date": "16.12 23:38",
+      "ts": 1797453500,
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
     },
     {
       "source": "Dark Reading",
       "tag": "Phishing / IAM",
-      "date": "14.12 23:49",
-      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"
-    },
-    {
-      "source": "SecurityWeek",
-      "tag": "Zero-Day / CVE",
-      "date": "20.12 14:00",
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
-    },
-    {
-      "source": "BleepingComputer",
-      "tag": "Phishing / IAM",
-      "date": "21.12 19:01",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
-    },
-    {
-      "source": "BleepingComputer",
-      "tag": "Zero-Day / CVE",
-      "date": "18.12 14:24",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+      "date": "16.12 18:48",
+      "ts": 1797436135,
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover"
     },
     {
       "source": "Krebs on Security",
       "tag": "Zero-Day / CVE",
       "date": "16.12 06:00",
+      "ts": 1797390029,
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
-    },
-    {
-      "source": "Krebs on Security",
-      "tag": "Ransomware",
-      "date": "21.11 03:36",
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
-    },
-    {
-      "source": "Krebs on Security",
-      "tag": "Ransomware",
-      "date": "11.11 21:06",
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
     }
   ]
 }
