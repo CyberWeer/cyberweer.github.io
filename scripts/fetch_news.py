@@ -6,10 +6,11 @@ import re
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
 TR_FEEDS = [
-    ("Webtekno Güvenlik", "https://www.webtekno.com/rss.xml"),
+    ("Webtekno", "https://www.webtekno.com/rss.xml"),
     ("ShiftDelete", "https://shiftdelete.net/feed"),
     ("DonanımHaber", "https://www.donanimhaber.com/rss/tum/"),
 ]
@@ -17,191 +18,162 @@ TR_FEEDS = [
 EN_FEEDS = [
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
-    ("CISA Advisories", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
+    ("CISA", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
     ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
 ]
 
-CYBER_KEYWORDS = (
+TR_KEYWORDS = (
     "siber", "güvenlik", "guvenlik", "zafiyet", "fidye", "veri ihlali", "hacker",
     "kimlik avı", "phishing", "malware", "ransomware", "exploit", "cve", "ddos",
-    "şifre", "sızıntı", "casus yazılım", "yaması", "firewall", "zero-day",
+    "sızıntı", "casus", "yama", "zero-day",
 )
 
-USER_AGENT = "CyberWeerBot/1.0 (+https://cyberweer.github.io)"
-TIMEOUT_SECONDS = 15
-MAX_PER_LANG = 18
+TAGS = [
+    ("Ransomware", ("ransomware", "fidye")),
+    ("CVE / Zafiyet", ("cve-", "zafiyet", "vulnerability", "zero-day", "patch", "yama")),
+    ("Veri İhlali", ("breach", "leak", "veri ihlali", "sızıntı", "exposed")),
+    ("Phishing", ("phishing", "kimlik avı", "credential")),
+    ("Malware", ("malware", "trojan", "spyware", "botnet", "casus", "rat")),
+    ("Advisory", ("advisory", "cisa", "alert", "uyarı")),
+]
+
+UA = "CyberWeerBot/2.0 (+https://cyberweer.github.io)"
 
 
-def clean_html(raw: str) -> str:
-    if not raw:
-        return ""
-    text = re.sub(r"<[^>]+>", " ", raw)
+def clean(text: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", text or "")
     text = html.unescape(text)
-    text = re.sub(r"\s+", " ", text).strip()
-    return text
+    return re.sub(r"\s+", " ", text).strip()
 
 
-def shorten(text: str, limit: int = 210) -> str:
-    if len(text) <= limit:
-        return text
-    cut = text[:limit].rsplit(" ", 1)[0]
-    return (cut or text[:limit]).rstrip(".,;:") + "..."
+def detect_tag(text: str, default_tag: str) -> str:
+    low = text.lower()
+    for label, keys in TAGS:
+        if any(k in low for k in keys):
+            return label
+    return default_tag
 
 
-def format_date(raw_date: str, tz: ZoneInfo) -> str:
-    if not raw_date:
-        return datetime.datetime.now(tz).strftime("%d.%m.%Y")
-    raw = raw_date.strip()
-    # ISO 8601 kontrolü (Atom / CISA)
-    try:
-        dt = datetime.datetime.fromisoformat(raw.replace("Z", "+00:00"))
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=datetime.timezone.utc)
-        return dt.astimezone(tz).strftime("%d.%m %H:%M")
-    except ValueError:
-        pass
-    # RFC 2822 kontrolü (RSS pubDate)
-    try:
-        from email.utils import parsedate_to_datetime
-        dt = parsedate_to_datetime(raw)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=datetime.timezone.utc)
-        return dt.astimezone(tz).strftime("%d.%m %H:%M")
-    except Exception:
-        return raw[:16]
+def fmt_date(raw: str, tz: ZoneInfo) -> str:
+    if not raw:
+        return datetime.datetime.now(tz).strftime("%d.%m %H:%M")
+    s = raw.strip()
+    for fn in (
+        lambda x: datetime.datetime.fromisoformat(x.replace("Z", "+00:00")),
+        parsedate_to_datetime,
+    ):
+        try:
+            dt = fn(s)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=datetime.timezone.utc)
+            return dt.astimezone(tz).strftime("%d.%m %H:%M")
+        except Exception:
+            pass
+    return s[:16]
 
 
 def fetch_xml(url: str) -> bytes | None:
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-        },
-    )
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
     try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS) as resp:
-            return resp.read()
-    except (urllib.error.URLError, TimeoutError, ValueError) as exc:
-        print(f"[WARN] Fetch failed for {url}: {exc}")
+        with urllib.request.urlopen(req, timeout=15) as r:
+            return r.read()
+    except (urllib.error.URLError, TimeoutError, ValueError) as e:
+        print(f"[WARN] {url}: {e}")
         return None
 
 
-def local_name(tag: str) -> str:
-    return tag.split("}", 1)[-1].lower() if "}" in tag else tag.lower()
+def local(tag: str) -> str:
+    return tag.split("}", 1)[-1].lower()
 
 
-def extract_items(xml_bytes: bytes, source_name: str, tz: ZoneInfo, filter_tr_cyber: bool) -> list[dict]:
-    items: list[dict] = []
+def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, require_cyber: bool) -> list[dict]:
+    out = []
     try:
         root = ET.fromstring(xml_bytes)
-    except ET.ParseError as exc:
-        print(f"[WARN] XML parse error for {source_name}: {exc}")
-        return items
+    except ET.ParseError as e:
+        print(f"[WARN] XML {source}: {e}")
+        return out
 
-    entries = []
-    for elem in root.iter():
-        if local_name(elem.tag) in ("item", "entry"):
-            entries.append(elem)
-
-    for entry in entries:
-        title = ""
-        desc = ""
-        link = ""
-        pub_date = ""
-
-        for child in entry:
-            name = local_name(child.tag)
-            text = "".join(child.itertext()).strip()
-            if name == "title" and not title:
-                title = clean_html(text)
-            elif name in ("description", "summary", "encoded") and not desc:
-                desc = clean_html(text)
-            elif name == "link":
-                href = (child.attrib.get("href") or "").strip()
-                rel = (child.attrib.get("rel") or "alternate").strip()
+    for el in root.iter():
+        if local(el.tag) not in ("item", "entry"):
+            continue
+        title = link = pub = summary = ""
+        for ch in el:
+            n = local(ch.tag)
+            txt = "".join(ch.itertext()).strip()
+            if n == "title" and not title:
+                title = clean(txt)
+            elif n in ("description", "summary") and not summary:
+                summary = clean(txt)
+            elif n == "link":
+                href = (ch.attrib.get("href") or "").strip()
+                rel = (ch.attrib.get("rel") or "alternate").strip()
                 if href and rel in ("alternate", ""):
                     link = link or href
-                elif text and not link:
-                    link = text
-            elif name in ("pubdate", "published", "updated") and not pub_date:
-                pub_date = text
-
-        if not title or not link:
+                elif txt and not link:
+                    link = txt
+            elif n in ("pubdate", "published", "updated") and not pub:
+                pub = txt
+        if not title or not link.startswith(("http://", "https://")):
             continue
-
-        combined = f"{title} {desc}".lower()
-        if filter_tr_cyber and not any(k in combined for k in CYBER_KEYWORDS):
+        hay = f"{title} {summary}".lower()
+        if require_cyber and not any(k in hay for k in TR_KEYWORDS):
             continue
-
-        items.append({
-            "source": source_name,
-            "date": format_date(pub_date, tz),
+        out.append({
+            "source": source,
+            "tag": detect_tag(hay, default_tag),
+            "date": fmt_date(pub, tz),
             "title": title,
-            "desc": shorten(desc or "Kaynak detayları için bağlantıyı açın.", 210),
             "url": link,
         })
+    return out
 
-    return items
 
-
-def collect_lang(feeds: list[tuple[str, str]], tz: ZoneInfo, filter_tr_cyber: bool) -> list[dict]:
-    results: list[dict] = []
-    seen_urls: set[str] = set()
-    seen_titles: set[str] = set()
-
-    for source_name, url in feeds:
-        raw_xml = fetch_xml(url)
-        if not raw_xml:
+def collect(feeds: list[tuple[str, str]], tz: ZoneInfo, default_tag: str, require_cyber: bool, limit: int = 20) -> list[dict]:
+    items, seen = [], set()
+    for src, url in feeds:
+        raw = fetch_xml(url)
+        if not raw:
             continue
-        parsed = extract_items(raw_xml, source_name, tz, filter_tr_cyber)
-        for item in parsed:
-            norm_url = item["url"].split("?")[0].rstrip("/").lower()
-            norm_title = re.sub(r"\W+", "", item["title"].lower())
-            if norm_url in seen_urls or norm_title in seen_titles:
+        for it in parse_feed(raw, src, tz, default_tag, require_cyber):
+            key = re.sub(r"\W+", "", it["title"].lower())
+            if key in seen:
                 continue
-            seen_urls.add(norm_url)
-            seen_titles.add(norm_title)
-            results.append(item)
-            if len(results) >= MAX_PER_LANG:
-                break
-        if len(results) >= MAX_PER_LANG:
-            break
-
-    return results
+            seen.add(key)
+            items.append(it)
+            if len(items) >= limit:
+                return items
+    return items
 
 
 def main() -> None:
     tz = ZoneInfo("Europe/Istanbul")
-    now_str = datetime.datetime.now(tz).strftime("%d.%m.%Y %H:%M")
+    now = datetime.datetime.now(tz).strftime("%d.%m.%Y %H:%M")
 
-    tr_items = collect_lang(TR_FEEDS, tz, filter_tr_cyber=True)
-    en_items = collect_lang(EN_FEEDS, tz, filter_tr_cyber=False)
-
-    out_path = os.path.join("data", "news.json")
-    os.makedirs(os.path.dirname(out_path), exist_ok=True)
-
-    # Mevcut dosyayı yedek/fallback olarak oku
-    existing = {"updated_at": now_str, "tr": [], "en": []}
-    if os.path.exists(out_path):
+    path = os.path.join("data", "news.json")
+    prev = {"updated_at": "", "tr": [], "en": []}
+    if os.path.exists(path):
         try:
-            with open(out_path, "r", encoding="utf-8") as f:
+            with open(path, "r", encoding="utf-8") as f:
                 loaded = json.load(f)
                 if isinstance(loaded, dict):
-                    existing.update(loaded)
+                    prev.update(loaded)
         except Exception:
             pass
 
+    tr = collect(TR_FEEDS, tz, "Güvenlik", require_cyber=True)
+    en = collect(EN_FEEDS, tz, "Threat Intel", require_cyber=False)
+
     payload = {
-        "updated_at": now_str,
-        "tr": tr_items if tr_items else existing.get("tr", []),
-        "en": en_items if en_items else existing.get("en", []),
+        "updated_at": now if (tr or en) else prev.get("updated_at", ""),
+        "tr": tr if tr else prev.get("tr", []),
+        "en": en if en else prev.get("en", []),
     }
 
-    with open(out_path, "w", encoding="utf-8") as f:
+    os.makedirs("data", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-
-    print(f"[OK] Saved {out_path} | TR: {len(payload['tr'])}, EN: {len(payload['en'])}, updated_at: {now_str}")
+    print(f"[OK] TR={len(payload['tr'])} EN={len(payload['en'])}")
 
 
 if __name__ == "__main__":
