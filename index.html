@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CyberWeer — Siber Güvenlik Akışı</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
@@ -67,7 +68,7 @@
     }
     .container { max-width: 1120px; margin: 0 auto; }
 
-    /* Masthead & Hissiyatlı Navbar */
+    /* Masthead & Navbar */
     .masthead {
       position: sticky;
       top: 10px;
@@ -442,6 +443,21 @@
         return (p.protocol === "https:" || p.protocol === "http:") ? p.href : "#";
       } catch { return "#"; }
     }
+    function itemTimestamp(item) {
+      if (typeof item?.ts === "number" && Number.isFinite(item.ts)) return item.ts;
+      const raw = String(item?.date || "").trim();
+      const m = raw.match(/^(\d{2})\.(\d{2})(?:\.(\d{4}))?(?:\s+(\d{2}):(\d{2}))?$/);
+      if (!m) return 0;
+      const day = Number(m[1]);
+      const month = Number(m[2]) - 1;
+      const year = Number(m[3] || new Date().getFullYear());
+      const hour = Number(m[4] || 0);
+      const min = Number(m[5] || 0);
+      return new Date(year, month, day, hour, min).getTime();
+    }
+    function sortDesc(list) {
+      return [...(list || [])].sort((a, b) => itemTimestamp(b) - itemTimestamp(a));
+    }
 
     function rowHTML(item) {
       return `
@@ -470,9 +486,9 @@
     }
 
     function render() {
-      const tr = DATA.tr || [];
-      const en = DATA.en || [];
-      const combined = [...tr.slice(0, 8), ...en.slice(0, 8)];
+      const tr = sortDesc(DATA.tr);
+      const en = sortDesc(DATA.en);
+      const combined = sortDesc([...tr.slice(0, 8), ...en.slice(0, 8)]);
 
       document.getElementById("c-tr").textContent = tr.length;
       document.getElementById("c-en").textContent = en.length;
@@ -483,15 +499,16 @@
         ? combined.map(rowHTML).join("")
         : `<div class="empty">Henüz filtrelenmiş başlık yok.</div>`;
 
-      document.getElementById("home-sidebar").innerHTML = rankedHTML([...en, ...tr]);
+      document.getElementById("home-sidebar").innerHTML = rankedHTML(sortDesc([...en, ...tr]));
       document.getElementById("tr-feed").innerHTML = tr.length ? tr.map(rowHTML).join("") : `<div class="empty">Türkiye siber güvenlik başlığı bulunamadı.</div>`;
       document.getElementById("tr-sidebar").innerHTML = rankedHTML(en);
       document.getElementById("en-feed").innerHTML = en.length ? en.map(rowHTML).join("") : `<div class="empty">No global headlines.</div>`;
       document.getElementById("en-sidebar").innerHTML = rankedHTML(tr);
 
+      const videos = sortDesc(VIDEOS);
       const vg = document.getElementById("videos-grid");
-      vg.innerHTML = VIDEOS.length
-        ? VIDEOS.map(v => `
+      vg.innerHTML = videos.length
+        ? videos.map(v => `
             <article class="video-card">
               <iframe src="https://www.youtube.com/embed/${encodeURIComponent(v.id)}" title="${esc(v.title)}" loading="lazy" allowfullscreen></iframe>
               <div class="video-body">
@@ -505,7 +522,7 @@
 
     function filterFeed(lang, q) {
       const needle = q.trim().toLowerCase();
-      const list = (DATA[lang] || []).filter(i =>
+      const list = sortDesc(DATA[lang]).filter(i =>
         [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(needle))
       );
       document.getElementById(lang + "-feed").innerHTML = list.length
@@ -541,8 +558,8 @@
 
     const h = location.hash.replace("#", "");
     if (["home", "tr", "en", "videos", "about"].includes(h)) go(h);
-    setInterval(init, 5 * 60 * 1000);
     init();
+    setInterval(init, 5 * 60 * 1000);
   </script>
 </body>
 </html>
