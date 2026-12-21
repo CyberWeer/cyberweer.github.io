@@ -4,14 +4,17 @@ import json
 import os
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
 TR_FEEDS = [
+    ("Google Haberler TR", "https://news.google.com/rss/search?q=siber+g%C3%BCvenlik+OR+fidye+yaz%C4%B1l%C4%B1m+OR+veri+ihlali+OR+zafiyet&hl=tr&gl=TR&ceid=TR:tr"),
     ("USOM", "https://www.usom.gov.tr/rss/duyurular.xml"),
     ("Siber Bülten", "https://siberbulten.com/feed/"),
+    ("Threatory TR", "https://threatorytr.com/rss"),
     ("Webtekno", "https://www.webtekno.com/rss.xml"),
     ("ShiftDelete", "https://shiftdelete.net/feed"),
     ("DonanımHaber", "https://www.donanimhaber.com/rss/tum/"),
@@ -20,13 +23,46 @@ TR_FEEDS = [
 EN_FEEDS = [
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
-    ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
-    ("Dark Reading", "https://www.darkreading.com/rss.xml"),
     ("SecurityWeek", "https://feeds.feedburner.com/securityweek"),
+    ("Dark Reading", "https://www.darkreading.com/rss.xml"),
+    ("The Record", "https://therecord.media/feed"),
+    ("CyberScoop", "https://cyberscoop.com/feed/"),
+    ("Help Net Security", "https://www.helpnetsecurity.com/feed/"),
+    ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
+    ("Malwarebytes", "https://www.malwarebytes.com/blog/feed/index.xml"),
+    ("Unit 42", "https://unit42.paloaltonetworks.com/feed/"),
     ("CISA", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
 ]
 
-# İsteğe bağlı: ("Kanal Adı", "UC...", filtre_aktif_mi)
+# Kullanıcının paylaştığı referans videolar (her zaman arşivde kalır)
+SEED_VIDEOS = [
+    {
+        "id": "Za7CbWkS9WM",
+        "channel": "Bebar Bilim",
+        "title": "Kuantum Kıyameti: Kuantum Bilgisayar Bütün Şifreleri Kırdığında",
+        "date": "13.12 00:00",
+        "ts": 1797110400,
+        "url": "https://youtu.be/Za7CbWkS9WM",
+    },
+    {
+        "id": "Q3Q526CvRUg",
+        "channel": "Bebar Bilim",
+        "title": "Bu Hafta Dünya Değişti - Kriptografi ve Yapay Zeka",
+        "date": "03.12 00:00",
+        "ts": 1796246400,
+        "url": "https://youtu.be/Q3Q526CvRUg",
+    },
+    {
+        "id": "F1QNk9lABwI",
+        "channel": "siberköprü",
+        "title": "Şifre Kırma Sanatı | Kriptografi Nedir?",
+        "date": "06.07 00:00",
+        "ts": 1751750400,
+        "url": "https://youtu.be/F1QNk9lABwI",
+    },
+]
+
+# İsteğe bağlı canlı kanal RSS listesi: ("Kanal Adı", "UC...", filtre_aktif_mi)
 YT_CHANNELS: list[tuple[str, str, bool]] = []
 
 CYBER_POSITIVE = {
@@ -36,7 +72,8 @@ CYBER_POSITIVE = {
     "ddos": 4, "zero-day": 5, "sıfır gün": 5, "yama": 3, "patch": 3,
     "botnet": 4, "trojan": 4, "spyware": 4, "casus yazılım": 4, "advisory": 4,
     "apt": 4, "soc": 3, "siem": 3, "edr": 3, "firewall": 3, "kimlik": 2,
-    "şifre": 2, "2fa": 3, "mfa": 3, "usom": 5, "cisa": 5,
+    "şifre": 2, "2fa": 3, "mfa": 3, "usom": 5, "cisa": 5, "kriptografi": 4,
+    "saldırı": 3, "tehdit": 3, "casusluk": 4, "şifreleme": 3,
 }
 
 BLOCK_KEYWORDS = (
@@ -49,19 +86,19 @@ BLOCK_KEYWORDS = (
 VIDEO_KEYWORDS = (
     "siber", "cyber", "güvenlik", "security", "hack", "hacker", "zafiyet",
     "vulnerability", "cve", "ransomware", "fidye", "şifreleme", "encryption",
-    "yapay zeka", "ai", "ağ", "network", "linux", "veri", "istihbarat", "kuantum",
+    "kriptografi", "yapay zeka", "ai", "ağ", "network", "linux", "veri",
 )
 
 TAGS = [
     ("Zero-Day / CVE", ("zero-day", "sıfır gün", "cve-", "zafiyet", "vulnerability", "patch", "yama")),
     ("Ransomware", ("ransomware", "fidye", "lockbit", "clop")),
-    ("Veri İhlali", ("breach", "leak", "veri ihlali", "exposed", "records")),
+    ("Veri İhlali", ("breach", "leak", "veri ihlali", "exposed", "records", "sızıntı")),
     ("Phishing / IAM", ("phishing", "kimlik avı", "credential", "mfa", "sso", "oauth")),
     ("Malware / APT", ("malware", "trojan", "spyware", "botnet", "apt", "rat", "stealer")),
-    ("Advisory", ("advisory", "cisa", "usom", "alert", "uyarı")),
+    ("Advisory", ("advisory", "cisa", "usom", "alert", "uyarı", "bildirim")),
 ]
 
-UA = "CyberWeerBot/3.3 (+https://cyberweer.github.io)"
+UA = "CyberWeerBot/3.4 (+https://cyberweer.github.io)"
 
 
 def clean(text: str) -> str:
@@ -138,7 +175,7 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, mi
     for el in root.iter():
         if local(el.tag) not in ("item", "entry"):
             continue
-        title = link = pub = summary = ""
+        title = link = pub = summary = publisher = ""
         for ch in el:
             n = local(ch.tag)
             txt = "".join(ch.itertext()).strip()
@@ -146,6 +183,8 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, mi
                 title = clean(txt)
             elif n in ("description", "summary") and not summary:
                 summary = clean(txt)
+            elif n == "source" and not publisher:
+                publisher = clean(txt)
             elif n == "link":
                 href = (ch.attrib.get("href") or "").strip()
                 rel = (ch.attrib.get("rel") or "alternate").strip()
@@ -157,13 +196,14 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, mi
                 pub = txt
         if not title or not link.startswith(("http://", "https://")):
             continue
+        src_label = publisher if (source == "Google Haberler TR" and publisher) else source
         hay = f"{title} {summary}"
         score = cyber_score(hay)
         if score < min_score:
             continue
         dt = parse_dt(pub, tz)
         out.append({
-            "source": source,
+            "source": src_label,
             "tag": detect_tag(hay, default_tag),
             "date": dt.strftime("%d.%m %H:%M"),
             "ts": int(dt.timestamp()),
@@ -179,8 +219,8 @@ def collect(
     tz: ZoneInfo,
     default_tag: str,
     min_score: int,
-    limit: int = 24,
-    per_source_limit: int = 6,
+    limit: int = 36,
+    per_source_limit: int = 8,
 ) -> list[dict]:
     pool, seen = [], set()
     for src, url in feeds:
@@ -204,7 +244,10 @@ def collect(
 
 
 def collect_videos(tz: ZoneInfo, limit: int = 12) -> list[dict]:
-    videos = []
+    by_id: dict[str, dict] = {}
+    for v in SEED_VIDEOS:
+        by_id[v["id"]] = dict(v)
+
     ns = {
         "atom": "http://www.w3.org/2005/Atom",
         "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -227,15 +270,16 @@ def collect_videos(tz: ZoneInfo, limit: int = 12) -> list[dict]:
             if filter_tech and not any(k in title.lower() for k in VIDEO_KEYWORDS):
                 continue
             dt = parse_dt(pub, tz)
-            videos.append({
+            by_id[vid] = {
                 "id": vid,
                 "channel": channel_name,
                 "title": title,
                 "date": dt.strftime("%d.%m %H:%M"),
                 "ts": int(dt.timestamp()),
                 "url": f"https://www.youtube.com/watch?v={vid}",
-            })
-    videos.sort(key=lambda x: x["ts"], reverse=True)
+            }
+
+    videos = sorted(by_id.values(), key=lambda x: x.get("ts", 0), reverse=True)
     return videos[:limit]
 
 
@@ -262,8 +306,8 @@ def main() -> None:
     prev_tr = [x for x in prev_news.get("tr", []) if is_clean_cyber_item(x)]
     prev_en = [x for x in prev_news.get("en", []) if is_clean_cyber_item(x)]
 
-    tr = collect(TR_FEEDS, tz, "Siber Güvenlik", min_score=3, limit=18, per_source_limit=6)
-    en = collect(EN_FEEDS, tz, "Threat Intel", min_score=2, limit=24, per_source_limit=6)
+    tr = collect(TR_FEEDS, tz, "Siber Güvenlik", min_score=2, limit=36, per_source_limit=10)
+    en = collect(EN_FEEDS, tz, "Threat Intel", min_score=2, limit=48, per_source_limit=8)
 
     payload = {
         "updated_at": now if (tr or en) else prev_news.get("updated_at", ""),
@@ -274,11 +318,10 @@ def main() -> None:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
     videos_path = os.path.join("data", "videos.json")
-    prev_videos = load_existing(videos_path, {"updated_at": "", "items": []})
     vids = collect_videos(tz, limit=12)
     v_payload = {
-        "updated_at": now if vids else prev_videos.get("updated_at", ""),
-        "items": vids if vids else prev_videos.get("items", []),
+        "updated_at": now,
+        "items": vids,
     }
     with open(videos_path, "w", encoding="utf-8") as f:
         json.dump(v_payload, f, ensure_ascii=False, indent=2)
