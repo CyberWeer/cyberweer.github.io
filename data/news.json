@@ -1,6 +1,14 @@
 {
-  "updated_at": "21.12.2026 21:00",
+  "updated_at": "21.12.2026 21:10",
   "tr": [
+    {
+      "source": "Howl.link",
+      "tag": "Advisory",
+      "date": "21.12 19:25",
+      "ts": 1797870343,
+      "title": "S&P'den yapay zeka uyarısı: Finansal sistemlerde güvenlik riski artıyor - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3Qk0yVjdtMEJfMlhxWm4weFptY3VQNXVJYTBleFphWHc2UG1wNHIwZjdmdmpIb21lYkk0?oc=5"
+    },
     {
       "source": "Siber Bülten",
       "tag": "Zero-Day / CVE",
@@ -8,6 +16,14 @@
       "ts": 1797866416,
       "title": "21 Aralık Zafiyet Günlüğü",
       "url": "https://siberbulten.com/teknik/aciklik/21-aralik-zafiyet-gunlugu/"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Siber Güvenlik",
+      "date": "21.12 11:06",
+      "ts": 1797840413,
+      "title": "Kimlik bilgilerim başkasının eline geçti, tehdit ediliyorum: Ne yapmalıyım?",
+      "url": "https://siberbulten.com/ihbar-hatti/kimlik-bilgilerim-baskasinin-eline-gecti-ne-yapmaliyim/"
     },
     {
       "source": "Siber Bülten",
@@ -24,6 +40,54 @@
       "ts": 1797835399,
       "title": "Ransomware grupları Türkiye’yi hedef almaya devam ediyor, iki şirket daha listede",
       "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
+    },
+    {
+      "source": "T24",
+      "tag": "Veri İhlali",
+      "date": "21.12 00:00",
+      "ts": 1797800400,
+      "title": "Füsun Sarp Nebil | Teknopolitik | Türkiye'de sessiz siber kriz: KVKK 12 veri ihlali duyurdu - T24",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMF9SdjZDenpqcm4tZEtOR081NWp3VmJUaXl1Sk1IWnViZmZKQmE3M0R2S041QWNrcmtWOVhKVDdzYVZ5cDlSMjd0V3VDSzZEbkZNR0Z4M2Z4Y0JFeDhJSS1mLVhkUGxaUUdkRkF0WHVEUkYwdllMbWJmQldGcXJ4ZXZGajNQeDlabnVMUEFYa0oydm9TUzRsTkJTWTVxUVNzc2g4Tm4zNGV1dw?oc=5"
+    },
+    {
+      "source": "Bursada Bugün",
+      "tag": "Veri İhlali",
+      "date": "20.12 19:30",
+      "ts": 1797784200,
+      "title": "Bursa'daki özel hastanede büyük sızıntı iddiası! 778 bin hastanın bilgileri satışta mı? - Bursada Bugün",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY0xWTERIQm02VWtvaTlJbm9lcU9EY2VnNlotNEgxckdjRUo5MXI1RXAzZjZuR254Q25QQVdRWWJYdVFsZE1Na0JDdWNmREplTldsZGl1NU9lcFhZVGFzSnlybnFfdDNPbFY5UExJZ2JXQ2xMcE12cjVQUVR1MlNNc28zRFJBaTJhcUp1VzczV2hKSXdCVFdFTjFOY3F1YVdvOThmOXlfUzRNMzNTNUhoTzh4Uk41azJGRXdwSkM4QUpYWVJNaVNOODlIempMUdIB0AFBVV95cUxOcllJMkNZM1dDRS1IMlpXdVpTeG00RTdPSkJqRVZ5SFVHM1lVUFZZR0JyUnpCQjFxWnY3Vm1Gc2gwNkRfZDZiQ3Q4MkgxcHFmUkhYX1hhX2JtUTQ3RDNfbkpxNDBMS0VBamstWjFaczIzNlA3YnZnb1F3UWlkMEQzdXdIZzR0aXZqMDBtSmx3NzBSQ3VMd0pfMjJDUFl4SXdWNlRjMzBRQkJ2eXB5Wng0NFRnT21CMGJkUHZLa1lCV1NMcFBZdEFjZzNkTU5IVDIz?oc=5"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Advisory",
+      "date": "20.12 19:00",
+      "ts": 1797782400,
+      "title": "Microsoft, kuantum sonrası şifrelemeye geçişini hızlandırıyor",
+      "url": "https://www.donanimhaber.com/microsoft-kuantum-sonrasi-sifrelemeye-gecisini-hizlandiriyor--214444"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "20.12 13:00",
+      "ts": 1797760800,
+      "title": "Anthropic, Claude'un yapay zekâ geliştirmesini engelleyecek",
+      "url": "https://www.donanimhaber.com/anthropic-claude-un-yapay-zek-gelistirmesini-engelleyecek--214437"
+    },
+    {
+      "source": "Turkinfo",
+      "tag": "Veri İhlali",
+      "date": "20.12 12:47",
+      "ts": 1797760048,
+      "title": "Hollanda’da siber saldırı alarmı! Bir haftada 500’den fazla kişisel veri ihlali - Turkinfo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV19xTGFWeE5aYnN6SnQ5bTFhM1ktQXl3RlpyUWZpUkh4al9lUlQxY2pUYk9IMlpaeTc0bEdlVkMyUzdpUVJpQWVNN2k4SktJbGdBZDhCam1yZ0ZqaUZLcmhMNndpc1R0akhyTENJTGxxNTNSNldBSHFyemlCSXRSU3dqdGhJZnZtb19rVVJyeXpHVkcwcEZwakdNa0huX1U?oc=5"
+    },
+    {
+      "source": "Pasquale Pillitteri",
+      "tag": "Siber Güvenlik",
+      "date": "19.12 16:21",
+      "ts": 1797686465,
+      "title": "Aralık 2026 siber saldırıları, nelerin doğrulandığı ve nelerin doğrulanmadığı - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkFyeG5EVXpnRDJDNjR2TUxLZnFKQzF5MWZjOGpMc0U5TDZlaWJlaGFJdkRBZVVWTmQ1TGZ0UC01UWU5WVRsY1owOXhrMGhxZ2J1RUpVdlYxZ3YxbVh4anJyem9xaTQwelVTR0pOOXA4NTJOZENFdDRPYjlkU01vbWtZM2tIUXJlbWQ5MDFOSk4?oc=5"
     },
     {
       "source": "Siber Bülten",
@@ -48,9 +112,249 @@
       "ts": 1797574210,
       "title": "19 yaşındaki Efe Işık’ın projesi İngilizlerin radarında",
       "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Zero-Day / CVE",
+      "date": "16.12 20:15",
+      "ts": 1797441357,
+      "title": "Zafiyet Günlüğü, 16 Aralık: vCenter’da yeni bir kimlik doğrulama açığı sömürülüyor, NemesIIS’i kendi kendine yayılıyor",
+      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-16-aralik-vcenterda-yeni-bir-kimlik-dogrulama-acigi-somuruluyor-nemesiisi-kendi-kendine-yayiliyor/"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Siber Güvenlik",
+      "date": "16.12 09:29",
+      "ts": 1797402541,
+      "title": "Milyonlarca vize başvurusu sızdı: Listede ünlüler de var",
+      "url": "https://siberbulten.com/siber-saldirilar-2/milyonlarca-vize-basvurusu-sizdi-listede-unluler-de-var/"
+    },
+    {
+      "source": "Pasquale Pillitteri",
+      "tag": "Phishing / IAM",
+      "date": "15.12 11:52",
+      "ts": 1797324761,
+      "title": "Microsoft 365'teki SoftSeal açığı kimlik avında 100'den fazla markayı taklit etmeye yaradı - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFBaUUprc2dOWWVLQWhKWEM2czFyemYxQlA0b291ejFxZS1PaDRkeDZ3ZG1zTGJ0MXZmTXlyNUhIblBhUWQyMlk2ZElMVDljLTVIUjBfVkNINkQycjBhVXdYckxscWNXRUhFRWlueVFCZ3RIdXVDQ3RvYjNOeWZsTmpKWDRGTV9rRFhHd255dkFoTUU?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Zero-Day / CVE",
+      "date": "15.12 09:47",
+      "ts": 1797317279,
+      "title": "Eski Microsoft çalışanı ve tartışmalı hacker Nightmare Eclipse öldü",
+      "url": "https://siberbulten.com/uluslararasi-iliskiler/abd/eski-microsoft-calisani-ve-tartismali-hacker-nightmare-eclipse-oldu/"
+    },
+    {
+      "source": "Son Dakika",
+      "tag": "Siber Güvenlik",
+      "date": "14.12 17:10",
+      "ts": 1797257440,
+      "title": "SDÜ Yazılım ve Siber Güvenlik Topluluğu, ZIRH seminerini gerçekleştirdi - Son Dakika",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjJLS3MxXzdpMzFfcUprOXpPU3ZjUWM3a0F3ay1iZmZqOUtWREpFX19KZHh2b2ctTnlmWnlhSGR6VFF2OUJ5SnBsWldKNEExdnVCeVNlNFBqcU83SU11b3pDVVUwVGxpdlNGQTYwTWNZal93VG04TkpMX0dTMm1WRlU2SUc1a3VmUWtpdnl2cnk1Z3lWSEhkM9IBlAFBVV95cUxNOExkUFlBQndNWGtDdXk0cnlzdnV0TjY2cFdGb2YyZkcwMEp4ZzhIcjdwY0wyTzk3aWVaR1EzdjBiSTdlUm1LWThxR0x6dlhscFprc3FPT3FaU00yUW45ZHQzazc2UnpvclZFWXlyVkstcDQ5aC1UTlRaQnJ6OUU0RW0wZkRUN2hSMnQ4VWtxaWJkS2xz?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Ransomware",
+      "date": "14.12 09:47",
+      "ts": 1797230835,
+      "title": "NemesIIS saldırıları üç bin sunucuyu aştı, saldırganlar fidye yazılımı kurmaya çalışıyor",
+      "url": "https://siberbulten.com/teknik/zararli-yazilim/nemesiis-saldirilari-uc-bin-sunucuyu-asti-saldirganlar-fidye-yazilimi-kurmaya-calisiyor/"
+    },
+    {
+      "source": "Yeni Ankara",
+      "tag": "Veri İhlali",
+      "date": "14.12 02:40",
+      "ts": 1797205200,
+      "title": "Üç hava yolu şirketinde veri ihlali: 575 bin yolcunun bilgileri ele geçirildi - Yeni Ankara",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb1NSY2NwTnY4bXl0MjlMYUZza0VxenRYUXhzV0dheExRb1ZKUl9ZcE5TV1I3OUQtOWdGRG9rRkJILTFyUmJlNkFILUlfN0J6SUFDNnBBVWRrZkthd25KWEFwcXFaUzdxX1pjNnBtSEM3bW9EbUJUUEs4TEtub1djRTM3M2pDNnYwZXo2a19PMVVLV2xzeW5YbEpsNXNxODdUMDNWUkJWc1hPVWhpbzRaaW5ySVJuZ0QtdVVB?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Ransomware",
+      "date": "13.12 10:09",
+      "ts": 1797145751,
+      "title": "Fidye yazılım grubu Qilin, İstanbul merkezli lojistik şirketi BATI’yı kurban listesine koydu",
+      "url": "https://siberbulten.com/sektorel/trky/fidye-yazilim-grubu-qilin-istanbul-merkezli-lojistik-sirketi-batiyi-kurban-listesine-koydu/"
+    },
+    {
+      "source": "Turizm News",
+      "tag": "Veri İhlali",
+      "date": "12.12 15:40",
+      "ts": 1797079245,
+      "title": "Avrupa'nın havacılık devlerinde veri ihlali: 575 bin yolcu etkilendi - Turizm News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQnozZ0tKYS1MRkRlRkJHY0dOS29FVUNQeE9OMk5WRnFpcnFyRlZuYWtLbUYtYS1KbWJsZU1TaGZ6ell4dVhqVkd3SU51dXpTUm83emtmNEZWOHBwcjZrck16QzVxVkU5SG1hN0JjaXJ5RGhncjhZcGM2LW1xUlAwUEZyRWQ3b2pFRTFzTnVRLS1ueEhabXJBUFo3eFUtRFl3?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Advisory",
+      "date": "12.12 11:21",
+      "ts": 1797063692,
+      "title": "Yapay zeka ile yapılan saldırılar durmuyor: Listede teslimat şirketi de var, barolar birliği de",
+      "url": "https://siberbulten.com/siber-saldirilar-2/yapay-zeka-ile-yapilan-saldirilar-durmuyor-listede-teslimat-sirketi-de-var-barolar-birligi-de/"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Zero-Day / CVE",
+      "date": "11.12 19:04",
+      "ts": 1797005070,
+      "title": "Zafiyet Günlüğü, 11 Aralık: Microsoft IIS’te ikinci açık da sömürüldü, F5 BIG-IP’deki kritik açık saldırılarda kullanıldı",
+      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-11-aralik-microsoft-iiste-ikinci-acik-da-somuruldu-f5-big-ipdeki-kritik-acik-saldirilarda-kullanildi/"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Ransomware",
+      "date": "11.12 11:18",
+      "ts": 1796977106,
+      "title": "Fidye yazılım grubu Türk havacılık şirketini kurban listesine koydu",
+      "url": "https://siberbulten.com/sektorel/trky/fidye-yazilim-grubu-turk-havacilik-sirketini-kurban-listesine-koydu/"
+    },
+    {
+      "source": "Son Dakika",
+      "tag": "Ransomware",
+      "date": "11.12 11:00",
+      "ts": 1796976000,
+      "title": "Gıda devinde veri ihlali: Rekor fidye Bitcoin'le isteniyor - Son Dakika",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVlWR0pLODM3UHMyRXI1SlJycVJLZTVyRGx2dkd0eDA2TWZ2YWRINWJid2h6RE9tQmFjWWJmN19PUFNwalphS0tucDU4MWNqV3lXMTVRa3VuZ21ZclpoOWZ6bW1uSWJBSnpMbVRaWDhiS201MlBMZS1lWWdfd1VLa19EWnlPX3lDRmRmdVR6RVZnVy15OFlJQUduSXZMbGFVM1HSAZcBQVVfeXFMTWl3TmVraDcxNFhRLU0xUFJKQVNkenpwaXIySlVsVy1JNmxXUTd3cU1WQm1tckVvU21uYW9naGYwTnA3ZzVSU21DOFlrRDJXWnpnUmhaWHhGYThhRWIyWHl6dEUyS1B0QzE2OFgxTHdDaXFTZGpYUzRHMHpZYktHeTRJaE9tYU90X0VDLUtValhUWDFPRVZCOA?oc=5"
+    },
+    {
+      "source": "Xpert.Digital - Konrad Wolfenstein",
+      "tag": "Phishing / IAM",
+      "date": "10.12 19:08",
+      "ts": 1796918900,
+      "title": "dm-Kunden im Visier von Phishing? Datenleck bei externen dm-Dienstleister: Warum echte Bestelldaten Betrug glaubwürdiger machen - Xpert.Digital - Konrad Wolfenstein",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92akJ0LVctallkUW12SWlHV1MwdVpGNVBJMU5JdFBIUzBXc2JvTjNKUHhvWXV2SWlZMzFKS3VKM1lNdGlKNXZxZlYyaDBWckhDOF8tRFJuY1ltYml6T20yVnluYUtjMzRFQ3dwenlKV0l4QWd2MkxKYVdoV2jSAYQBQVVfeXFMUGE3U0VsMTBYU3dxMnROYVRYay15S1FKRWZnOWE1NGVYUW14NU9zaTBSWndfS1ZCb0xNaUd2Y3ZDZTBKUnhmOUEyekxwcjBVaE1POXlrVnlFWmZBV2hWVlVBOXNDbklOdHFQMWNuSFQ0Wnc3RmRFQml6dEVkNG5oMHgzVTdQ?oc=5"
+    },
+    {
+      "source": "Euronews.com",
+      "tag": "Ransomware",
+      "date": "10.12 11:00",
+      "ts": 1796889600,
+      "title": "Nestlé veri ihlali incelemesinde: Hackerlar 80 milyon dolar kripto fidye istedi - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnVLckFSaEE3SDFxX0dEU1ZxUXdtSnhHRnBoeTVsQnEzN1BTMDFIQ0EzeEsyeWRpMEdwZGhnQ2hFUjdkeW5uNmFoWnF3Z3E2TUVsSDAta3JyaEpMTlhZUHR3YlVpb0lEdmRxdnZ6c201WUxHZWR4THoydWZFNWNRQmtmZW5ZeFMzcm1GNy1WZ3J2d20yMjlLSVZxQmplU2tFZnhkeW9NQzJPeFlfQnV5MUlLUQ?oc=5"
+    },
+    {
+      "source": "Pasquale Pillitteri",
+      "tag": "Siber Güvenlik",
+      "date": "10.12 11:00",
+      "ts": 1796889600,
+      "title": "Nestlé hacker saldırısını doğruladı, çalışan ve tüketici verileri çalındı - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkM0Q3Jmampma0lNeFd0M01rR3RzOGNuWTlfRmV4MmhTWjJvT0hjVmFLQ0NLdHZDT0dObm91SVNocER3X1JuRDFlLVgxaERPbTIxalJxcWs2V2F6Y2JHWHZTM2pkUDZrbUw0aUYzUU5tOUxKTnEyRklsQy13Q1ppUTNfdVlLd2wycEVrSnMwa3lIeDQ?oc=5"
+    },
+    {
+      "source": "Pasquale Pillitteri",
+      "tag": "Siber Güvenlik",
+      "date": "09.12 11:00",
+      "ts": 1796803200,
+      "title": "Australia Post'a siber saldırı, 5 milyon müşterinin verileri ifşa oldu - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXZYNW9Xei04TE9DYUIxSC1QcklxM2NLRnB1eE9fOHFldUVyM1I0OTg5V0k4QWdwWGlJY25uVERpN282WmRHbjU1TWFEdWFjSjJCSU5RMW9KMF9aQlp0V0tEVTRNNjFEbmlscjNMd3J6MzlBTThqNzNRdWhBejRlc0gxRWNkUUxNdHVfbFkzMUd5ZTQ?oc=5"
+    },
+    {
+      "source": "ÇözümPark",
+      "tag": "Siber Güvenlik",
+      "date": "09.12 11:00",
+      "ts": 1796803200,
+      "title": "Nestlé, İki Siber Suç Grubunun Veri Hırsızlığı İddialarını Araştırıyor - ÇözümPark",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLThqdHZlbEFNMVFMaGdpV2UwT0hUbjdQd3h2dmNuNm9xaVp3cmFJbnBDV2N2ckYyZE9CMXlKeXpkV1pXdXlxdElUWUg2RWZwdk43UmVrUHNPcnZrc25kTG9GVEZKNjhvT2NjVlNDcmt5ekllSDdfQXBwSXYzb2FUNDB2Y0hNNmtFeHFzVjc4NWN4ZWJnM2E4UW5KWng?oc=5"
+    },
+    {
+      "source": "Pasquale Pillitteri",
+      "tag": "Veri İhlali",
+      "date": "07.12 11:00",
+      "ts": 1796630400,
+      "title": "Rakuten üye verileri dark web üzerinde satışta, sızıntı doğrulanmadı - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX1FwZDNSTXJ6aGlya2JteW5EbVRSQlhGM1VvcTZMcVAwS29LUnloREhsLWRPTFBEZ1o4X2tudDFLTGtqa0lMZTQwaWphc3RkUDVmWUpPbzVQdHBxMk9WRUpFdUN1dVpReVVTUktOdTFtQU5mbVg2VkpQbGd2czZ4NjY4WFRZbm9Sb210eDh2RQ?oc=5"
+    },
+    {
+      "source": "TechInside",
+      "tag": "Veri İhlali",
+      "date": "07.12 07:26",
+      "ts": 1796617608,
+      "title": "Liberty Mutual veri ihlali: Redwire grubu iddia ediyor - TechInside",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HTWFqcHJjNjFLeU0zUTgwUXJ2T0ppUmZSQmtKYzhnUDY5aFczUjZyLXdNYmJKLUZUQTMzVGJPdFI0cHczZ0FNbE9Lc0M2ek1paXAzczV5LUVJUlpxSldWeHdlN3RtNkxzamhCa2tR?oc=5"
+    },
+    {
+      "source": "Avrupa Gazete",
+      "tag": "Siber Güvenlik",
+      "date": "04.12 11:00",
+      "ts": 1796371200,
+      "title": "DoorDash'e yapay zekâ destekli siber saldırı: Kullanıcıların kişisel verileri ele geçirildi - Avrupa Gazete",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOU5JWlNvOW9OQldPYUpQMUc1WWw3V2xURUpaMy1qOHpTb0JHYjdBRFh5X1hiT1gyVUMtV0RHRjhCZGlIMk9VOVpJSnJJY29acU52SUdnNXJNZUdaNGlqcVZCRGUwaUxqZk51LXRhYlFaejlXZXV0ZjU0M0hkTG5NQXJSc0NuZTN1MzV5WWdWVTB5a0Q2amM4ZjlMWm5UbXhpcnh4TTJqd0w5cnAyN3IxQ29FdjcxSEVuQks3OA?oc=5"
+    },
+    {
+      "source": "Vietnam.vn",
+      "tag": "Phishing / IAM",
+      "date": "01.12 11:00",
+      "ts": 1796112000,
+      "title": "Viettel Siber Güvenlik, işletmelerin web sitelerini kimlik avı ve DDoS saldırılarına karşı korur. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWWg3WEsxVnNHd0V3XzRPdEo2bU9TWUpzVkhwTXotaVVwWUo4UmYwU1J5bGw0elJ1OFNmZmNmX3lwOW5IcEdxNjMxRkVUdWF3RXlHRVZrUmU5MjZYb3pkSzJuUGhfTU1RRjY1bzBIZHNZbHBOUEZFSlJDN19WWXpaUEZPcnZRUEpWUkJmaGxmY2hzVVhBRDg4aW9IRWZWem8?oc=5"
+    },
+    {
+      "source": "İşçi Haber",
+      "tag": "Phishing / IAM",
+      "date": "01.12 11:00",
+      "ts": 1796112000,
+      "title": "Instagram kullanıcılarını hedef alan kimlik avı tuzağı nedir? - İşçi Haber",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTNmNDI3QmdyTW5FdHVHV011LWtfU1NnNjBXcGVJUExsSEE0b2htUWJPemRXNlJUdzE2bVNKLVEyT2xqaThwSVU0V0hmUS1BWURaSXNNTEZLNGI5c3BBTzRuMGdmMHNBNC1IaHQwaEp6X3NRcFBjVXQ0bFN1aThiTFQ4YVplYlZkQ29yak93cjNSQjFlX0hSaXFjYWo2Q0RlaVhaY2dn?oc=5"
+    },
+    {
+      "source": "STAR - Haberler",
+      "tag": "Siber Güvenlik",
+      "date": "28.11 11:00",
+      "ts": 1795852800,
+      "title": "﻿Hedeflerinde ABD'li X Corp. vardı! İstanbul'da hacker avı: 4 gözaltı - STAR - Haberler",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXBPdVpfeDNCcXY0X2tGdjBGenlKRGRKTi16ZGFaSkFTX1NLT0RuQnIzdEUtSTk4ZzBIelhuYVNOX2VKckF5S3FyOGEwcEVIX2tWSTRUMnRzVzREZmM4ejg3YkkxLXdRUDEyVzhKbVZjQzZBSzlKck0taHliSnA0amxLYnFZZ2E3N2ZVMUFpQXhMQUJTRXpvR2JFVUVfLXZaamVjRDl1MzJEdE9W0gGvAUFVX3lxTE1ESGNkcm9KSTJTbV85UUp0Yjhqbk8xYVdlVFA0TVQ3MHR0b2gwWEQycU9hY0VKZEtPdlpfb014UUpwWnlsTFJlcTNoUU41ZjBjLVVuWWxObkdVN3U2YlVWUkMtazM5VWEzNGlYN181bW5rR2pJb1pOVU9DU2pmcGtqODdyVi1zSzBTTkZveER6X21abklmb29vZWdDUThCRS1KcGlnWm5YQ2s2U21WNjQ?oc=5"
+    },
+    {
+      "source": "BirGün Gazetesi",
+      "tag": "Siber Güvenlik",
+      "date": "26.11 11:00",
+      "ts": 1795680000,
+      "title": "1Password'a siber saldırı: Müşteri bilgileri ele geçirildi - BirGün Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXdEWkh1MnpaNlk3Q3BWV3NacngtWWxKdDVJdlJabk1NRzV2RnV4QWQ2Sk5hZU15N3JFbUtpMDFBdFRQZDkyOWVpWnFyZWVsdXM5UnViNnl3SWdPSU43QVF1YkllZ1NNUks3cTkwemJIV252T2ljVTR5YlAyQTN5Q1YzbFhXSERfWWlnZnd5cTVVVHFPekFrVA?oc=5"
+    },
+    {
+      "source": "Trabzon Haber Merkezi",
+      "tag": "Siber Güvenlik",
+      "date": "25.11 11:00",
+      "ts": 1795593600,
+      "title": "Kaspersky GTA VI Heyecanını Fırsata Çeviren 27 Binden Fazla Siber Saldırı Tespit Etti - Trabzon Haber Merkezi",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlNOcDdLN1A4YUFwRkhiaDd5SWR4amlLVkwxbmtIZ3lZUGMwRk9BblI1MnVWMVFVeUd2Q0dWVDA0ME5uYzJhRzZmRFBORlNzQ3UtcWEyZjltM1d2c0tWX2RsWkh2dmxFZG43QXNodWR6Q0M1dVpRWXZxay1IOFl2bUtteUV2VEFTWDhncmdSZGF3cmNHZUdXS3JfaVc5dm15Q3llLWlNcUl2MW43V3Nuckc0QjAwLTNwek5LdzlXZThFS2lYQ25jSA?oc=5"
+    },
+    {
+      "source": "Foreks.com",
+      "tag": "Phishing / IAM",
+      "date": "24.11 11:00",
+      "ts": 1795507200,
+      "title": "Black Friday öncesi siber alarm: Kimlik avı saldırıları yüzde 198 arttı - Foreks.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUHJrSnlVbVBDVUlSdjBRNEF4amZrU2E4M19BX3ZjR29idzlObWxwUnktUURSd09lWU85YjBUQmtULUZZakRVUEY0UFVkNXpLQmJMeDJJbmZiaHpGWTUtaDZoZTRieENWMVd5MTdaeEVuRUxxWi1CbXNnSDlUV2Z6T1JILVdjcDhucnVMRXJEekIta2RJOGRyMjZaaGVwMzlPaGExcXRGQ0JDX2xtNWhGZFpFLV9BNTdYS1RPYzNsUWYxeldoMG5VNDdRTVlfR1VWOWpmUVV3U25US1dmMk5VZGhpLUhoUQ?oc=5"
+    },
+    {
+      "source": "Habertürk",
+      "tag": "Siber Güvenlik",
+      "date": "23.11 11:00",
+      "ts": 1795420800,
+      "title": "GTA VI heyecanını fırsata çevirdiler: 27 bin siber saldırı tespit edildi - Teknoloji ve Bilim Haberleri - Habertürk",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWmlZZW1kRG0zUFdsZzlqajZ1dXNQOHBVU2Q0ZDRjQ3c2UE1Yb1B0Z3JjSnpEcXNLSmtnM2M3WlE3MHVRTm9YbnFVeGhpZ0NlZGZDZkFaS3pyT0hUdmdvc2xpODVNbWFGaDl5R1ZLWWY3SW5lUUxZZmFfZDJ0U3dJYy11Sklzai1TcEFKRjNycDZCZy0zOUUxcmdiVWFhN0hZSlNmcmFweEhiVUlLYmxhbFhTVQ?oc=5"
+    },
+    {
+      "source": "Haber Gündemim",
+      "tag": "Siber Güvenlik",
+      "date": "23.11 11:00",
+      "ts": 1795420800,
+      "title": "GTA VI için sahte kurulumlara karşı 27.416 siber saldırı tespit edildi - Haber Gündemim",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbE1VU0FRTDFoeXZaWVNUTEhTUGVsblgwQWVTZ1U2ZVduYkRQTXBsRV9iMlcxNmlHa2h6cFpYOG11bjFNZU1hSDJHd1oycldET0RDUVpRaEhESFphRTVpbkZxSFNCRDlVYktyVnhvRW9jd3QybHFibDBZWGp0Tk5TeTZldTJiRmJxakZWOUJwckNCT3NlRnF6MnhSaWllUUtWYVE4emx6V0RscUhZTS1qN244SGVLSkZtU2c?oc=5"
     }
   ],
   "en": [
+    {
+      "source": "Malwarebytes",
+      "tag": "Threat Intel",
+      "date": "21.12 19:14",
+      "ts": 1797869668,
+      "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on"
+    },
     {
       "source": "BleepingComputer",
       "tag": "Phishing / IAM",
@@ -58,6 +362,14 @@
       "ts": 1797868881,
       "title": "LastPass warns of new phishing attacks targeting master passwords",
       "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+    },
+    {
+      "source": "CyberScoop",
+      "tag": "Zero-Day / CVE",
+      "date": "21.12 18:53",
+      "ts": 1797868437,
+      "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
+      "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/"
     },
     {
       "source": "The Hacker News",
@@ -74,6 +386,14 @@
       "ts": 1797849610,
       "title": "British Tax Agency Data Breach Impacts 8.5 Million",
       "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+    },
+    {
+      "source": "Help Net Security",
+      "tag": "Malware / APT",
+      "date": "21.12 09:30",
+      "ts": 1797834656,
+      "title": "RedAmon: Open-source AI penetration testing",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/"
     },
     {
       "source": "BleepingComputer",
@@ -172,6 +492,78 @@
       "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     },
     {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "18.12 09:00",
+      "ts": 1797573654,
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 08:21",
+      "ts": 1797571303,
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 08:21",
+      "ts": 1797571286,
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 08:18",
+      "ts": 1797571099,
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "17.12 22:48",
+      "ts": 1797536901,
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Malware / APT",
+      "date": "17.12 21:55",
+      "ts": 1797533747,
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Malware / APT",
+      "date": "17.12 16:51",
+      "ts": 1797515479,
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Malware / APT",
+      "date": "17.12 15:57",
+      "ts": 1797512261,
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Advisory",
+      "date": "17.12 15:40",
+      "ts": 1797511200,
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+    },
+    {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
@@ -212,12 +604,100 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
     },
     {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+    },
+    {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
+    },
+    {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "OFFIS DCMTK",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+    },
+    {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "Netis Systems MW5360",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+    },
+    {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "LPD-MAX LPD-503",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+    },
+    {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+    },
+    {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "source": "CyberScoop",
+      "tag": "Malware / APT",
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "Vibecoding comes to the mercenary spyware business",
+      "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/"
+    },
+    {
+      "source": "Malwarebytes",
+      "tag": "Veri İhlali",
+      "date": "17.12 14:51",
+      "ts": 1797508260,
+      "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details"
+    },
+    {
+      "source": "Graham Cluley",
+      "tag": "Malware / APT",
+      "date": "17.12 10:27",
+      "ts": 1797492443,
+      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+      "url": "https://grahamcluley.com/smashing-security-podcast-497/"
+    },
+    {
       "source": "Dark Reading",
       "tag": "Threat Intel",
       "date": "17.12 01:23",
       "ts": 1797459797,
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
       "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
+    },
+    {
+      "source": "CyberScoop",
+      "tag": "Malware / APT",
+      "date": "17.12 00:09",
+      "ts": 1797455371,
+      "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+      "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/"
     },
     {
       "source": "Dark Reading",
@@ -236,12 +716,228 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover"
     },
     {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "16.12 15:00",
+      "ts": 1797422400,
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+    },
+    {
       "source": "Krebs on Security",
       "tag": "Zero-Day / CVE",
       "date": "16.12 06:00",
       "ts": 1797390029,
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Ransomware",
+      "date": "16.12 01:27",
+      "ts": 1797373640,
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Phishing / IAM",
+      "date": "16.12 01:06",
+      "ts": 1797372405,
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+    },
+    {
+      "source": "Unit 42",
+      "tag": "Malware / APT",
+      "date": "15.12 18:00",
+      "ts": 1797346808,
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
+    },
+    {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "15.12 15:00",
+      "ts": 1797336000,
+      "title": "Siemens Polarion",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Phishing / IAM",
+      "date": "14.12 23:49",
+      "ts": 1797281399,
+      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Ransomware",
+      "date": "12.12 00:13",
+      "ts": 1797023610,
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+    },
+    {
+      "source": "Unit 42",
+      "tag": "Zero-Day / CVE",
+      "date": "11.12 21:38",
+      "ts": 1797014309,
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+    },
+    {
+      "source": "Krebs on Security",
+      "tag": "Malware / APT",
+      "date": "11.12 16:07",
+      "ts": 1796994454,
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
+    },
+    {
+      "source": "Graham Cluley",
+      "tag": "Ransomware",
+      "date": "11.12 10:22",
+      "ts": 1796973751,
+      "title": "Emperador ransomware: What you need to know",
+      "url": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know"
+    },
+    {
+      "source": "Talos Intelligence",
+      "tag": "Zero-Day / CVE",
+      "date": "11.12 04:30",
+      "ts": 1796952630,
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Ransomware",
+      "date": "10.12 19:33",
+      "ts": 1796920382,
+      "title": "Emperador Ransomware Attack Spills From One Company to Another",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
+    },
+    {
+      "source": "Google Cloud Threat",
+      "tag": "Zero-Day / CVE",
+      "date": "10.12 13:00",
+      "ts": 1796896800,
+      "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    },
+    {
+      "source": "Talos Intelligence",
+      "tag": "Zero-Day / CVE",
+      "date": "10.12 03:22",
+      "ts": 1796862139,
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Zero-Day / CVE",
+      "date": "10.12 01:52",
+      "ts": 1796856725,
+      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+    },
+    {
+      "source": "Krebs on Security",
+      "tag": "Zero-Day / CVE",
+      "date": "09.12 03:42",
+      "ts": 1796776934,
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Zero-Day / CVE",
+      "date": "09.12 01:35",
+      "ts": 1796769306,
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
+    },
+    {
+      "source": "Talos Intelligence",
+      "tag": "Zero-Day / CVE",
+      "date": "09.12 00:47",
+      "ts": 1796766473,
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Malware / APT",
+      "date": "08.12 18:35",
+      "ts": 1796744121,
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Zero-Day / CVE",
+      "date": "08.12 01:53",
+      "ts": 1796684001,
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Phishing / IAM",
+      "date": "08.12 00:35",
+      "ts": 1796679347,
+      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures"
+    },
+    {
+      "source": "Dark Reading",
+      "tag": "Zero-Day / CVE",
+      "date": "07.12 18:55",
+      "ts": 1796658918,
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+    },
+    {
+      "source": "Unit 42",
+      "tag": "Phishing / IAM",
+      "date": "04.12 02:00",
+      "ts": 1796338813,
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+    },
+    {
+      "source": "Talos Intelligence",
+      "tag": "Phishing / IAM",
+      "date": "03.12 14:00",
+      "ts": 1796295600,
+      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
+    },
+    {
+      "source": "Unit 42",
+      "tag": "Ransomware",
+      "date": "02.12 18:00",
+      "ts": 1796223642,
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    },
+    {
+      "source": "Unit 42",
+      "tag": "Threat Intel",
+      "date": "02.12 02:00",
+      "ts": 1796166043,
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/"
+    },
+    {
+      "source": "Unit 42",
+      "tag": "Zero-Day / CVE",
+      "date": "25.11 02:00",
+      "ts": 1795561214,
+      "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+      "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/"
     }
   ]
 }

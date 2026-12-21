@@ -1,4 +1,1071 @@
 {
-  "updated_at": "",
-  "items": []
+  "updated_at": "21.12.2026 21:10",
+  "tr": [
+    {
+      "id": "XNbnzHBg6bo",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Abi ben, Claude Yerine Niye GPT Kullanıyorum?",
+      "date": "15.12 19:00",
+      "ts": 1797350412,
+      "url": "https://www.youtube.com/watch?v=XNbnzHBg6bo"
+    },
+    {
+      "id": "Za7CbWkS9WM",
+      "lang": "tr",
+      "channel": "Bebar Bilim",
+      "title": "Kuantum Kıyameti: Kuantum Bilgisayar Bütün Şifreleri Kırdığında",
+      "date": "13.12 09:00",
+      "ts": 1797141629,
+      "url": "https://www.youtube.com/watch?v=Za7CbWkS9WM"
+    },
+    {
+      "id": "Qz6vXRf6fcM",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Kod Yazdırıyordum, İş Animeye Döndü",
+      "date": "09.12 17:30",
+      "ts": 1796826634,
+      "url": "https://www.youtube.com/watch?v=Qz6vXRf6fcM"
+    },
+    {
+      "id": "DCzJbYcK-_w",
+      "lang": "tr",
+      "channel": "Bebar Bilim",
+      "title": "Dünya'daki Suyun Kaynağı Bulundu",
+      "date": "07.12 17:23",
+      "ts": 1796653425,
+      "url": "https://www.youtube.com/watch?v=DCzJbYcK-_w"
+    },
+    {
+      "id": "cdGvFnwqJZs",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "HERKESİN SORDUĞU KARAKTERİ CANLANDIRDIM!",
+      "date": "07.12 17:00",
+      "ts": 1796652039,
+      "url": "https://www.youtube.com/watch?v=cdGvFnwqJZs"
+    },
+    {
+      "id": "Q3Q526CvRUg",
+      "lang": "tr",
+      "channel": "Bebar Bilim",
+      "title": "Bu Hafta Dünya Değişti - Kriptografi ve Yapay Zeka",
+      "date": "03.12 18:08",
+      "ts": 1796310511,
+      "url": "https://www.youtube.com/watch?v=Q3Q526CvRUg"
+    },
+    {
+      "id": "HjpOjMdxCyU",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "“Abi AI Kontrol Etti, Güvenli” Diyorsan Bu Video Sana!",
+      "date": "01.12 19:00",
+      "ts": 1796140827,
+      "url": "https://www.youtube.com/watch?v=HjpOjMdxCyU"
+    },
+    {
+      "id": "fV3D2LlGhZg",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "AI İLE BUGÜN İŞ KURSAM BÖYLE BAŞLARDIM..",
+      "date": "17.11 18:00",
+      "ts": 1794927606,
+      "url": "https://www.youtube.com/watch?v=fV3D2LlGhZg"
+    },
+    {
+      "id": "_mFaBrLWC3o",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "CLAUDE’U BUGÜN ÖĞRENSEM BÖYLE BAŞLARDIM..",
+      "date": "10.11 18:00",
+      "ts": 1794322830,
+      "url": "https://www.youtube.com/watch?v=_mFaBrLWC3o"
+    },
+    {
+      "id": "sj3Fwgtzet4",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "EYYY SİBER GÜVENLİKÇİLER, ŞİMDİ NANEYİ YEMEDİK Mİ?",
+      "date": "03.11 18:00",
+      "ts": 1793718000,
+      "url": "https://www.youtube.com/watch?v=sj3Fwgtzet4"
+    },
+    {
+      "id": "VmatvdMAZrg",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "İŞ ARAMAKTAN BIKTIM. YAPAY ZEKÂYA DEVRETTİM!",
+      "date": "29.10 19:00",
+      "ts": 1793289636,
+      "url": "https://www.youtube.com/watch?v=VmatvdMAZrg"
+    },
+    {
+      "id": "F4swl05RHU4",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "la yoksa bunlar bizi mi yiyo?",
+      "date": "21.10 19:00",
+      "ts": 1792598408,
+      "url": "https://www.youtube.com/watch?v=F4swl05RHU4"
+    },
+    {
+      "id": "FDJqi8tF34w",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "5 Yapay Zekâyı Yarıştırdım, Gerçek Koça Kontrol Ettirdim..",
+      "date": "20.10 18:00",
+      "ts": 1792508424,
+      "url": "https://www.youtube.com/watch?v=FDJqi8tF34w"
+    },
+    {
+      "id": "FAmjZxdMxMY",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Nazikce HACKle ;)",
+      "date": "18.10 19:00",
+      "ts": 1792339234,
+      "url": "https://www.youtube.com/watch?v=FAmjZxdMxMY"
+    },
+    {
+      "id": "PMFBs1Gg4EE",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "bu kosu hic yapilmadi... gorduklerinize inanmayin bak ;)",
+      "date": "14.10 19:00",
+      "ts": 1791993617,
+      "url": "https://www.youtube.com/watch?v=PMFBs1Gg4EE"
+    },
+    {
+      "id": "R9uCstqR36M",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Kardiyovaskuler olarak Hacklenmeyin 😂",
+      "date": "10.10 21:00",
+      "ts": 1791655225,
+      "url": "https://www.youtube.com/watch?v=R9uCstqR36M"
+    },
+    {
+      "id": "GFf215C6zU8",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Bir fikir soyledik, ortaya sirket cikti!!!",
+      "date": "07.10 19:00",
+      "ts": 1791388816,
+      "url": "https://www.youtube.com/watch?v=GFf215C6zU8"
+    },
+    {
+      "id": "9AJlmeba4oA",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Onu Bunu Bırakın da Kaç Token Veriyonuz?",
+      "date": "16.09 19:00",
+      "ts": 1789574404,
+      "url": "https://www.youtube.com/watch?v=9AJlmeba4oA"
+    },
+    {
+      "id": "F1QNk9lABwI",
+      "lang": "tr",
+      "channel": "siberköprü",
+      "title": "Şifre Kırma Sanatı | Kriptografi Nedir?",
+      "date": "06.07 00:00",
+      "ts": 1751750400,
+      "url": "https://youtu.be/F1QNk9lABwI"
+    }
+  ],
+  "en": [
+    {
+      "id": "qgrZ2Em2sp8",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "DNS TXT Staging",
+      "date": "20.12 20:02",
+      "ts": 1797786168,
+      "url": "https://www.youtube.com/watch?v=qgrZ2Em2sp8"
+    },
+    {
+      "id": "cK5fpqPtX6E",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Catching ClickFix Chains",
+      "date": "19.12 20:46",
+      "ts": 1797702381,
+      "url": "https://www.youtube.com/watch?v=cK5fpqPtX6E"
+    },
+    {
+      "id": "kTzxI8d_vQ0",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Give all your photos to AI……",
+      "date": "18.12 19:00",
+      "ts": 1797609635,
+      "url": "https://www.youtube.com/watch?v=kTzxI8d_vQ0"
+    },
+    {
+      "id": "GjPUCgL7YdA",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
+      "date": "18.12 18:15",
+      "ts": 1797606901,
+      "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA"
+    },
+    {
+      "id": "bjT93NoS_ZA",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "OSINT Capture the Flag!",
+      "date": "17.12 22:07",
+      "ts": 1797534420,
+      "url": "https://www.youtube.com/watch?v=bjT93NoS_ZA"
+    },
+    {
+      "id": "Z7rI-vjfLvo",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Stripe as C2?",
+      "date": "16.12 22:50",
+      "ts": 1797450607,
+      "url": "https://www.youtube.com/watch?v=Z7rI-vjfLvo"
+    },
+    {
+      "id": "UOmlck8Q148",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "AI Copilot is Leaking Data",
+      "date": "16.12 17:00",
+      "ts": 1797429639,
+      "url": "https://www.youtube.com/watch?v=UOmlck8Q148"
+    },
+    {
+      "id": "1Wr-ofTIT8s",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "NemesIIS added to CISA KEV live on stream",
+      "date": "16.12 16:42",
+      "ts": 1797428569,
+      "url": "https://www.youtube.com/watch?v=1Wr-ofTIT8s"
+    },
+    {
+      "id": "AFCkfNi4eHQ",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Malware Packaging Explained",
+      "date": "14.12 21:55",
+      "ts": 1797274525,
+      "url": "https://www.youtube.com/watch?v=AFCkfNi4eHQ"
+    },
+    {
+      "id": "xYiE5qLtfp0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "This GitHub Bug Report Hid a Secret Message for an AI Agent",
+      "date": "13.12 18:00",
+      "ts": 1797174014,
+      "url": "https://www.youtube.com/watch?v=xYiE5qLtfp0"
+    },
+    {
+      "id": "c0Q4TW7bVcY",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Do You Know What AI Is Running in Your Company Right Now?",
+      "date": "12.12 16:45",
+      "ts": 1797083117,
+      "url": "https://www.youtube.com/watch?v=c0Q4TW7bVcY"
+    },
+    {
+      "id": "TNzjxU_yfbY",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "CrocoRat Delivery Trick",
+      "date": "11.12 19:33",
+      "ts": 1797006795,
+      "url": "https://www.youtube.com/watch?v=TNzjxU_yfbY"
+    },
+    {
+      "id": "cY_L4BWX0P0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "AI Turns Stolen AWS Access Into a C2 Channel. Here's How",
+      "date": "11.12 18:00",
+      "ts": 1797001227,
+      "url": "https://www.youtube.com/watch?v=cY_L4BWX0P0"
+    },
+    {
+      "id": "uOl963VB3oA",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "This Malware Hides Inside a Google DNS Lookup",
+      "date": "11.12 17:00",
+      "ts": 1796997622,
+      "url": "https://www.youtube.com/watch?v=uOl963VB3oA"
+    },
+    {
+      "id": "Id6T3Bv5BKc",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
+      "date": "10.12 22:59",
+      "ts": 1796932765,
+      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc"
+    },
+    {
+      "id": "Tr6yWDB0f0c",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Patching NemesIIS Isn't Enough",
+      "date": "09.12 23:00",
+      "ts": 1796846430,
+      "url": "https://www.youtube.com/watch?v=Tr6yWDB0f0c"
+    },
+    {
+      "id": "wQmqdYomwac",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "nemesIIS",
+      "date": "09.12 21:49",
+      "ts": 1796842159,
+      "url": "https://www.youtube.com/watch?v=wQmqdYomwac"
+    },
+    {
+      "id": "tzsInx2b0wY",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Industrial Control Logic",
+      "date": "08.12 20:06",
+      "ts": 1796749573,
+      "url": "https://www.youtube.com/watch?v=tzsInx2b0wY"
+    },
+    {
+      "id": "c9PXZNY2zQ8",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+      "date": "08.12 09:34",
+      "ts": 1796711676,
+      "url": "https://www.youtube.com/watch?v=c9PXZNY2zQ8"
+    },
+    {
+      "id": "Qsh7MimQoVs",
+      "lang": "en",
+      "channel": "LiveOverflow",
+      "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+      "date": "07.12 20:30",
+      "ts": 1796664613,
+      "url": "https://www.youtube.com/watch?v=Qsh7MimQoVs"
+    },
+    {
+      "id": "pqTjVXF_1jc",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Cybersecurity Never Stops",
+      "date": "06.12 20:40",
+      "ts": 1796578842,
+      "url": "https://www.youtube.com/watch?v=pqTjVXF_1jc"
+    },
+    {
+      "id": "-NpQm8EsyDE",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Stop Giving AI Agents Full Access to Your PC",
+      "date": "06.12 18:00",
+      "ts": 1796569210,
+      "url": "https://www.youtube.com/watch?v=-NpQm8EsyDE"
+    },
+    {
+      "id": "7ho6vc1HCuE",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "The End of \"Set & Forget\" Security - Computerphile",
+      "date": "06.12 16:00",
+      "ts": 1796562030,
+      "url": "https://www.youtube.com/watch?v=7ho6vc1HCuE"
+    },
+    {
+      "id": "lOqIh3iZy6U",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Docker made a VM?? (Docker Sandboxes)",
+      "date": "06.12 02:16",
+      "ts": 1796512569,
+      "url": "https://www.youtube.com/watch?v=lOqIh3iZy6U"
+    },
+    {
+      "id": "wD6PIkC2mBg",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
+      "date": "05.12 20:30",
+      "ts": 1796491813,
+      "url": "https://www.youtube.com/watch?v=wD6PIkC2mBg"
+    },
+    {
+      "id": "GX-jicl6zig",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Minecraft VM Interface",
+      "date": "04.12 19:51",
+      "ts": 1796403076,
+      "url": "https://www.youtube.com/watch?v=GX-jicl6zig"
+    },
+    {
+      "id": "lu3m3ROlnfE",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
+      "date": "04.12 18:00",
+      "ts": 1796396405,
+      "url": "https://www.youtube.com/watch?v=lu3m3ROlnfE"
+    },
+    {
+      "id": "s4Fh_ETx6wE",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "n8n Just Made an AI Agent (and It's Open Source)",
+      "date": "02.12 21:30",
+      "ts": 1796236223,
+      "url": "https://www.youtube.com/watch?v=s4Fh_ETx6wE"
+    },
+    {
+      "id": "t_d8upMZmWE",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Kick a Hacker Off Your Network (Cisco ACL in 30 Seconds)",
+      "date": "02.12 02:37",
+      "ts": 1796168254,
+      "url": "https://www.youtube.com/watch?v=t_d8upMZmWE"
+    },
+    {
+      "id": "QabsECDD8ZM",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "You need to start hacking RIGHT NOW! (it's free) — DAY 1 TryHackMe 2026",
+      "date": "01.12 18:50",
+      "ts": 1796140202,
+      "url": "https://www.youtube.com/watch?v=QabsECDD8ZM"
+    },
+    {
+      "id": "_rUMZwo_bY0",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
+      "date": "28.11 03:26",
+      "ts": 1795825576,
+      "url": "https://www.youtube.com/watch?v=_rUMZwo_bY0"
+    },
+    {
+      "id": "oeDmO6Z-yns",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "My 5-Step AI Setup (Steal This)",
+      "date": "27.11 15:00",
+      "ts": 1795780805,
+      "url": "https://www.youtube.com/watch?v=oeDmO6Z-yns"
+    },
+    {
+      "id": "E4787_kbfZw",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "No Routers. No Cables. Still Networking.",
+      "date": "26.11 04:32",
+      "ts": 1795656769,
+      "url": "https://www.youtube.com/watch?v=E4787_kbfZw"
+    },
+    {
+      "id": "p0ZlaR-K5Xc",
+      "lang": "en",
+      "channel": "LiveOverflow",
+      "title": "Reversing the HEIC iPhone Photo Format // libheif",
+      "date": "23.11 18:38",
+      "ts": 1795448302,
+      "url": "https://www.youtube.com/watch?v=p0ZlaR-K5Xc"
+    },
+    {
+      "id": "qYwcI6rnpYA",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Free AI Security Training? Here’s How",
+      "date": "16.11 18:09",
+      "ts": 1794841747,
+      "url": "https://www.youtube.com/watch?v=qYwcI6rnpYA"
+    },
+    {
+      "id": "bIASLaYaFzQ",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Ban AI, Lose Google SEARCH?",
+      "date": "11.11 18:00",
+      "ts": 1794409237,
+      "url": "https://www.youtube.com/watch?v=bIASLaYaFzQ"
+    },
+    {
+      "id": "MlpxKxO3m48",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "The Fake Interview in Binance’s $6.3B Hack",
+      "date": "06.11 21:00",
+      "ts": 1793988010,
+      "url": "https://www.youtube.com/watch?v=MlpxKxO3m48"
+    },
+    {
+      "id": "IsQ-OuoxlUk",
+      "lang": "en",
+      "channel": "LiveOverflow",
+      "title": "How an Image Causes a Heap Buffer Overflow // libheif",
+      "date": "06.11 16:51",
+      "ts": 1793973113,
+      "url": "https://www.youtube.com/watch?v=IsQ-OuoxlUk"
+    },
+    {
+      "id": "38QbRUqTzrQ",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Copilot Told Researchers How to Hack It",
+      "date": "02.11 18:00",
+      "ts": 1793631603,
+      "url": "https://www.youtube.com/watch?v=38QbRUqTzrQ"
+    },
+    {
+      "id": "BzjtyyIOipA",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "This Is How NVIDIA's AI Mercedes Drives in Real Traffic",
+      "date": "30.10 18:00",
+      "ts": 1793372420,
+      "url": "https://www.youtube.com/watch?v=BzjtyyIOipA"
+    }
+  ],
+  "items": [
+    {
+      "id": "qgrZ2Em2sp8",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "DNS TXT Staging",
+      "date": "20.12 20:02",
+      "ts": 1797786168,
+      "url": "https://www.youtube.com/watch?v=qgrZ2Em2sp8"
+    },
+    {
+      "id": "cK5fpqPtX6E",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Catching ClickFix Chains",
+      "date": "19.12 20:46",
+      "ts": 1797702381,
+      "url": "https://www.youtube.com/watch?v=cK5fpqPtX6E"
+    },
+    {
+      "id": "kTzxI8d_vQ0",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Give all your photos to AI……",
+      "date": "18.12 19:00",
+      "ts": 1797609635,
+      "url": "https://www.youtube.com/watch?v=kTzxI8d_vQ0"
+    },
+    {
+      "id": "GjPUCgL7YdA",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
+      "date": "18.12 18:15",
+      "ts": 1797606901,
+      "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA"
+    },
+    {
+      "id": "bjT93NoS_ZA",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "OSINT Capture the Flag!",
+      "date": "17.12 22:07",
+      "ts": 1797534420,
+      "url": "https://www.youtube.com/watch?v=bjT93NoS_ZA"
+    },
+    {
+      "id": "Z7rI-vjfLvo",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Stripe as C2?",
+      "date": "16.12 22:50",
+      "ts": 1797450607,
+      "url": "https://www.youtube.com/watch?v=Z7rI-vjfLvo"
+    },
+    {
+      "id": "UOmlck8Q148",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "AI Copilot is Leaking Data",
+      "date": "16.12 17:00",
+      "ts": 1797429639,
+      "url": "https://www.youtube.com/watch?v=UOmlck8Q148"
+    },
+    {
+      "id": "1Wr-ofTIT8s",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "NemesIIS added to CISA KEV live on stream",
+      "date": "16.12 16:42",
+      "ts": 1797428569,
+      "url": "https://www.youtube.com/watch?v=1Wr-ofTIT8s"
+    },
+    {
+      "id": "XNbnzHBg6bo",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Abi ben, Claude Yerine Niye GPT Kullanıyorum?",
+      "date": "15.12 19:00",
+      "ts": 1797350412,
+      "url": "https://www.youtube.com/watch?v=XNbnzHBg6bo"
+    },
+    {
+      "id": "AFCkfNi4eHQ",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Malware Packaging Explained",
+      "date": "14.12 21:55",
+      "ts": 1797274525,
+      "url": "https://www.youtube.com/watch?v=AFCkfNi4eHQ"
+    },
+    {
+      "id": "xYiE5qLtfp0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "This GitHub Bug Report Hid a Secret Message for an AI Agent",
+      "date": "13.12 18:00",
+      "ts": 1797174014,
+      "url": "https://www.youtube.com/watch?v=xYiE5qLtfp0"
+    },
+    {
+      "id": "Za7CbWkS9WM",
+      "lang": "tr",
+      "channel": "Bebar Bilim",
+      "title": "Kuantum Kıyameti: Kuantum Bilgisayar Bütün Şifreleri Kırdığında",
+      "date": "13.12 09:00",
+      "ts": 1797141629,
+      "url": "https://www.youtube.com/watch?v=Za7CbWkS9WM"
+    },
+    {
+      "id": "c0Q4TW7bVcY",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Do You Know What AI Is Running in Your Company Right Now?",
+      "date": "12.12 16:45",
+      "ts": 1797083117,
+      "url": "https://www.youtube.com/watch?v=c0Q4TW7bVcY"
+    },
+    {
+      "id": "TNzjxU_yfbY",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "CrocoRat Delivery Trick",
+      "date": "11.12 19:33",
+      "ts": 1797006795,
+      "url": "https://www.youtube.com/watch?v=TNzjxU_yfbY"
+    },
+    {
+      "id": "cY_L4BWX0P0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "AI Turns Stolen AWS Access Into a C2 Channel. Here's How",
+      "date": "11.12 18:00",
+      "ts": 1797001227,
+      "url": "https://www.youtube.com/watch?v=cY_L4BWX0P0"
+    },
+    {
+      "id": "uOl963VB3oA",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "This Malware Hides Inside a Google DNS Lookup",
+      "date": "11.12 17:00",
+      "ts": 1796997622,
+      "url": "https://www.youtube.com/watch?v=uOl963VB3oA"
+    },
+    {
+      "id": "Id6T3Bv5BKc",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
+      "date": "10.12 22:59",
+      "ts": 1796932765,
+      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc"
+    },
+    {
+      "id": "Tr6yWDB0f0c",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Patching NemesIIS Isn't Enough",
+      "date": "09.12 23:00",
+      "ts": 1796846430,
+      "url": "https://www.youtube.com/watch?v=Tr6yWDB0f0c"
+    },
+    {
+      "id": "wQmqdYomwac",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "nemesIIS",
+      "date": "09.12 21:49",
+      "ts": 1796842159,
+      "url": "https://www.youtube.com/watch?v=wQmqdYomwac"
+    },
+    {
+      "id": "Qz6vXRf6fcM",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Kod Yazdırıyordum, İş Animeye Döndü",
+      "date": "09.12 17:30",
+      "ts": 1796826634,
+      "url": "https://www.youtube.com/watch?v=Qz6vXRf6fcM"
+    },
+    {
+      "id": "tzsInx2b0wY",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Industrial Control Logic",
+      "date": "08.12 20:06",
+      "ts": 1796749573,
+      "url": "https://www.youtube.com/watch?v=tzsInx2b0wY"
+    },
+    {
+      "id": "c9PXZNY2zQ8",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+      "date": "08.12 09:34",
+      "ts": 1796711676,
+      "url": "https://www.youtube.com/watch?v=c9PXZNY2zQ8"
+    },
+    {
+      "id": "Qsh7MimQoVs",
+      "lang": "en",
+      "channel": "LiveOverflow",
+      "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+      "date": "07.12 20:30",
+      "ts": 1796664613,
+      "url": "https://www.youtube.com/watch?v=Qsh7MimQoVs"
+    },
+    {
+      "id": "DCzJbYcK-_w",
+      "lang": "tr",
+      "channel": "Bebar Bilim",
+      "title": "Dünya'daki Suyun Kaynağı Bulundu",
+      "date": "07.12 17:23",
+      "ts": 1796653425,
+      "url": "https://www.youtube.com/watch?v=DCzJbYcK-_w"
+    },
+    {
+      "id": "cdGvFnwqJZs",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "HERKESİN SORDUĞU KARAKTERİ CANLANDIRDIM!",
+      "date": "07.12 17:00",
+      "ts": 1796652039,
+      "url": "https://www.youtube.com/watch?v=cdGvFnwqJZs"
+    },
+    {
+      "id": "pqTjVXF_1jc",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Cybersecurity Never Stops",
+      "date": "06.12 20:40",
+      "ts": 1796578842,
+      "url": "https://www.youtube.com/watch?v=pqTjVXF_1jc"
+    },
+    {
+      "id": "-NpQm8EsyDE",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Stop Giving AI Agents Full Access to Your PC",
+      "date": "06.12 18:00",
+      "ts": 1796569210,
+      "url": "https://www.youtube.com/watch?v=-NpQm8EsyDE"
+    },
+    {
+      "id": "7ho6vc1HCuE",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "The End of \"Set & Forget\" Security - Computerphile",
+      "date": "06.12 16:00",
+      "ts": 1796562030,
+      "url": "https://www.youtube.com/watch?v=7ho6vc1HCuE"
+    },
+    {
+      "id": "lOqIh3iZy6U",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Docker made a VM?? (Docker Sandboxes)",
+      "date": "06.12 02:16",
+      "ts": 1796512569,
+      "url": "https://www.youtube.com/watch?v=lOqIh3iZy6U"
+    },
+    {
+      "id": "wD6PIkC2mBg",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
+      "date": "05.12 20:30",
+      "ts": 1796491813,
+      "url": "https://www.youtube.com/watch?v=wD6PIkC2mBg"
+    },
+    {
+      "id": "GX-jicl6zig",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Minecraft VM Interface",
+      "date": "04.12 19:51",
+      "ts": 1796403076,
+      "url": "https://www.youtube.com/watch?v=GX-jicl6zig"
+    },
+    {
+      "id": "lu3m3ROlnfE",
+      "lang": "en",
+      "channel": "Computerphile",
+      "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
+      "date": "04.12 18:00",
+      "ts": 1796396405,
+      "url": "https://www.youtube.com/watch?v=lu3m3ROlnfE"
+    },
+    {
+      "id": "Q3Q526CvRUg",
+      "lang": "tr",
+      "channel": "Bebar Bilim",
+      "title": "Bu Hafta Dünya Değişti - Kriptografi ve Yapay Zeka",
+      "date": "03.12 18:08",
+      "ts": 1796310511,
+      "url": "https://www.youtube.com/watch?v=Q3Q526CvRUg"
+    },
+    {
+      "id": "s4Fh_ETx6wE",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "n8n Just Made an AI Agent (and It's Open Source)",
+      "date": "02.12 21:30",
+      "ts": 1796236223,
+      "url": "https://www.youtube.com/watch?v=s4Fh_ETx6wE"
+    },
+    {
+      "id": "t_d8upMZmWE",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Kick a Hacker Off Your Network (Cisco ACL in 30 Seconds)",
+      "date": "02.12 02:37",
+      "ts": 1796168254,
+      "url": "https://www.youtube.com/watch?v=t_d8upMZmWE"
+    },
+    {
+      "id": "HjpOjMdxCyU",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "“Abi AI Kontrol Etti, Güvenli” Diyorsan Bu Video Sana!",
+      "date": "01.12 19:00",
+      "ts": 1796140827,
+      "url": "https://www.youtube.com/watch?v=HjpOjMdxCyU"
+    },
+    {
+      "id": "QabsECDD8ZM",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "You need to start hacking RIGHT NOW! (it's free) — DAY 1 TryHackMe 2026",
+      "date": "01.12 18:50",
+      "ts": 1796140202,
+      "url": "https://www.youtube.com/watch?v=QabsECDD8ZM"
+    },
+    {
+      "id": "_rUMZwo_bY0",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
+      "date": "28.11 03:26",
+      "ts": 1795825576,
+      "url": "https://www.youtube.com/watch?v=_rUMZwo_bY0"
+    },
+    {
+      "id": "oeDmO6Z-yns",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "My 5-Step AI Setup (Steal This)",
+      "date": "27.11 15:00",
+      "ts": 1795780805,
+      "url": "https://www.youtube.com/watch?v=oeDmO6Z-yns"
+    },
+    {
+      "id": "E4787_kbfZw",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "No Routers. No Cables. Still Networking.",
+      "date": "26.11 04:32",
+      "ts": 1795656769,
+      "url": "https://www.youtube.com/watch?v=E4787_kbfZw"
+    },
+    {
+      "id": "p0ZlaR-K5Xc",
+      "lang": "en",
+      "channel": "LiveOverflow",
+      "title": "Reversing the HEIC iPhone Photo Format // libheif",
+      "date": "23.11 18:38",
+      "ts": 1795448302,
+      "url": "https://www.youtube.com/watch?v=p0ZlaR-K5Xc"
+    },
+    {
+      "id": "fV3D2LlGhZg",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "AI İLE BUGÜN İŞ KURSAM BÖYLE BAŞLARDIM..",
+      "date": "17.11 18:00",
+      "ts": 1794927606,
+      "url": "https://www.youtube.com/watch?v=fV3D2LlGhZg"
+    },
+    {
+      "id": "qYwcI6rnpYA",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Free AI Security Training? Here’s How",
+      "date": "16.11 18:09",
+      "ts": 1794841747,
+      "url": "https://www.youtube.com/watch?v=qYwcI6rnpYA"
+    },
+    {
+      "id": "bIASLaYaFzQ",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Ban AI, Lose Google SEARCH?",
+      "date": "11.11 18:00",
+      "ts": 1794409237,
+      "url": "https://www.youtube.com/watch?v=bIASLaYaFzQ"
+    },
+    {
+      "id": "_mFaBrLWC3o",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "CLAUDE’U BUGÜN ÖĞRENSEM BÖYLE BAŞLARDIM..",
+      "date": "10.11 18:00",
+      "ts": 1794322830,
+      "url": "https://www.youtube.com/watch?v=_mFaBrLWC3o"
+    },
+    {
+      "id": "MlpxKxO3m48",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "The Fake Interview in Binance’s $6.3B Hack",
+      "date": "06.11 21:00",
+      "ts": 1793988010,
+      "url": "https://www.youtube.com/watch?v=MlpxKxO3m48"
+    },
+    {
+      "id": "IsQ-OuoxlUk",
+      "lang": "en",
+      "channel": "LiveOverflow",
+      "title": "How an Image Causes a Heap Buffer Overflow // libheif",
+      "date": "06.11 16:51",
+      "ts": 1793973113,
+      "url": "https://www.youtube.com/watch?v=IsQ-OuoxlUk"
+    },
+    {
+      "id": "sj3Fwgtzet4",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "EYYY SİBER GÜVENLİKÇİLER, ŞİMDİ NANEYİ YEMEDİK Mİ?",
+      "date": "03.11 18:00",
+      "ts": 1793718000,
+      "url": "https://www.youtube.com/watch?v=sj3Fwgtzet4"
+    },
+    {
+      "id": "38QbRUqTzrQ",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Copilot Told Researchers How to Hack It",
+      "date": "02.11 18:00",
+      "ts": 1793631603,
+      "url": "https://www.youtube.com/watch?v=38QbRUqTzrQ"
+    },
+    {
+      "id": "BzjtyyIOipA",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "This Is How NVIDIA's AI Mercedes Drives in Real Traffic",
+      "date": "30.10 18:00",
+      "ts": 1793372420,
+      "url": "https://www.youtube.com/watch?v=BzjtyyIOipA"
+    },
+    {
+      "id": "VmatvdMAZrg",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "İŞ ARAMAKTAN BIKTIM. YAPAY ZEKÂYA DEVRETTİM!",
+      "date": "29.10 19:00",
+      "ts": 1793289636,
+      "url": "https://www.youtube.com/watch?v=VmatvdMAZrg"
+    },
+    {
+      "id": "F4swl05RHU4",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "la yoksa bunlar bizi mi yiyo?",
+      "date": "21.10 19:00",
+      "ts": 1792598408,
+      "url": "https://www.youtube.com/watch?v=F4swl05RHU4"
+    },
+    {
+      "id": "FDJqi8tF34w",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "5 Yapay Zekâyı Yarıştırdım, Gerçek Koça Kontrol Ettirdim..",
+      "date": "20.10 18:00",
+      "ts": 1792508424,
+      "url": "https://www.youtube.com/watch?v=FDJqi8tF34w"
+    },
+    {
+      "id": "FAmjZxdMxMY",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Nazikce HACKle ;)",
+      "date": "18.10 19:00",
+      "ts": 1792339234,
+      "url": "https://www.youtube.com/watch?v=FAmjZxdMxMY"
+    },
+    {
+      "id": "PMFBs1Gg4EE",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "bu kosu hic yapilmadi... gorduklerinize inanmayin bak ;)",
+      "date": "14.10 19:00",
+      "ts": 1791993617,
+      "url": "https://www.youtube.com/watch?v=PMFBs1Gg4EE"
+    },
+    {
+      "id": "R9uCstqR36M",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Kardiyovaskuler olarak Hacklenmeyin 😂",
+      "date": "10.10 21:00",
+      "ts": 1791655225,
+      "url": "https://www.youtube.com/watch?v=R9uCstqR36M"
+    },
+    {
+      "id": "GFf215C6zU8",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Bir fikir soyledik, ortaya sirket cikti!!!",
+      "date": "07.10 19:00",
+      "ts": 1791388816,
+      "url": "https://www.youtube.com/watch?v=GFf215C6zU8"
+    },
+    {
+      "id": "9AJlmeba4oA",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "Onu Bunu Bırakın da Kaç Token Veriyonuz?",
+      "date": "16.09 19:00",
+      "ts": 1789574404,
+      "url": "https://www.youtube.com/watch?v=9AJlmeba4oA"
+    },
+    {
+      "id": "F1QNk9lABwI",
+      "lang": "tr",
+      "channel": "siberköprü",
+      "title": "Şifre Kırma Sanatı | Kriptografi Nedir?",
+      "date": "06.07 00:00",
+      "ts": 1751750400,
+      "url": "https://youtu.be/F1QNk9lABwI"
+    }
+  ]
 }
