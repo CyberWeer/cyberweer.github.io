@@ -6,389 +6,394 @@
   <title>CyberWeer — Siber Güvenlik Akışı</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #080605;
-      --surface: #120d0a;
-      --surface-2: #19120e;
-      --line: rgba(214, 152, 94, 0.18);
-      --line-strong: rgba(228, 170, 114, 0.52);
-      --copper: #d6985e;
-      --copper-light: #f0be8c;
-      --text: #f5efe9;
-      --muted: #a69484;
+      --bg: #0c0806;
+      --paper: #140e0a;
+      --paper-2: #1b130e;
+      --ink: #f4ece4;
+      --muted: #b39f8e;
+      --copper: #d5975c;
+      --copper-bright: #f2be8a;
+      --rule: rgba(213, 151, 92, 0.24);
+      --rule-strong: rgba(242, 190, 138, 0.55);
+      --rail-w: 170px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background: var(--bg);
-      color: var(--text);
+      color: var(--ink);
       font-family: "Inter", system-ui, sans-serif;
       min-height: 100vh;
       overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
     }
 
-    .rail {
+    /* Sabit Sol / Sağ Kenar Panelleri (asla kaybolmaz) */
+    .side-rail {
       position: fixed;
       top: 0;
       bottom: 0;
-      width: 220px;
-      background: url("assets/side-frame.jpg") center / cover no-repeat;
-      opacity: 0.55;
+      width: var(--rail-w);
+      z-index: 2;
       pointer-events: none;
-      z-index: 0;
+      background-color: #120b07;
+      background-image:
+        linear-gradient(180deg, rgba(12,8,6,0.35), rgba(12,8,6,0.75)),
+        url("assets/side-frame.jpg"),
+        repeating-linear-gradient(
+          90deg,
+          rgba(213,151,92,0.09) 0px,
+          rgba(213,151,92,0.09) 1px,
+          transparent 1px,
+          transparent 24px
+        );
+      background-size: cover, cover, auto;
+      background-position: center;
+      border-color: var(--rule);
     }
-    .rail.left {
-      left: 0;
-      mask-image: linear-gradient(to right, #000 55%, transparent 100%);
-      -webkit-mask-image: linear-gradient(to right, #000 55%, transparent 100%);
-    }
-    .rail.right {
-      right: 0;
-      mask-image: linear-gradient(to left, #000 55%, transparent 100%);
-      -webkit-mask-image: linear-gradient(to left, #000 55%, transparent 100%);
-    }
+    .side-rail.left { left: 0; border-right: 1px solid var(--rule); }
+    .side-rail.right { right: 0; border-left: 1px solid var(--rule); }
 
-    .wrap {
+    .stage {
       position: relative;
       z-index: 1;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
+      margin-left: var(--rail-w);
+      margin-right: var(--rail-w);
+      padding: 20px 28px 64px;
     }
 
-    /* Üst Çubuk */
-    .topbar {
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    /* Üst Masthead (FT benzeri hiyerarşi) */
+    .masthead {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--line);
-      margin-bottom: 36px;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--rule-strong);
       flex-wrap: wrap;
     }
     .brand {
       display: flex;
       align-items: center;
       gap: 12px;
-      text-decoration: none;
-      color: inherit;
       cursor: pointer;
     }
     .brand img {
-      width: 40px;
-      height: 40px;
+      width: 42px;
+      height: 42px;
       border-radius: 8px;
       object-fit: cover;
-      border: 1px solid var(--line);
+      border: 1px solid var(--rule);
     }
-    .brand-name {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 20px;
+    .brand-title {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 28px;
       font-weight: 700;
       letter-spacing: -0.02em;
-      color: var(--text);
+      color: var(--copper-bright);
+      line-height: 1;
     }
 
     .nav {
       display: flex;
-      align-items: center;
-      gap: 4px;
+      gap: 6px;
       flex-wrap: wrap;
     }
     .nav button {
-      background: none;
-      border: none;
+      background: transparent;
+      border: 1px solid transparent;
       color: var(--muted);
-      font-family: "Inter", sans-serif;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 500;
-      padding: 8px 12px;
+      padding: 7px 12px;
       border-radius: 6px;
       cursor: pointer;
-      transition: color 0.15s, background 0.15s;
     }
-    .nav button:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+    .nav button:hover { color: var(--ink); border-color: var(--rule); }
     .nav button.active {
-      color: var(--copper-light);
-      background: rgba(214, 152, 94, 0.12);
+      color: #140c07;
+      background: var(--copper);
+      font-weight: 700;
     }
 
-    .page { display: none; }
-    .page.active { display: block; }
-
-    /* Hero */
-    .hero {
-      margin-bottom: 40px;
-    }
-    .hero h1 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: clamp(32px, 5vw, 50px);
-      line-height: 1.06;
-      letter-spacing: -0.03em;
-      max-width: 720px;
-      margin-bottom: 14px;
-    }
-    .hero h1 span { color: var(--copper); }
-    .hero p {
-      color: var(--muted);
-      font-size: 16px;
-      max-width: 560px;
-      line-height: 1.6;
-    }
-    .meta-bar {
-      display: flex;
-      gap: 24px;
-      margin-top: 22px;
-      font-size: 13px;
-      color: var(--muted);
-      flex-wrap: wrap;
-    }
-    .meta-bar strong { color: var(--text); font-weight: 600; }
-
-    /* Bölüm Başlığı */
-    .sec-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      margin: 34px 0 14px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--line);
-      flex-wrap: wrap;
-    }
-    .sec-head h2 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 18px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-    }
-    .link-btn {
-      background: none;
-      border: none;
-      color: var(--copper);
-      font-size: 13px;
-      font-weight: 500;
-      cursor: pointer;
-    }
-    .link-btn:hover { color: var(--copper-light); }
-
-    .search {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      color: var(--text);
-      padding: 8px 12px;
-      border-radius: 8px;
-      font-size: 13.5px;
-      width: 240px;
-      outline: none;
-    }
-    .search:focus { border-color: var(--line-strong); }
-
-    /* Başlık + Etiket Odaklı Kart Listesi */
-    .feed {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-    .news-item {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 16px 18px;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      text-decoration: none;
-      color: inherit;
-      transition: border-color 0.15s, background 0.15s, transform 0.15s;
-    }
-    .news-item:hover {
-      background: var(--surface-2);
-      border-color: var(--line-strong);
-      transform: translateY(-1px);
-    }
-    .news-tags {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .tag {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      padding: 3px 8px;
-      border-radius: 5px;
-      background: rgba(214, 152, 94, 0.13);
-      color: var(--copper-light);
-    }
-    .tag.src {
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text);
-    }
-    .news-title {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 16px;
-      font-weight: 600;
-      line-height: 1.35;
-      color: var(--text);
-    }
-    .news-foot {
+    .subnav {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 12px;
-      color: var(--muted);
-    }
-    .news-foot .go { color: var(--copper); font-weight: 500; }
-
-    /* Video Grid */
-    .videos {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 16px;
-    }
-    .video-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      overflow: hidden;
-    }
-    .video-card iframe {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      border: 0;
-      display: block;
-    }
-    .video-title {
-      padding: 12px 14px;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 15px;
-    }
-
-    .prose {
-      max-width: 680px;
-      color: var(--muted);
-      font-size: 15px;
-      line-height: 1.7;
-    }
-    .prose p + p { margin-top: 14px; }
-
-    .empty {
-      grid-column: 1 / -1;
-      padding: 28px 18px;
-      text-align: center;
-      color: var(--muted);
-      border: 1px dashed var(--line);
-      border-radius: 10px;
-      font-size: 14px;
-    }
-
-    footer {
-      margin-top: 64px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
-      display: flex;
-      justify-content: space-between;
       gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 26px;
       font-size: 12.5px;
       color: var(--muted);
       flex-wrap: wrap;
     }
+    .subnav strong { color: var(--copper-bright); }
 
-    @media (max-width: 1200px) { .rail { width: 110px; opacity: 0.35; } }
-    @media (max-width: 860px) {
-      .rail { display: none; }
-      .feed { grid-template-columns: 1fr; }
+    .page { display: none; }
+    .page.active { display: block; }
+
+    /* FT Siber Güvenlik Sayfa Başlığı */
+    .section-banner {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .section-banner h1 {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: clamp(28px, 3.6vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .search {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      color: var(--ink);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      width: 250px;
+      outline: none;
+    }
+    .search:focus { border-color: var(--copper-bright); }
+
+    /* Ana 2 Sütunlu Editöryal Layout */
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .story-row {
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr);
+      gap: 18px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      text-decoration: none;
+      color: inherit;
+      transition: background 0.15s;
+    }
+    .story-row:hover .story-title { color: var(--copper-bright); }
+    .story-date {
+      font-size: 11.5px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding-top: 3px;
+    }
+    .story-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--copper);
+      margin-bottom: 6px;
+    }
+    .story-title {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 6px;
+      transition: color 0.15s;
+    }
+    .story-meta {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Sağ Sütun: Son / En Çok Başlıklar */
+    .sidebar {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 18px 20px;
+      position: sticky;
+      top: 18px;
+    }
+    .sidebar h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 15px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--copper);
+      margin-bottom: 12px;
+    }
+    .ranked-item {
+      display: grid;
+      grid-template-columns: 24px minmax(0, 1fr);
+      gap: 10px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--rule);
+      text-decoration: none;
+      color: inherit;
+    }
+    .ranked-item:last-child { border-bottom: 0; }
+    .ranked-num {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--copper);
+    }
+    .ranked-title {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 15px;
+      line-height: 1.3;
+    }
+    .ranked-item:hover .ranked-title { color: var(--copper-bright); }
+
+    /* Videolar & Hakkında */
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .video-card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .video-card iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
+    .video-title { padding: 12px 14px; font-family: "Newsreader", Georgia, serif; font-size: 17px; }
+
+    .prose {
+      max-width: 720px;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 24px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .empty {
+      padding: 28px;
+      border: 1px dashed var(--rule);
+      border-radius: 8px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--muted);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 1180px) { :root { --rail-w: 96px; } }
+    @media (max-width: 920px) {
+      .side-rail { display: none; }
+      .stage { margin: 0; padding: 16px 16px 48px; }
+      .editorial-grid { grid-template-columns: 1fr; }
+      .story-row { grid-template-columns: 1fr; gap: 6px; }
     }
   </style>
 </head>
 <body>
-  <div class="rail left" aria-hidden="true"></div>
-  <div class="rail right" aria-hidden="true"></div>
+  <aside class="side-rail left" aria-hidden="true"></aside>
+  <aside class="side-rail right" aria-hidden="true"></aside>
 
-  <div class="wrap">
-    <header class="topbar">
-      <a class="brand" onclick="go('home')">
-        <img src="assets/logo.png" alt="CyberWeer" onerror="this.style.display='none'" />
-        <span class="brand-name">CyberWeer</span>
-      </a>
-      <nav class="nav" aria-label="Menü">
-        <button data-nav="home" class="active" onclick="go('home')">Ana Sayfa</button>
-        <button data-nav="tr" onclick="go('tr')">Türkiye</button>
-        <button data-nav="en" onclick="go('en')">Global</button>
-        <button data-nav="videos" onclick="go('videos')">Videolar</button>
-        <button data-nav="about" onclick="go('about')">Hakkında</button>
-      </nav>
-    </header>
+  <div class="stage">
+    <div class="container">
+      <header class="masthead">
+        <div class="brand" onclick="go('home')">
+          <img src="assets/logo.png" alt="CyberWeer" onerror="this.style.display='none'" />
+          <span class="brand-title">CyberWeer</span>
+        </div>
+        <nav class="nav">
+          <button data-nav="home" class="active" onclick="go('home')">Ana Sayfa</button>
+          <button data-nav="tr" onclick="go('tr')">Türkiye</button>
+          <button data-nav="en" onclick="go('en')">Global</button>
+          <button data-nav="videos" onclick="go('videos')">Videolar</button>
+          <button data-nav="about" onclick="go('about')">Hakkında</button>
+        </nav>
+      </header>
 
-    <main id="page-home" class="page active">
-      <section class="hero">
-        <h1>Siber tehdit gündemi, <span>tek akışta.</span></h1>
-        <p>Yerel ve uluslararası kaynaklardan derlenen başlıklar ve etiketler. Detaylar doğrudan kaynak sitede açılır.</p>
-        <div class="meta-bar">
-          <span>Türkiye: <strong id="c-tr">0</strong></span>
-          <span>Global: <strong id="c-en">0</strong></span>
-          <span>Güncelleme: <strong id="c-upd">—</strong></span>
+      <div class="subnav">
+        <span>Teknoloji &rsaquo; <strong>Siber Güvenlik</strong></span>
+        <span>TR: <strong id="c-tr">0</strong> &nbsp;|&nbsp; Global: <strong id="c-en">0</strong> &nbsp;|&nbsp; Güncelleme: <strong id="c-upd">—</strong></span>
+      </div>
+
+      <!-- ANA SAYFA -->
+      <main id="page-home" class="page active">
+        <div class="section-banner">
+          <h1>Siber Güvenlik</h1>
+        </div>
+        <div class="editorial-grid">
+          <div id="home-feed"></div>
+          <aside class="sidebar">
+            <h2>Son Başlıklar</h2>
+            <div id="home-sidebar"></div>
+          </aside>
+        </div>
+      </main>
+
+      <!-- TÜRKİYE -->
+      <section id="page-tr" class="page">
+        <div class="section-banner">
+          <h1>Türkiye Siber Güvenlik</h1>
+          <input class="search" type="search" placeholder="Başlık veya etiket ara..." oninput="filterFeed('tr', this.value)" />
+        </div>
+        <div class="editorial-grid">
+          <div id="tr-feed"></div>
+          <aside class="sidebar">
+            <h2>Global Akış</h2>
+            <div id="tr-sidebar"></div>
+          </aside>
         </div>
       </section>
 
-      <div class="sec-head">
-        <h2>Türkiye Gündemi</h2>
-        <button class="link-btn" onclick="go('tr')">Tümü →</button>
-      </div>
-      <div id="home-tr" class="feed"></div>
+      <!-- GLOBAL -->
+      <section id="page-en" class="page">
+        <div class="section-banner">
+          <h1>Global Cybersecurity</h1>
+          <input class="search" type="search" placeholder="Search title or tag..." oninput="filterFeed('en', this.value)" />
+        </div>
+        <div class="editorial-grid">
+          <div id="en-feed"></div>
+          <aside class="sidebar">
+            <h2>Türkiye Akışı</h2>
+            <div id="en-sidebar"></div>
+          </aside>
+        </div>
+      </section>
 
-      <div class="sec-head">
-        <h2>Global Gündem</h2>
-        <button class="link-btn" onclick="go('en')">All →</button>
-      </div>
-      <div id="home-en" class="feed"></div>
-    </main>
+      <!-- VİDEOLAR -->
+      <section id="page-videos" class="page">
+        <div class="section-banner"><h1>Video Arşivi</h1></div>
+        <div id="videos-grid" class="videos"></div>
+      </section>
 
-    <section id="page-tr" class="page">
-      <div class="sec-head">
-        <h2>Türkiye Siber Güvenlik Başlıkları</h2>
-        <input class="search" type="search" placeholder="Başlık veya etiket ara..." oninput="filterList('tr', this.value)" />
-      </div>
-      <div id="list-tr" class="feed"></div>
-    </section>
+      <!-- HAKKINDA -->
+      <section id="page-about" class="page">
+        <div class="section-banner"><h1>Hakkında</h1></div>
+        <div class="prose">
+          <p>CyberWeer, yerel ve uluslararası siber güvenlik kaynaklarından gelen başlıkları ve etiketleri tek akışta toplar; her kart doğrudan ilgili kaynağa yönlendirir.</p>
+        </div>
+      </section>
 
-    <section id="page-en" class="page">
-      <div class="sec-head">
-        <h2>Global Cybersecurity Headlines</h2>
-        <input class="search" type="search" placeholder="Search title or tag..." oninput="filterList('en', this.value)" />
-      </div>
-      <div id="list-en" class="feed"></div>
-    </section>
-
-    <section id="page-videos" class="page">
-      <div class="sec-head">
-        <h2>Video Arşivi</h2>
-      </div>
-      <div id="videos-grid" class="videos"></div>
-    </section>
-
-    <section id="page-about" class="page">
-      <div class="sec-head">
-        <h2>Hakkında</h2>
-      </div>
-      <div class="prose">
-        <p>CyberWeer, siber güvenlik haberlerini özet veya kopya metin üretmeden başlık ve etiket düzeyinde sınıflandırır; okuma için doğrudan ilgili kaynağa yönlendirir.</p>
-        <p>Veri toplama süreci düzenli aralıklarla GitHub Actions üzerinden çalışır ve statik JSON çıktısı olarak yayınlanır.</p>
-      </div>
-    </section>
-
-    <footer>
-      <span>CyberWeer</span>
-      <span id="foot-upd"></span>
-    </footer>
+      <footer>
+        <span>CyberWeer</span>
+        <span id="foot-upd"></span>
+      </footer>
+    </div>
   </div>
 
   <script>
@@ -403,7 +408,6 @@
         "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
       }[m]));
     }
-
     function safeUrl(u) {
       try {
         const p = new URL(u);
@@ -411,50 +415,51 @@
       } catch { return "#"; }
     }
 
-    function cardHTML(item) {
-      const href = safeUrl(item.url);
-      const tag = item.tag || "Güvenlik";
-      const src = item.source || "Kaynak";
-      const date = item.date || "";
+    function rowHTML(item) {
       return `
-        <a class="news-item" href="${esc(href)}" target="_blank" rel="noopener noreferrer">
-          <div class="news-tags">
-            <span class="tag">${esc(tag)}</span>
-            <span class="tag src">${esc(src)}</span>
-          </div>
-          <div class="news-title">${esc(item.title)}</div>
-          <div class="news-foot">
-            <span>${esc(date)}</span>
-            <span class="go">Kaynağa git ↗</span>
+        <a class="story-row" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">
+          <div class="story-date">${esc(item.date || "")}</div>
+          <div>
+            <div class="story-tag">${esc(item.tag || "Güvenlik")} · ${esc(item.source || "")}</div>
+            <div class="story-title">${esc(item.title)}</div>
+            <div class="story-meta">Kaynağa git ↗</div>
           </div>
         </a>
       `;
     }
 
+    function rankedHTML(list) {
+      if (!list.length) return `<div class="empty">Kayıt yok.</div>`;
+      return list.slice(0, 6).map((item, i) => `
+        <a class="ranked-item" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">
+          <div class="ranked-num">${i + 1}</div>
+          <div>
+            <div class="story-tag" style="margin-bottom:2px;">${esc(item.tag || item.source || "")}</div>
+            <div class="ranked-title">${esc(item.title)}</div>
+          </div>
+        </a>
+      `).join("");
+    }
+
     function render() {
       const tr = DATA.tr || [];
       const en = DATA.en || [];
+      const combined = [...tr.slice(0, 8), ...en.slice(0, 8)];
 
       document.getElementById("c-tr").textContent = tr.length;
       document.getElementById("c-en").textContent = en.length;
-      document.getElementById("c-upd").textContent = DATA.updated_at || "—";
+      document.getElementById("c-upd").textContent = DATA.updated_at || "Bekleniyor";
       document.getElementById("foot-upd").textContent = DATA.updated_at ? `Son güncelleme: ${DATA.updated_at}` : "";
 
-      document.getElementById("home-tr").innerHTML = tr.length
-        ? tr.slice(0, 6).map(cardHTML).join("")
-        : `<div class="empty">Aktif Türkçe başlık bulunamadı.</div>`;
+      document.getElementById("home-feed").innerHTML = combined.length
+        ? combined.map(rowHTML).join("")
+        : `<div class="empty">Henüz başlık çekilmedi. GitHub Actions workflow'unu çalıştırın.</div>`;
 
-      document.getElementById("home-en").innerHTML = en.length
-        ? en.slice(0, 6).map(cardHTML).join("")
-        : `<div class="empty">No active global headlines.</div>`;
-
-      document.getElementById("list-tr").innerHTML = tr.length
-        ? tr.map(cardHTML).join("")
-        : `<div class="empty">Aktif Türkçe başlık bulunamadı.</div>`;
-
-      document.getElementById("list-en").innerHTML = en.length
-        ? en.map(cardHTML).join("")
-        : `<div class="empty">No active global headlines.</div>`;
+      document.getElementById("home-sidebar").innerHTML = rankedHTML([...en, ...tr]);
+      document.getElementById("tr-feed").innerHTML = tr.length ? tr.map(rowHTML).join("") : `<div class="empty">Türkiye başlığı bulunamadı.</div>`;
+      document.getElementById("tr-sidebar").innerHTML = rankedHTML(en);
+      document.getElementById("en-feed").innerHTML = en.length ? en.map(rowHTML).join("") : `<div class="empty">No global headlines.</div>`;
+      document.getElementById("en-sidebar").innerHTML = rankedHTML(tr);
 
       const vg = document.getElementById("videos-grid");
       vg.innerHTML = VIDEOS.length
@@ -467,21 +472,20 @@
         : `<div class="empty">Henüz video eklenmedi.</div>`;
     }
 
-    function filterList(lang, q) {
+    function filterFeed(lang, q) {
       const needle = q.trim().toLowerCase();
-      const arr = (DATA[lang] || []).filter(i =>
+      const list = (DATA[lang] || []).filter(i =>
         [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(needle))
       );
-      document.getElementById("list-" + lang).innerHTML = arr.length
-        ? arr.map(cardHTML).join("")
-        : `<div class="empty">Sonuç bulunamadı.</div>`;
+      document.getElementById(lang + "-feed").innerHTML = list.length
+        ? list.map(rowHTML).join("")
+        : `<div class="empty">Eşleşen başlık bulunamadı.</div>`;
     }
 
     function go(page) {
       document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
       document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("active", b.dataset.nav === page));
-      const el = document.getElementById("page-" + page);
-      if (el) el.classList.add("active");
+      document.getElementById("page-" + page)?.classList.add("active");
       location.hash = page;
       scrollTo({ top: 0, behavior: "smooth" });
     }
