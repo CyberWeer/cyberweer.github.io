@@ -10,7 +10,7 @@ from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
 TR_FEEDS = [
-    ("USOM Duyurular", "https://www.usom.gov.tr/rss/duyurular.xml"),
+    ("USOM", "https://www.usom.gov.tr/rss/duyurular.xml"),
     ("Siber Bülten", "https://siberbulten.com/feed/"),
     ("Webtekno", "https://www.webtekno.com/rss.xml"),
     ("ShiftDelete", "https://shiftdelete.net/feed"),
@@ -20,16 +20,15 @@ TR_FEEDS = [
 EN_FEEDS = [
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
-    ("CISA Advisories", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
+    ("CISA", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
     ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
     ("Dark Reading", "https://www.darkreading.com/rss.xml"),
     ("SecurityWeek", "https://feeds.feedburner.com/securityweek"),
 ]
 
-# Otomatik video çekimi (YouTube Kanal RSS — API key gerektirmez)
 YT_CHANNELS = [
-    ("Bebar Bilim", "UC7_1f0i8m5l5m4q6p8m5w1Q", True),   # Teknoloji/siber filtreli
-    ("Cyber News", "UCk7X9e8m8k6V7X0m4w2p9Q", False),   # Siber güvenlik kanalı
+    ("Bebar Bilim", "UC7_1f0i8m5l5m4q6p8m5w1Q", True),
+    ("Cyber News", "UCk7X9e8m8k6V7X0m4w2p9Q", False),
 ]
 
 CYBER_POSITIVE = {
@@ -39,7 +38,7 @@ CYBER_POSITIVE = {
     "ddos": 4, "zero-day": 5, "sıfır gün": 5, "yama": 3, "patch": 3,
     "botnet": 4, "trojan": 4, "spyware": 4, "casus yazılım": 4, "advisory": 4,
     "apt": 4, "soc": 3, "siem": 3, "edr": 3, "firewall": 3, "kimlik": 2,
-    "şifre": 2, "2fa": 3, "mfa": 3, "kripto": 1, "blockchain": 1, "ai": 1,
+    "şifre": 2, "2fa": 3, "mfa": 3, "usom": 5, "cisa": 5,
 }
 
 BLOCK_KEYWORDS = (
@@ -64,7 +63,7 @@ TAGS = [
     ("Advisory", ("advisory", "cisa", "usom", "alert", "uyarı")),
 ]
 
-UA = "CyberWeerBot/3.0 (+https://cyberweer.github.io)"
+UA = "CyberWeerBot/3.1 (+https://cyberweer.github.io)"
 
 
 def clean(text: str) -> str:
@@ -84,7 +83,6 @@ def detect_tag(text: str, default_tag: str) -> str:
 def cyber_score(text: str) -> int:
     low = text.lower()
     if any(bad in low for bad in BLOCK_KEYWORDS):
-        # Gerçek CVE/ransomware/advisory yoksa tamamen düşür
         if not re.search(r"\bcve-\d{4}-\d+\b|ransomware|advisory|usom", low):
             return -100
     score = 0
@@ -92,6 +90,11 @@ def cyber_score(text: str) -> int:
         if re.search(r"\b" + re.escape(kw) + r"\b", low):
             score += pts
     return score
+
+
+def is_clean_cyber_item(item: dict) -> bool:
+    title = (item or {}).get("title", "")
+    return cyber_score(title) >= 2
 
 
 def fmt_date(raw: str, tz: ZoneInfo) -> str:
@@ -244,13 +247,16 @@ def main() -> None:
     news_path = os.path.join("data", "news.json")
     prev_news = load_existing(news_path, {"updated_at": "", "tr": [], "en": []})
 
+    prev_tr = [x for x in prev_news.get("tr", []) if is_clean_cyber_item(x)]
+    prev_en = [x for x in prev_news.get("en", []) if is_clean_cyber_item(x)]
+
     tr = collect(TR_FEEDS, tz, "Siber Güvenlik", min_score=3, limit=18)
     en = collect(EN_FEEDS, tz, "Threat Intel", min_score=2, limit=24)
 
     payload = {
         "updated_at": now if (tr or en) else prev_news.get("updated_at", ""),
-        "tr": tr if tr else prev_news.get("tr", []),
-        "en": en if en else prev_news.get("en", []),
+        "tr": tr if tr else prev_tr,
+        "en": en if en else prev_en,
     }
     with open(news_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
