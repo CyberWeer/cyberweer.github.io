@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-theme="weer">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,68 +7,145 @@
   <link rel="icon" type="image/png" href="assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
+    :root,
+    :root[data-theme="weer"] {
       --bg: #0a0705;
+      --bg-glow-1: rgba(213, 151, 92, 0.16);
+      --bg-glow-2: rgba(140, 82, 38, 0.08);
       --paper: rgba(20, 14, 10, 0.94);
       --paper-2: rgba(31, 21, 15, 0.98);
+      --masthead-bg: rgba(14, 10, 7, 0.9);
       --ink: #f6efe8;
       --muted: #b5a08e;
-      --copper: #d5975c;
-      --copper-bright: #f5c390;
+      --accent: #d5975c;
+      --accent-bright: #f5c390;
+      --accent-ink: #140c07;
       --rule: rgba(213, 151, 92, 0.24);
       --rule-strong: rgba(245, 195, 144, 0.62);
+      --rail-bg: #120b07;
+      --rail-opacity: 1;
+      --font-display: "Newsreader", Georgia, serif;
+      --font-sans: "Inter", system-ui, sans-serif;
+      --font-ui: "Space Grotesk", sans-serif;
       --rail-w: 185px;
+    }
+
+    :root[data-theme="light-blue"] {
+      --bg: #f4f8fc;
+      --bg-glow-1: rgba(37, 99, 235, 0.10);
+      --bg-glow-2: rgba(14, 165, 233, 0.08);
+      --paper: #ffffff;
+      --paper-2: #eef5fc;
+      --masthead-bg: rgba(255, 255, 255, 0.92);
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-bright: #1d4ed8;
+      --accent-ink: #ffffff;
+      --rule: rgba(37, 99, 235, 0.18);
+      --rule-strong: rgba(29, 78, 216, 0.55);
+      --rail-bg: #e6effa;
+      --rail-opacity: 0.28;
+    }
+
+    :root[data-theme="github-code"] {
+      --bg: #0d1117;
+      --bg-glow-1: rgba(88, 166, 255, 0.09);
+      --bg-glow-2: rgba(48, 54, 61, 0.25);
+      --paper: #161b22;
+      --paper-2: #1f242c;
+      --masthead-bg: rgba(13, 17, 23, 0.92);
+      --ink: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-bright: #79c0ff;
+      --accent-ink: #0d1117;
+      --rule: #30363d;
+      --rule-strong: #58a6ff;
+      --rail-bg: #0d1117;
+      --rail-opacity: 0.18;
+      --font-display: "JetBrains Mono", monospace;
+      --font-ui: "JetBrains Mono", monospace;
+    }
+
+    :root[data-theme="soc-black"] {
+      --bg: #050608;
+      --bg-glow-1: rgba(56, 189, 248, 0.08);
+      --bg-glow-2: rgba(15, 23, 42, 0.35);
+      --paper: rgba(12, 15, 20, 0.96);
+      --paper-2: rgba(20, 25, 34, 0.98);
+      --masthead-bg: rgba(8, 10, 14, 0.92);
+      --ink: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-bright: #7dd3fc;
+      --accent-ink: #041018;
+      --rule: rgba(148, 163, 184, 0.2);
+      --rule-strong: rgba(56, 189, 248, 0.55);
+      --rail-bg: #07090d;
+      --rail-opacity: 0.22;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background:
-        radial-gradient(ellipse 80% 45% at 50% -5%, rgba(213, 151, 92, 0.16), transparent 60%),
-        radial-gradient(circle at 15% 70%, rgba(140, 82, 38, 0.08), transparent 45%),
+        radial-gradient(ellipse 80% 45% at 50% -5%, var(--bg-glow-1), transparent 60%),
+        radial-gradient(circle at 15% 70%, var(--bg-glow-2), transparent 45%),
         var(--bg);
       color: var(--ink);
-      font-family: "Inter", system-ui, sans-serif;
+      font-family: var(--font-sans);
       min-height: 100vh;
       overflow-x: hidden;
+      transition: background 0.2s ease, color 0.2s ease;
     }
 
     .side-rail {
       position: fixed; top: 0; bottom: 0; width: var(--rail-w);
       z-index: 3; pointer-events: none; overflow: hidden;
-      background: #120b07; box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.65);
+      background: var(--rail-bg); box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.45);
+      transition: opacity 0.2s ease, width 0.2s ease;
     }
-    .side-rail img { position: absolute; top: 0; height: 100%; width: auto; max-width: none; object-fit: cover; filter: contrast(1.06) saturate(1.08); }
+    .side-rail img {
+      position: absolute; top: 0; height: 100%; width: auto; max-width: none;
+      object-fit: cover; opacity: var(--rail-opacity); filter: contrast(1.06) saturate(1.08);
+    }
     .side-rail.left { left: 0; border-right: 1px solid var(--rule-strong); }
     .side-rail.left img { left: 0; }
     .side-rail.right { right: 0; border-left: 1px solid var(--rule-strong); }
     .side-rail.right img { right: 0; }
 
-    .stage { position: relative; z-index: 1; margin-left: var(--rail-w); margin-right: var(--rail-w); padding: 20px 28px 68px; }
+    body.no-rails .side-rail { display: none; }
+    body.no-rails .stage { margin-left: 0; margin-right: 0; }
+
+    .stage { position: relative; z-index: 1; margin-left: var(--rail-w); margin-right: var(--rail-w); padding: 20px 28px 68px; transition: margin 0.2s ease; }
     .container { max-width: 1120px; margin: 0 auto; }
 
     .masthead {
       position: sticky; top: 10px; z-index: 10;
       display: flex; align-items: center; justify-content: space-between; gap: 16px;
       padding: 12px 18px; border-radius: 12px;
-      background: rgba(14, 10, 7, 0.9); backdrop-filter: blur(14px);
-      border: 1px solid var(--rule); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.52); flex-wrap: wrap;
+      background: var(--masthead-bg); backdrop-filter: blur(14px);
+      border: 1px solid var(--rule); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.25); flex-wrap: wrap;
     }
     .brand { display: flex; align-items: center; gap: 12px; cursor: pointer; }
     .brand img { width: 40px; height: 40px; border-radius: 8px; object-fit: cover; border: 1px solid var(--rule-strong); }
-    .brand-title { font-family: "Newsreader", Georgia, serif; font-size: 27px; font-weight: 700; letter-spacing: -0.02em; color: var(--copper-bright); line-height: 1; }
+    .brand-title { font-family: var(--font-display); font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: var(--accent-bright); line-height: 1; }
 
     .nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-    .nav button, .lang-btn, .page-btn {
+    .nav button, .lang-btn, .page-btn, .chip-btn {
       background: transparent; border: 1px solid transparent; color: var(--muted);
-      font-family: "Space Grotesk", sans-serif; font-size: 13.5px; font-weight: 600;
-      padding: 8px 13px; border-radius: 8px; cursor: pointer; transition: all 0.18s ease;
+      font-family: var(--font-ui); font-size: 13px; font-weight: 600;
+      padding: 8px 12px; border-radius: 8px; cursor: pointer; transition: all 0.16s ease;
     }
-    .nav button:hover, .lang-btn:hover, .page-btn:hover { color: var(--ink); background: rgba(213, 151, 92, 0.12); border-color: var(--rule); }
-    .nav button.active, .lang-btn.active, .page-btn.active {
-      color: #140c07; background: linear-gradient(135deg, var(--copper-bright), var(--copper));
-      box-shadow: 0 4px 16px rgba(213, 151, 92, 0.3);
+    .nav button:hover, .lang-btn:hover, .page-btn:hover, .chip-btn:hover {
+      color: var(--ink); background: color-mix(in srgb, var(--accent) 12%, transparent); border-color: var(--rule);
+    }
+    .nav button.active, .lang-btn.active, .page-btn.active, .chip-btn.active {
+      color: var(--accent-ink);
+      background: linear-gradient(135deg, var(--accent-bright), var(--accent));
+      box-shadow: 0 4px 14px color-mix(in srgb, var(--accent) 28%, transparent);
     }
     .page-btn { border-color: var(--rule); padding: 6px 12px; font-size: 12.5px; }
     .page-btn:disabled { opacity: 0.35; cursor: not-allowed; }
@@ -77,55 +154,77 @@
     .subnav {
       display: flex; align-items: center; justify-content: space-between;
       gap: 12px; padding: 12px 4px; border-bottom: 1px solid var(--rule);
-      margin: 14px 0 26px; font-size: 12.5px; color: var(--muted); flex-wrap: wrap;
+      margin: 14px 0 24px; font-size: 12.5px; color: var(--muted); flex-wrap: wrap;
     }
-    .subnav strong { color: var(--copper-bright); }
+    .subnav strong { color: var(--accent-bright); }
 
-    .page { display: none; animation: fadeUp 0.24s ease; }
+    .page { display: none; animation: fadeUp 0.22s ease; }
     .page.active { display: block; }
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
 
-    .section-banner { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; }
-    .section-banner h1 { font-family: "Newsreader", Georgia, serif; font-size: clamp(30px, 3.8vw, 42px); font-weight: 700; letter-spacing: -0.02em; }
+    .section-banner { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px; flex-wrap: wrap; }
+    .section-banner h1 { font-family: var(--font-display); font-size: clamp(28px, 3.6vw, 40px); font-weight: 700; letter-spacing: -0.02em; }
+
+    .filter-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+    .chip-btn { border-color: var(--rule); padding: 5px 11px; font-size: 12px; }
 
     .search { background: var(--paper); border: 1px solid var(--rule); color: var(--ink); padding: 9px 14px; border-radius: 8px; font-size: 13.5px; width: 260px; outline: none; }
-    .search:focus { border-color: var(--copper-bright); box-shadow: 0 0 0 3px rgba(213, 151, 92, 0.16); }
+    .search:focus { border-color: var(--accent-bright); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent); }
 
     .editorial-grid { display: grid; grid-template-columns: minmax(0, 1fr) 308px; gap: 32px; align-items: start; }
     .story-row {
       display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 18px;
       padding: 18px 16px; margin-bottom: 6px; border-radius: 10px;
       border: 1px solid transparent; border-bottom-color: var(--rule);
-      text-decoration: none; color: inherit; transition: all 0.18s ease;
+      text-decoration: none; color: inherit; transition: all 0.16s ease;
     }
     .story-row:hover { background: var(--paper-2); border-color: var(--rule-strong); transform: translateX(4px); }
-    .story-date { font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding-top: 4px; }
-    .story-tag { display: inline-block; font-size: 11px; font-weight: 600; color: var(--copper-bright); background: rgba(213, 151, 92, 0.13); padding: 2px 8px; border-radius: 4px; margin-bottom: 7px; }
-    .story-title { font-family: "Newsreader", Georgia, serif; font-size: 21px; font-weight: 700; line-height: 1.28; margin-bottom: 6px; }
-    .story-row:hover .story-title { color: var(--copper-bright); }
+    .story-date { font-size: 11.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); padding-top: 4px; }
+    .story-tag { display: inline-block; font-size: 11px; font-weight: 600; color: var(--accent-bright); background: color-mix(in srgb, var(--accent) 14%, transparent); padding: 2px 8px; border-radius: 4px; margin-bottom: 7px; }
+    .story-title { font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 1.28; margin-bottom: 6px; }
+    .story-row:hover .story-title { color: var(--accent-bright); }
     .story-meta { font-size: 12px; color: var(--muted); }
 
     .sidebar { background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 20px; position: sticky; top: 86px; }
-    .sidebar h2 { font-family: "Space Grotesk", sans-serif; font-size: 15px; padding-bottom: 10px; border-bottom: 2px solid var(--copper); margin-bottom: 12px; }
+    .sidebar h2 { font-family: var(--font-ui); font-size: 14.5px; padding-bottom: 10px; border-bottom: 2px solid var(--accent); margin-bottom: 12px; }
     .ranked-item { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px; padding: 12px 6px; border-radius: 8px; border-bottom: 1px solid var(--rule); text-decoration: none; color: inherit; }
     .ranked-item:last-child { border-bottom: 0; }
     .ranked-item:hover { background: var(--paper-2); }
-    .ranked-num { font-family: "Newsreader", Georgia, serif; font-size: 20px; font-weight: 700; color: var(--copper); }
-    .ranked-title { font-family: "Newsreader", Georgia, serif; font-size: 15px; line-height: 1.3; }
+    .ranked-num { font-family: var(--font-display); font-size: 20px; font-weight: 700; color: var(--accent); }
+    .ranked-title { font-family: var(--font-display); font-size: 15px; line-height: 1.3; }
 
     .pagination { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 22px; flex-wrap: wrap; }
     .videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
     .video-card, .channel-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; transition: all 0.2s ease; }
-    .video-card:hover, .channel-card:hover { transform: translateY(-3px); border-color: var(--rule-strong); box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35); }
+    .video-card:hover, .channel-card:hover { transform: translateY(-3px); border-color: var(--rule-strong); box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22); }
     .video-card iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
-    .video-body { padding: 12px 14px; }
-    .video-meta { font-size: 11.5px; color: var(--copper); margin-bottom: 4px; }
-    .video-title { font-family: "Newsreader", Georgia, serif; font-size: 17px; }
+    .video-body { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+    .video-meta { font-size: 11.5px; color: var(--accent); }
+    .video-title { font-family: var(--font-display); font-size: 17px; line-height: 1.3; }
+    .video-link { font-size: 12px; font-weight: 600; color: var(--accent-bright); text-decoration: none; align-self: flex-start; margin-top: 2px; }
+    .video-link:hover { text-decoration: underline; }
 
     .channels-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     .channel-card { padding: 18px 20px; text-decoration: none; color: inherit; display: block; }
-    .channel-card h3 { font-family: "Newsreader", Georgia, serif; font-size: 22px; color: var(--copper-bright); margin-bottom: 6px; }
+    .channel-card h3 { font-family: var(--font-display); font-size: 21px; color: var(--accent-bright); margin-bottom: 6px; }
     .channel-card p { font-size: 13.5px; color: var(--muted); line-height: 1.55; margin-bottom: 10px; }
+
+    .settings-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .settings-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+    .settings-card h2 { font-family: var(--font-ui); font-size: 16px; color: var(--accent-bright); }
+    .settings-card p { font-size: 13px; color: var(--muted); line-height: 1.55; }
+    .theme-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .theme-btn {
+      text-align: left; padding: 12px 14px; border-radius: 10px;
+      border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink);
+      cursor: pointer; transition: all 0.16s ease;
+    }
+    .theme-btn strong { display: block; font-family: var(--font-ui); font-size: 13.5px; margin-bottom: 3px; }
+    .theme-btn span { font-size: 11.5px; color: var(--muted); }
+    .theme-btn.active { border-color: var(--accent-bright); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 28%, transparent); }
+    .setting-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 6px; border-top: 1px solid var(--rule); }
+    .setting-row select { background: var(--paper-2); color: var(--ink); border: 1px solid var(--rule); border-radius: 8px; padding: 7px 10px; font-size: 13px; }
+    .danger-btn { background: transparent; border: 1px solid var(--rule-strong); color: var(--accent-bright); padding: 8px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 600; cursor: pointer; align-self: flex-start; }
 
     .empty { padding: 28px; border: 1px dashed var(--rule); border-radius: 10px; color: var(--muted); text-align: center; }
 
@@ -139,27 +238,27 @@
     .footer-nav { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .footer-nav button {
       background: transparent; border: 1px solid var(--rule); color: var(--muted);
-      font-family: "Space Grotesk", sans-serif; font-size: 12px; font-weight: 600;
+      font-family: var(--font-ui); font-size: 12px; font-weight: 600;
       padding: 5px 11px; border-radius: 7px; cursor: pointer;
     }
-    .footer-nav button:hover { color: var(--copper-bright); border-color: var(--rule-strong); }
+    .footer-nav button:hover { color: var(--accent-bright); border-color: var(--rule-strong); }
     .footer-bottom {
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      flex-wrap: wrap; padding-top: 12px; border-top: 1px solid rgba(213, 151, 92, 0.14);
+      flex-wrap: wrap; padding-top: 12px; border-top: 1px solid var(--rule);
     }
     .footer-links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-    .footer-links a { color: var(--copper-bright); text-decoration: none; }
+    .footer-links a { color: var(--accent-bright); text-decoration: none; }
     .footer-links a:hover { text-decoration: underline; }
 
     @media (max-width: 1220px) { :root { --rail-w: 110px; } }
-    @media (max-width: 980px) { .videos, .channels-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 980px) { .videos, .channels-grid, .settings-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 920px) {
       .side-rail { display: none; }
       .stage { margin: 0; padding: 16px 16px 48px; }
       .editorial-grid { grid-template-columns: 1fr; }
       .story-row { grid-template-columns: 1fr; gap: 6px; }
     }
-    @media (max-width: 620px) { .videos, .channels-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 620px) { .videos, .channels-grid, .settings-grid, .theme-options { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -183,6 +282,7 @@
           <button data-nav="en" onclick="go('en')">Global</button>
           <button data-nav="videos" onclick="go('videos')">Videolar</button>
           <button data-nav="channels" onclick="go('channels')">Kanallar</button>
+          <button data-nav="settings" onclick="go('settings')">Ayarlar</button>
         </nav>
       </header>
 
@@ -208,8 +308,9 @@
       <section id="page-tr" class="page">
         <div class="section-banner">
           <h1>Türkiye Siber Güvenlik</h1>
-          <input class="search" type="search" placeholder="Başlık veya etiket ara..." oninput="setQuery('tr', this.value)" />
+          <input class="search" type="search" placeholder="Başlık veya kaynak ara..." oninput="setQuery('tr', this.value)" />
         </div>
+        <div id="tr-chips" class="filter-bar"></div>
         <div class="editorial-grid">
           <div>
             <div id="tr-feed"></div>
@@ -225,8 +326,9 @@
       <section id="page-en" class="page">
         <div class="section-banner">
           <h1>Global Cybersecurity</h1>
-          <input class="search" type="search" placeholder="Search title or tag..." oninput="setQuery('en', this.value)" />
+          <input class="search" type="search" placeholder="Search title or source..." oninput="setQuery('en', this.value)" />
         </div>
+        <div id="en-chips" class="filter-bar"></div>
         <div class="editorial-grid">
           <div>
             <div id="en-feed"></div>
@@ -262,6 +364,69 @@
         <div id="channels-grid" class="channels-grid"></div>
       </section>
 
+      <section id="page-settings" class="page">
+        <div class="section-banner"><h1>Ayarlar</h1></div>
+        <div class="settings-grid">
+          <div class="settings-card">
+            <h2>Tema Seçimi</h2>
+            <p>Görünümü anında değiştir. Orijinal Weer temasına tek tıkla geri dönebilirsin.</p>
+            <div class="theme-options">
+              <button class="theme-btn" data-theme-btn="weer" onclick="setTheme('weer')">
+                <strong>Orijinal Weer</strong>
+                <span>Bakır &amp; kahve editoryal</span>
+              </button>
+              <button class="theme-btn" data-theme-btn="light-blue" onclick="setTheme('light-blue')">
+                <strong>Aydınlık Tema</strong>
+                <span>Beyaz yüzey &amp; mavi vurgu</span>
+              </button>
+              <button class="theme-btn" data-theme-btn="github-code" onclick="setTheme('github-code')">
+                <strong>Kod Görünümü</strong>
+                <span>GitHub dark &amp; monospace</span>
+              </button>
+              <button class="theme-btn" data-theme-btn="soc-black" onclick="setTheme('soc-black')">
+                <strong>Mat Siyah SOC</strong>
+                <span>Yüksek kontrastlı karanlık</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="settings-card">
+            <h2>Akış &amp; Yerleşim</h2>
+            <div class="setting-row">
+              <span>Sayfa başına haber</span>
+              <select id="opt-per-page" onchange="updatePref('newsPerPage', Number(this.value))">
+                <option value="5">5 kayıt</option>
+                <option value="10">10 kayıt</option>
+                <option value="15">15 kayıt</option>
+              </select>
+            </div>
+            <div class="setting-row">
+              <span>Kenar rayları (Side Rails)</span>
+              <select id="opt-rails" onchange="updatePref('showRails', this.value === '1')">
+                <option value="1">Açık</option>
+                <option value="0">Gizli</option>
+              </select>
+            </div>
+            <div class="setting-row">
+              <span>Otomatik yenileme</span>
+              <select id="opt-refresh" onchange="updatePref('refreshMin', Number(this.value))">
+                <option value="5">5 dakika</option>
+                <option value="15">15 dakika</option>
+                <option value="0">Kapalı</option>
+              </select>
+            </div>
+            <div class="setting-row">
+              <span>Bağlantı açılışı</span>
+              <select id="opt-target" onchange="updatePref('newTab', this.value === '1')">
+                <option value="1">Yeni sekme</option>
+                <option value="0">Aynı sekme</option>
+              </select>
+            </div>
+            <button class="danger-btn" onclick="resetPrefs()">Varsayılana Dön</button>
+          </div>
+        </div>
+      </section>
+
       <footer class="site-footer">
         <div class="footer-top">
           <nav class="footer-nav" aria-label="Alt menü">
@@ -270,6 +435,7 @@
             <button onclick="go('en')">Global</button>
             <button onclick="go('videos')">Videolar</button>
             <button onclick="go('channels')">Kanallar</button>
+            <button onclick="go('settings')">Ayarlar</button>
           </nav>
           <span id="foot-upd"></span>
         </div>
@@ -285,10 +451,10 @@
   </div>
 
   <script>
-    const NEWS_PER_PAGE = 5;
     const VIDEOS_PER_PAGE = 6;
     const VIDEO_MAX_PAGES = 10;
     const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
+    const TAG_FILTERS = ["Tümü", "Zero-Day / CVE", "Ransomware", "Veri İhlali", "Phishing / IAM", "Malware / APT", "Advisory"];
 
     const BLOCK_RE = /suyun kaynağ|muharrem|anime|shorts|niye gpt|hyundai|skoda|ncap|gta 6|futbol|magazin/i;
     const CYBER_RE = /siber|cyber|güvenlik|security|hack|zafiyet|cve|ransomware|fidye|şifreleme|encryption|kriptografi|cryptography|kuantum|quantum|ctf|osint|exploit|dns|malware|phishing|zero-day|0-day/i;
@@ -324,6 +490,10 @@
       ],
     };
 
+    const DEFAULT_PREFS = { theme: "weer", newsPerPage: 5, showRails: true, refreshMin: 5, newTab: true };
+    let prefs = loadPrefs();
+    let refreshTimer = null;
+
     let currentPage = "home";
     let DATA = { updated_at: "", tr: [], en: [] };
     let VIDEOS = { updated_at: "", tr: [], en: [], items: [] };
@@ -331,12 +501,46 @@
     let channelLang = "tr";
     const pages = { home: 1, tr: 1, en: 1, videos: 1 };
     const queries = { tr: "", en: "" };
+    const tagFilters = { tr: "Tümü", en: "Tümü" };
+
+    function loadPrefs() {
+      try { return { ...DEFAULT_PREFS, ...JSON.parse(localStorage.getItem("cyberweer_prefs") || "{}") }; }
+      catch { return { ...DEFAULT_PREFS }; }
+    }
+    function savePrefs() { localStorage.setItem("cyberweer_prefs", JSON.stringify(prefs)); }
+
+    function applyPrefs() {
+      document.documentElement.setAttribute("data-theme", prefs.theme);
+      document.body.classList.toggle("no-rails", !prefs.showRails);
+      document.querySelectorAll("[data-theme-btn]").forEach(b => b.classList.toggle("active", b.dataset.themeBtn === prefs.theme));
+      const pEl = document.getElementById("opt-per-page");
+      const rEl = document.getElementById("opt-rails");
+      const refEl = document.getElementById("opt-refresh");
+      const tEl = document.getElementById("opt-target");
+      if (pEl) pEl.value = String(prefs.newsPerPage);
+      if (rEl) rEl.value = prefs.showRails ? "1" : "0";
+      if (refEl) refEl.value = String(prefs.refreshMin);
+      if (tEl) tEl.value = prefs.newTab ? "1" : "0";
+      scheduleRefresh();
+    }
+
+    function setTheme(theme) { prefs.theme = theme; savePrefs(); applyPrefs(); }
+    function updatePref(key, val) { prefs[key] = val; savePrefs(); applyPrefs(); render(); }
+    function resetPrefs() { prefs = { ...DEFAULT_PREFS }; savePrefs(); applyPrefs(); render(); }
+
+    function scheduleRefresh() {
+      if (refreshTimer) { clearInterval(refreshTimer); refreshTimer = null; }
+      if (prefs.refreshMin > 0) refreshTimer = setInterval(init, prefs.refreshMin * 60 * 1000);
+    }
 
     function esc(s) {
       return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
     }
     function safeUrl(u) {
       try { const p = new URL(u); return (p.protocol === "https:" || p.protocol === "http:") ? p.href : "#"; } catch { return "#"; }
+    }
+    function linkAttrs() {
+      return prefs.newTab ? `target="_blank" rel="noopener noreferrer"` : "";
     }
     function itemMs(item) {
       if (typeof item?.ts === "number" && Number.isFinite(item.ts)) return item.ts * 1000;
@@ -349,14 +553,22 @@
       return [...(list || [])].filter(it => { const t = itemMs(it); return t === 0 || t >= cutoff; }).sort((a, b) => itemMs(b) - itemMs(a));
     }
 
+    function renderChips(lang) {
+      const el = document.getElementById(lang + "-chips");
+      if (!el) return;
+      el.innerHTML = TAG_FILTERS.map(t => `<button class="chip-btn ${tagFilters[lang] === t ? "active" : ""}" onclick="setTagFilter('${lang}', '${esc(t)}')">${esc(t)}</button>`).join("");
+    }
+    function setTagFilter(lang, tag) { tagFilters[lang] = tag; pages[lang] = 1; render(); }
+
     function updateSubnav(trCount, enCount, vidCount) {
       const upd = DATA.updated_at || VIDEOS.updated_at || "Bekleniyor";
       const map = {
         home: [`İstihbarat › <strong>Ana Akış</strong>`, `TR: <strong>${trCount}</strong> | Global: <strong>${enCount}</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
-        tr: [`İstihbarat › <strong>Türkiye</strong>`, `Kaynaklar: <strong>Mynet, USOM, Bülten, Google</strong> | Kayıt: <strong>${trCount}</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
-        en: [`Intel › <strong>Global</strong>`, `Feeds: <strong>17+ Sources</strong> | Items: <strong>${enCount}</strong> | Updated: <strong>${esc(upd)}</strong>`],
+        tr: [`İstihbarat › <strong>Türkiye (${tagFilters.tr})</strong>`, `Kaynaklar: <strong>Mynet, USOM, Bülten, Google</strong> | Kayıt: <strong>${trCount}</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
+        en: [`Intel › <strong>Global (${tagFilters.en})</strong>`, `Feeds: <strong>17+ Sources</strong> | Items: <strong>${enCount}</strong> | Updated: <strong>${esc(upd)}</strong>`],
         videos: [`Arşiv › <strong>Videolar (${videoLang.toUpperCase()})</strong>`, `Aktif: <strong>${vidCount}</strong> | Sayfa Başı: <strong>6</strong> | Max: <strong>10 Sayfa</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
         channels: [`Rehber › <strong>Kanallar (${channelLang === "tr" ? "TR" : "Global"})</strong>`, `TR: <strong>${GUIDE_CHANNELS.tr.length}</strong> | Global: <strong>${GUIDE_CHANNELS.en.length}</strong> | Son Güncelleme: <strong>${esc(upd)}</strong>`],
+        settings: [`Sistem › <strong>Ayarlar</strong>`, `Tema: <strong>${esc(prefs.theme)}</strong> | Sayfa Başı: <strong>${prefs.newsPerPage}</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
       };
       const [crumb, meta] = map[currentPage] || map.home;
       document.getElementById("subnav-crumb").innerHTML = crumb;
@@ -365,11 +577,11 @@
     }
 
     function rowHTML(item) {
-      return `<a class="story-row" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer"><div class="story-date">${esc(item.date || "")}</div><div><div class="story-tag">${esc(item.tag || "Siber Güvenlik")} · ${esc(item.source || "")}</div><div class="story-title">${esc(item.title)}</div><div class="story-meta">Kaynağa git ↗</div></div></a>`;
+      return `<a class="story-row" href="${esc(safeUrl(item.url))}" ${linkAttrs()}><div class="story-date">${esc(item.date || "")}</div><div><div class="story-tag">${esc(item.tag || "Siber Güvenlik")} · ${esc(item.source || "")}</div><div class="story-title">${esc(item.title)}</div><div class="story-meta">Kaynağa git ↗</div></div></a>`;
     }
     function rankedHTML(list) {
       if (!list.length) return `<div class="empty">Kayıt yok.</div>`;
-      return list.slice(0, 6).map((item, i) => `<a class="ranked-item" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer"><div class="ranked-num">${i + 1}</div><div><div class="story-tag" style="margin-bottom:3px;">${esc(item.tag || item.source || "")}</div><div class="ranked-title">${esc(item.title)}</div></div></a>`).join("");
+      return list.slice(0, 6).map((item, i) => `<a class="ranked-item" href="${esc(safeUrl(item.url))}" ${linkAttrs()}><div class="ranked-num">${i + 1}</div><div><div class="story-tag" style="margin-bottom:3px;">${esc(item.tag || item.source || "")}</div><div class="ranked-title">${esc(item.title)}</div></div></a>`).join("");
     }
     function renderPager(elId, key, totalItems, perPage, maxPages = 99) {
       const totalPages = Math.min(maxPages, Math.max(1, Math.ceil(totalItems / perPage)));
@@ -387,18 +599,8 @@
     }
     function changePage(key, p) { pages[key] = p; render(); scrollTo({ top: 0, behavior: "smooth" }); }
     function setQuery(lang, q) { queries[lang] = q.trim().toLowerCase(); pages[lang] = 1; render(); }
-    function setVideoLang(lang) {
-      videoLang = lang; pages.videos = 1;
-      document.getElementById("vbtn-tr").classList.toggle("active", lang === "tr");
-      document.getElementById("vbtn-en").classList.toggle("active", lang === "en");
-      render();
-    }
-    function setChannelLang(lang) {
-      channelLang = lang;
-      document.getElementById("cbtn-tr").classList.toggle("active", lang === "tr");
-      document.getElementById("cbtn-en").classList.toggle("active", lang === "en");
-      render();
-    }
+    function setVideoLang(lang) { videoLang = lang; pages.videos = 1; document.getElementById("vbtn-tr").classList.toggle("active", lang === "tr"); document.getElementById("vbtn-en").classList.toggle("active", lang === "en"); render(); }
+    function setChannelLang(lang) { channelLang = lang; document.getElementById("cbtn-tr").classList.toggle("active", lang === "tr"); document.getElementById("cbtn-en").classList.toggle("active", lang === "en"); render(); }
 
     function getVideoList(lang) {
       const fromJson = Array.isArray(VIDEOS[lang]) && VIDEOS[lang].length
@@ -419,7 +621,10 @@
       const start = (pages.videos - 1) * VIDEOS_PER_PAGE;
       const slice = list.slice(start, start + VIDEOS_PER_PAGE);
       document.getElementById("videos-grid").innerHTML = slice.length
-        ? slice.map(v => `<article class="video-card"><iframe src="https://www.youtube.com/embed/${encodeURIComponent(v.id)}" title="${esc(v.title)}" loading="lazy" allowfullscreen></iframe><div class="video-body"><div class="video-meta">${esc(v.channel || "YouTube")} · ${esc(v.date || "")}</div><div class="video-title">${esc(v.title)}</div></div></article>`).join("")
+        ? slice.map(v => {
+            const watchUrl = safeUrl(v.url || `https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}`);
+            return `<article class="video-card"><iframe src="https://www.youtube.com/embed/${encodeURIComponent(v.id)}" title="${esc(v.title)}" loading="lazy" allowfullscreen></iframe><div class="video-body"><div class="video-meta">${esc(v.channel || "YouTube")} · ${esc(v.date || "")}</div><div class="video-title">${esc(v.title)}</div><a class="video-link" href="${esc(watchUrl)}" ${linkAttrs()}>YouTube'da Aç ↗</a></div></article>`;
+          }).join("")
         : `<div class="empty">Bu dilde filtrelenmiş siber güvenlik videosu bulunamadı.</div>`;
       renderPager("videos-pager", "videos", list.length, VIDEOS_PER_PAGE, VIDEO_MAX_PAGES);
       return list.length;
@@ -427,30 +632,44 @@
 
     function renderChannels() {
       const list = GUIDE_CHANNELS[channelLang] || GUIDE_CHANNELS.tr;
-      document.getElementById("channels-grid").innerHTML = list.map(c => `<a class="channel-card" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer"><div class="story-tag">${esc(c.tag)}</div><h3>${esc(c.name)}</h3><p>${esc(c.desc)}</p><div class="story-meta">Kanala git ↗</div></a>`).join("");
+      document.getElementById("channels-grid").innerHTML = list.map(c => `<a class="channel-card" href="${esc(safeUrl(c.url))}" ${linkAttrs()}><div class="story-tag">${esc(c.tag)}</div><h3>${esc(c.name)}</h3><p>${esc(c.desc)}</p><div class="story-meta">Kanala git ↗</div></a>`).join("");
+    }
+
+    function filterNews(list, lang) {
+      const activeTag = tagFilters[lang];
+      const q = queries[lang];
+      return list.filter(i => {
+        if (activeTag && activeTag !== "Tümü" && (i.tag || "") !== activeTag) return false;
+        if (q && ![i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(q))) return false;
+        return true;
+      });
     }
 
     function render() {
+      renderChips("tr");
+      renderChips("en");
+
       const trAll = freshSorted(DATA.tr);
       const enAll = freshSorted(DATA.en);
       const combined = freshSorted([...trAll, ...enAll]);
-      const trFiltered = queries.tr ? trAll.filter(i => [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(queries.tr))) : trAll;
-      const enFiltered = queries.en ? enAll.filter(i => [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(queries.en))) : enAll;
-      const sliceOf = (list, key) => list.slice((pages[key] - 1) * NEWS_PER_PAGE, pages[key] * NEWS_PER_PAGE);
+      const trFiltered = filterNews(trAll, "tr");
+      const enFiltered = filterNews(enAll, "en");
+      const perPage = prefs.newsPerPage || 5;
+      const sliceOf = (list, key) => list.slice((pages[key] - 1) * perPage, pages[key] * perPage);
 
       const hSlice = sliceOf(combined, "home");
       document.getElementById("home-feed").innerHTML = hSlice.length ? hSlice.map(rowHTML).join("") : `<div class="empty">Henüz filtrelenmiş başlık yok.</div>`;
-      renderPager("home-pager", "home", combined.length, NEWS_PER_PAGE);
+      renderPager("home-pager", "home", combined.length, perPage);
       document.getElementById("home-sidebar").innerHTML = rankedHTML(combined);
 
       const tSlice = sliceOf(trFiltered, "tr");
-      document.getElementById("tr-feed").innerHTML = tSlice.length ? tSlice.map(rowHTML).join("") : `<div class="empty">Türkiye siber güvenlik başlığı bulunamadı.</div>`;
-      renderPager("tr-pager", "tr", trFiltered.length, NEWS_PER_PAGE);
+      document.getElementById("tr-feed").innerHTML = tSlice.length ? tSlice.map(rowHTML).join("") : `<div class="empty">Seçilen filtreye uygun Türkiye başlığı bulunamadı.</div>`;
+      renderPager("tr-pager", "tr", trFiltered.length, perPage);
       document.getElementById("tr-sidebar").innerHTML = rankedHTML(enAll);
 
       const eSlice = sliceOf(enFiltered, "en");
-      document.getElementById("en-feed").innerHTML = eSlice.length ? eSlice.map(rowHTML).join("") : `<div class="empty">No global headlines.</div>`;
-      renderPager("en-pager", "en", enFiltered.length, NEWS_PER_PAGE);
+      document.getElementById("en-feed").innerHTML = eSlice.length ? eSlice.map(rowHTML).join("") : `<div class="empty">No global headlines match this filter.</div>`;
+      renderPager("en-pager", "en", enFiltered.length, perPage);
       document.getElementById("en-sidebar").innerHTML = rankedHTML(trAll);
 
       const vidCount = renderVideos();
@@ -478,11 +697,11 @@
     }
 
     const h = location.hash.replace("#", "");
-    if (["home", "tr", "en", "videos", "channels"].includes(h)) currentPage = h;
+    if (["home", "tr", "en", "videos", "channels", "settings"].includes(h)) currentPage = h;
     document.querySelectorAll(".page").forEach(p => p.classList.toggle("active", p.id === "page-" + currentPage));
     document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("active", b.dataset.nav === currentPage));
+    applyPrefs();
     init();
-    setInterval(init, 5 * 60 * 1000);
   </script>
 </body>
 </html>
