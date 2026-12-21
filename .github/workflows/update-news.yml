@@ -20,5 +20,5 @@ jobs:
       - run: |
           git config user.name "CyberWeer Bot"
           git config user.email "bot@cyberweer.github.io"
-          git add -f data/news.json
-          git diff --staged --quiet || (git commit -m "chore: update news feed" && git push)
+          git add -f data/news.json data/videos.json
+          git diff --staged --quiet || (git commit -m "chore: update news & videos feed" && git push)
