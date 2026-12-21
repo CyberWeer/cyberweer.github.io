@@ -1,1 +1,203 @@
-
+{
+  "updated_at": "21.12.2026 20:24",
+  "tr": [
+    {
+      "source": "Webtekno",
+      "tag": "Güvenlik",
+      "date": "21.12 15:24",
+      "title": "Hyundai IONIQ 3 Euro NCAP Test Sonucu Belli Oldu",
+      "url": "https://www.webtekno.com/hyundai-ioniq-3-euro-ncap-test-sonucu-h230932.html"
+    },
+    {
+      "source": "Webtekno",
+      "tag": "Güvenlik",
+      "date": "21.12 12:04",
+      "title": "Skoda Epiq'in EuroNCAP Test Sonucu Belli Oldu",
+      "url": "https://www.webtekno.com/skoda-epiq-in-euroncap-test-sonucu-belli-oldu-h230935.html"
+    },
+    {
+      "source": "Webtekno",
+      "tag": "Veri İhlali",
+      "date": "21.12 09:49",
+      "title": "GTA 6 Online İçin Heyecanlandıran Sızıntı: 12 Yeni Görev",
+      "url": "https://www.webtekno.com/gta-6-online-icin-buyuk-sizinti-h230929.html"
+    },
+    {
+      "source": "ShiftDelete",
+      "tag": "Veri İhlali",
+      "date": "21.12 09:51",
+      "title": "Huawei Pura 100 Air 2027'de gelebilir",
+      "url": "https://shiftdelete.net/huawei-pura-100-air-2027-gelebilir"
+    },
+    {
+      "source": "ShiftDelete",
+      "tag": "Veri İhlali",
+      "date": "21.12 06:34",
+      "title": "Starship Flight 16 fırlatması son anda ertelendi",
+      "url": "https://shiftdelete.net/starship-flight-16-firlatma-ertelendi-yakit-sizintisi"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Veri İhlali",
+      "date": "21.12 16:39",
+      "title": "GTA 6 online modundan ilk detaylar sızdı: Çapraz platform ve dahası",
+      "url": "https://www.donanimhaber.com/gta-6-online-icin-ilk-detaylar-sizdi-capraz-platform-ve-dahasi--214478"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Güvenlik",
+      "date": "20.12 18:30",
+      "title": "2026'da yapay zeka dünyasında neler oldu? Öne çıkan 13 gelişme",
+      "url": "https://www.donanimhaber.com/2026-da-yapay-zeka-dunyasinda-neler-oldu-one-cikan-13-gelisme--214436"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Güvenlik",
+      "date": "20.12 13:00",
+      "title": "Anthropic, Claude'un yapay zekâ geliştirmesini engelleyecek",
+      "url": "https://www.donanimhaber.com/anthropic-claude-un-yapay-zek-gelistirmesini-engelleyecek--214437"
+    }
+  ],
+  "en": [
+    {
+      "source": "The Hacker News",
+      "tag": "Veri İhlali",
+      "date": "21.12 18:10",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "21.12 15:29",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "21.12 15:21",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Malware",
+      "date": "21.12 14:30",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Malware",
+      "date": "21.12 14:30",
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Malware",
+      "date": "21.12 10:27",
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "19.12 10:23",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "19.12 09:57",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Advisory",
+      "date": "19.12 09:49",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Malware",
+      "date": "18.12 20:45",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "CVE / Zafiyet",
+      "date": "18.12 20:44",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Malware",
+      "date": "18.12 15:02",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "18.12 14:37",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "18.12 14:25",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "CVE / Zafiyet",
+      "date": "18.12 14:13",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "CVE / Zafiyet",
+      "date": "18.12 11:56",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "18.12 09:04",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Threat Intel",
+      "date": "18.12 09:00",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "CVE / Zafiyet",
+      "date": "18.12 08:21",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "CVE / Zafiyet",
+      "date": "18.12 08:21",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    }
+  ]
+}
