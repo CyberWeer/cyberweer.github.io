@@ -1,1 +1,36 @@
+name: Update CyberWeer News
 
+on:
+  schedule:
+    - cron: "0 */2 * * *"   # Her 2 saatte bir (UTC)
+  workflow_dispatch:          # GitHub Actions ekranından tek tıkla tetikleme
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch TR & Global cybersecurity feeds
+        run: python scripts/fetch_news.py
+
+      - name: Commit and push if data/news.json changed
+        run: |
+          git config user.name "CyberWeer Bot"
+          git config user.email "bot@cyberweer.github.io"
+          git add data/news.json
+          if git diff --staged --quiet; then
+            echo "No news changes detected."
+          else
+            git commit -m "chore: update live cybersecurity news feed"
+            git push
+          fi
