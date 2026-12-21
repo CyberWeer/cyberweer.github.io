@@ -541,6 +541,7 @@
 
     const h = location.hash.replace("#", "");
     if (["home", "tr", "en", "videos", "about"].includes(h)) go(h);
+    setInterval(init, 5 * 60 * 1000);
     init();
   </script>
 </body>
