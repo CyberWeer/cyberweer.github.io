@@ -20,16 +20,14 @@ TR_FEEDS = [
 EN_FEEDS = [
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
-    ("CISA", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
     ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
     ("Dark Reading", "https://www.darkreading.com/rss.xml"),
     ("SecurityWeek", "https://feeds.feedburner.com/securityweek"),
+    ("CISA", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
 ]
 
-YT_CHANNELS = [
-    ("Bebar Bilim", "UC7_1f0i8m5l5m4q6p8m5w1Q", True),
-    ("Cyber News", "UCk7X9e8m8k6V7X0m4w2p9Q", False),
-]
+# İsteğe bağlı: ("Kanal Adı", "UC...", filtre_aktif_mi)
+YT_CHANNELS: list[tuple[str, str, bool]] = []
 
 CYBER_POSITIVE = {
     "siber": 3, "güvenlik": 2, "guvenlik": 2, "zafiyet": 4, "fidye": 4,
@@ -63,7 +61,7 @@ TAGS = [
     ("Advisory", ("advisory", "cisa", "usom", "alert", "uyarı")),
 ]
 
-UA = "CyberWeerBot/3.2 (+https://cyberweer.github.io)"
+UA = "CyberWeerBot/3.3 (+https://cyberweer.github.io)"
 
 
 def clean(text: str) -> str:
@@ -96,9 +94,10 @@ def is_clean_cyber_item(item: dict) -> bool:
     return cyber_score((item or {}).get("title", "")) >= 2
 
 
-def fmt_date(raw: str, tz: ZoneInfo) -> str:
+def parse_dt(raw: str, tz: ZoneInfo) -> datetime.datetime:
+    now = datetime.datetime.now(tz)
     if not raw:
-        return datetime.datetime.now(tz).strftime("%d.%m %H:%M")
+        return now
     s = raw.strip()
     for fn in (
         lambda x: datetime.datetime.fromisoformat(x.replace("Z", "+00:00")),
@@ -108,10 +107,10 @@ def fmt_date(raw: str, tz: ZoneInfo) -> str:
             dt = fn(s)
             if dt.tzinfo is None:
                 dt = dt.replace(tzinfo=datetime.timezone.utc)
-            return dt.astimezone(tz).strftime("%d.%m %H:%M")
+            return dt.astimezone(tz)
         except Exception:
             pass
-    return s[:16]
+    return now
 
 
 def fetch_xml(url: str) -> bytes | None:
@@ -162,10 +161,12 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, mi
         score = cyber_score(hay)
         if score < min_score:
             continue
+        dt = parse_dt(pub, tz)
         out.append({
             "source": source,
             "tag": detect_tag(hay, default_tag),
-            "date": fmt_date(pub, tz),
+            "date": dt.strftime("%d.%m %H:%M"),
+            "ts": int(dt.timestamp()),
             "title": title,
             "url": link,
             "_score": score,
@@ -193,10 +194,10 @@ def collect(
                 continue
             seen.add(key)
             src_items.append(it)
-        src_items.sort(key=lambda x: x["_score"], reverse=True)
+        src_items.sort(key=lambda x: (x["ts"], x["_score"]), reverse=True)
         pool.extend(src_items[:per_source_limit])
 
-    pool.sort(key=lambda x: x["_score"], reverse=True)
+    pool.sort(key=lambda x: (x["ts"], x["_score"]), reverse=True)
     for it in pool:
         it.pop("_score", None)
     return pool[:limit]
@@ -225,16 +226,17 @@ def collect_videos(tz: ZoneInfo, limit: int = 12) -> list[dict]:
                 continue
             if filter_tech and not any(k in title.lower() for k in VIDEO_KEYWORDS):
                 continue
+            dt = parse_dt(pub, tz)
             videos.append({
                 "id": vid,
                 "channel": channel_name,
                 "title": title,
-                "date": fmt_date(pub, tz),
+                "date": dt.strftime("%d.%m %H:%M"),
+                "ts": int(dt.timestamp()),
                 "url": f"https://www.youtube.com/watch?v={vid}",
             })
-            if len(videos) >= limit:
-                return videos
-    return videos
+    videos.sort(key=lambda x: x["ts"], reverse=True)
+    return videos[:limit]
 
 
 def load_existing(path: str, default: dict) -> dict:
