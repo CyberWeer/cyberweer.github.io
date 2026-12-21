@@ -63,7 +63,7 @@ TAGS = [
     ("Advisory", ("advisory", "cisa", "usom", "alert", "uyarı")),
 ]
 
-UA = "CyberWeerBot/3.1 (+https://cyberweer.github.io)"
+UA = "CyberWeerBot/3.2 (+https://cyberweer.github.io)"
 
 
 def clean(text: str) -> str:
@@ -93,8 +93,7 @@ def cyber_score(text: str) -> int:
 
 
 def is_clean_cyber_item(item: dict) -> bool:
-    title = (item or {}).get("title", "")
-    return cyber_score(title) >= 2
+    return cyber_score((item or {}).get("title", "")) >= 2
 
 
 def fmt_date(raw: str, tz: ZoneInfo) -> str:
@@ -174,18 +173,29 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, mi
     return out
 
 
-def collect(feeds: list[tuple[str, str]], tz: ZoneInfo, default_tag: str, min_score: int, limit: int = 20) -> list[dict]:
+def collect(
+    feeds: list[tuple[str, str]],
+    tz: ZoneInfo,
+    default_tag: str,
+    min_score: int,
+    limit: int = 24,
+    per_source_limit: int = 6,
+) -> list[dict]:
     pool, seen = [], set()
     for src, url in feeds:
         raw = fetch_xml(url)
         if not raw:
             continue
+        src_items = []
         for it in parse_feed(raw, src, tz, default_tag, min_score):
             key = re.sub(r"\W+", "", it["title"].lower())
             if key in seen:
                 continue
             seen.add(key)
-            pool.append(it)
+            src_items.append(it)
+        src_items.sort(key=lambda x: x["_score"], reverse=True)
+        pool.extend(src_items[:per_source_limit])
+
     pool.sort(key=lambda x: x["_score"], reverse=True)
     for it in pool:
         it.pop("_score", None)
@@ -250,8 +260,8 @@ def main() -> None:
     prev_tr = [x for x in prev_news.get("tr", []) if is_clean_cyber_item(x)]
     prev_en = [x for x in prev_news.get("en", []) if is_clean_cyber_item(x)]
 
-    tr = collect(TR_FEEDS, tz, "Siber Güvenlik", min_score=3, limit=18)
-    en = collect(EN_FEEDS, tz, "Threat Intel", min_score=2, limit=24)
+    tr = collect(TR_FEEDS, tz, "Siber Güvenlik", min_score=3, limit=18, per_source_limit=6)
+    en = collect(EN_FEEDS, tz, "Threat Intel", min_score=2, limit=24, per_source_limit=6)
 
     payload = {
         "updated_at": now if (tr or en) else prev_news.get("updated_at", ""),
