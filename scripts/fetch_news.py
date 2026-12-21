@@ -11,12 +11,14 @@ from zoneinfo import ZoneInfo
 
 MAX_AGE_DAYS = 30
 
+MYNET_CYBER_URL = "https://www.mynet.com/haberler/siber-guvenlik"
+
 TR_FEEDS = [
     ("Google Haberler TR", "https://news.google.com/rss/search?q=siber+g%C3%BCvenlik+OR+fidye+yaz%C4%B1l%C4%B1m+OR+veri+ihlali+OR+zafiyet+OR+kvkk&hl=tr&gl=TR&ceid=TR:tr"),
     ("Google Haberler TR", "https://news.google.com/rss/search?q=siber+sald%C4%B1r%C4%B1+OR+hacker+OR+kimlik+av%C4%B1+OR+usom&hl=tr&gl=TR&ceid=TR:tr"),
     ("USOM", "https://www.usom.gov.tr/rss/duyurular.xml"),
     ("Siber Bülten", "https://siberbulten.com/feed/"),
-    ("Threatory TR", "https://threatorytr.com/rss"),
+    ("Threatory TR", "https://threatorytr.com/rss.xml"),
     ("Webtekno", "https://www.webtekno.com/rss.xml"),
     ("ShiftDelete", "https://shiftdelete.net/feed"),
     ("DonanımHaber", "https://www.donanimhaber.com/rss/tum/"),
@@ -36,11 +38,12 @@ EN_FEEDS = [
     ("Schneier on Security", "https://www.schneier.com/feed/atom/"),
     ("Graham Cluley", "https://grahamcluley.com/feed/"),
     ("Talos Intelligence", "https://blog.talosintelligence.com/rss/"),
-    ("Google Cloud Threat", "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/"),
+    ("Microsoft Security", "https://www.microsoft.com/en-us/security/blog/feed/"),
+    ("Google Project Zero", "https://projectzero.google/feed.xml"),
+    ("SANS ISC", "https://isc.sans.edu/rssfeed.xml"),
     ("CISA", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
 ]
 
-# Referans başlangıç videoları (her zaman arşivde kalır)
 SEED_VIDEOS_TR = [
     {
         "id": "Za7CbWkS9WM",
@@ -68,6 +71,18 @@ SEED_VIDEOS_TR = [
         "date": "06.07 00:00",
         "ts": 1751750400,
         "url": "https://youtu.be/F1QNk9lABwI",
+    },
+]
+
+SEED_VIDEOS_EN = [
+    {
+        "id": "inWWhr5tnEA",
+        "lang": "en",
+        "channel": "NetworkChuck",
+        "title": "What is Networking? | Network Fundamentals",
+        "date": "01.12 00:00",
+        "ts": 1796073600,
+        "url": "https://youtu.be/inWWhr5tnEA",
     },
 ]
 
@@ -117,7 +132,7 @@ TAGS = [
     ("Advisory", ("advisory", "cisa", "usom", "alert", "uyarı", "bildirim")),
 ]
 
-UA = "CyberWeerBot/4.0 (+https://cyberweer.github.io)"
+UA = "CyberWeerBot/5.0 (+https://cyberweer.github.io)"
 
 
 def clean(text: str) -> str:
@@ -146,12 +161,9 @@ def cyber_score(text: str) -> int:
     return score
 
 
-def is_fresh(ts: int, cutoff_ts: int) -> bool:
-    return isinstance(ts, (int, float)) and ts >= cutoff_ts
-
-
 def is_clean_cyber_item(item: dict, cutoff_ts: int) -> bool:
-    if not is_fresh(item.get("ts", 0), cutoff_ts):
+    ts = item.get("ts", 0)
+    if not isinstance(ts, (int, float)) or ts < cutoff_ts:
         return False
     return cyber_score((item or {}).get("title", "")) >= 2
 
@@ -175,8 +187,14 @@ def parse_dt(raw: str, tz: ZoneInfo) -> datetime.datetime:
     return now
 
 
-def fetch_xml(url: str) -> bytes | None:
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+def fetch_bytes(url: str) -> bytes | None:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "application/rss+xml, application/xml, text/xml, text/html;q=0.9, */*;q=0.8",
+        },
+    )
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
             return r.read()
@@ -242,18 +260,47 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, mi
     return out
 
 
+def fetch_mynet_cyber(tz: ZoneInfo, cutoff_ts: int) -> list[dict]:
+    raw = fetch_bytes(MYNET_CYBER_URL)
+    if not raw:
+        return []
+    text = raw.decode("utf-8", errors="ignore")
+    out = []
+    seen = set()
+    for m in re.finditer(r'href="(https://www\.mynet\.com/haber/[^"#?]+)"[^>]*>([^<]{18,160})</a>', text):
+        url, title = m.group(1).strip(), clean(m.group(2))
+        if url in seen:
+            continue
+        seen.add(url)
+        score = cyber_score(title)
+        if score < 2:
+            continue
+        now_dt = datetime.datetime.now(tz)
+        out.append({
+            "source": "Mynet",
+            "tag": detect_tag(title, "Siber Güvenlik"),
+            "date": now_dt.strftime("%d.%m %H:%M"),
+            "ts": int(now_dt.timestamp()),
+            "title": title,
+            "url": url,
+            "_score": score,
+        })
+    return out[:15]
+
+
 def collect(
     feeds: list[tuple[str, str]],
     tz: ZoneInfo,
     default_tag: str,
     min_score: int,
     cutoff_ts: int,
+    extra_items: list[dict] | None = None,
     limit: int = 100,
     per_source_limit: int = 15,
 ) -> list[dict]:
     pool, seen = [], set()
     for src, url in feeds:
-        raw = fetch_xml(url)
+        raw = fetch_bytes(url)
         if not raw:
             continue
         src_items = []
@@ -266,6 +313,12 @@ def collect(
         src_items.sort(key=lambda x: (x["ts"], x["_score"]), reverse=True)
         pool.extend(src_items[:per_source_limit])
 
+    for it in (extra_items or []):
+        key = re.sub(r"\W+", "", it["title"].lower())
+        if key not in seen:
+            seen.add(key)
+            pool.append(it)
+
     pool.sort(key=lambda x: (x["ts"], x["_score"]), reverse=True)
     for it in pool:
         it.pop("_score", None)
@@ -274,7 +327,7 @@ def collect(
 
 def collect_videos(tz: ZoneInfo, limit_per_lang: int = 40) -> dict:
     tr_map: dict[str, dict] = {v["id"]: dict(v) for v in SEED_VIDEOS_TR}
-    en_map: dict[str, dict] = {}
+    en_map: dict[str, dict] = {v["id"]: dict(v) for v in SEED_VIDEOS_EN}
 
     ns = {
         "atom": "http://www.w3.org/2005/Atom",
@@ -282,7 +335,7 @@ def collect_videos(tz: ZoneInfo, limit_per_lang: int = 40) -> dict:
     }
     for channel_name, channel_id, lang, filter_tech in YT_CHANNELS:
         url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
-        raw = fetch_xml(url)
+        raw = fetch_bytes(url)
         if not raw:
             continue
         try:
@@ -340,8 +393,9 @@ def main() -> None:
     prev_tr = [x for x in prev_news.get("tr", []) if is_clean_cyber_item(x, cutoff_ts)]
     prev_en = [x for x in prev_news.get("en", []) if is_clean_cyber_item(x, cutoff_ts)]
 
-    tr = collect(TR_FEEDS, tz, "Siber Güvenlik", min_score=2, cutoff_ts=cutoff_ts, limit=80, per_source_limit=15)
-    en = collect(EN_FEEDS, tz, "Threat Intel", min_score=2, cutoff_ts=cutoff_ts, limit=120, per_source_limit=15)
+    mynet_tr = fetch_mynet_cyber(tz, cutoff_ts)
+    tr = collect(TR_FEEDS, tz, "Siber Güvenlik", min_score=2, cutoff_ts=cutoff_ts, extra_items=mynet_tr, limit=100, per_source_limit=18)
+    en = collect(EN_FEEDS, tz, "Threat Intel", min_score=2, cutoff_ts=cutoff_ts, limit=140, per_source_limit=18)
 
     payload = {
         "updated_at": now if (tr or en) else prev_news.get("updated_at", ""),
