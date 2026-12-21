@@ -1,85 +1,101 @@
 {
-  "updated_at": "21.12.2026 22:37",
+  "updated_at": "21.12.2026 23:29",
   "tr": [
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "Avrupa'da siber güvenlik alarmı! 3 ülkede devlet siteleri kapatıldı",
       "url": "https://www.mynet.com/haber/avrupa-da-siber-guvenlik-alarmi-3-ulkede-devlet-siteleri-kapatildi-110107317970"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "Siber Güvenlik Başkanlığı'na atamalar Resmi Gazete’de",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-na-atamalar-resmi-gazete-de-110107314299"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "OpenAI, Hugging Face olayının ardından yeni güvenlik önlemleri açıkladı",
       "url": "https://www.mynet.com/haber/openai-hugging-face-olayinin-ardindan-yeni-guvenlik-onlemleri-acikladi-110107306831"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "21.12 22:37",
-      "ts": 1797881834,
+      "date": "21.12 23:29",
+      "ts": 1797884977,
       "title": "OpenAI'dan Astra için güvenlik freni: Kritik siber yetenek ihtimalini dışlayamıyor",
       "url": "https://www.mynet.com/haber/openai-dan-astra-icin-guvenlik-freni-kritik-siber-yetenek-ihtimalini-dislayamiyor-110107305505"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "21.12 20:41",
+      "ts": 1797874860,
+      "title": "ABD, insansı robot yarışında Çin'i geride bırakabilir",
+      "url": "https://www.donanimhaber.com/abd-insansi-robot-yarisinda-cin-i-geride-birakabilir--214488"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "21.12 19:37",
+      "ts": 1797871020,
+      "title": "Microsoft CEO'su: Yapay zeka, kalıcı “siber güvenlik vergisine” neden olabilir",
+      "url": "https://www.donanimhaber.com/microsoft-ceo-su-yapay-zeka-yeni-bir-kalici-vergi-getirebilir--214471"
     },
     {
       "source": "Howl.link",
@@ -144,14 +160,6 @@
       "ts": 1797782400,
       "title": "Microsoft, kuantum sonrası şifrelemeye geçişini hızlandırıyor",
       "url": "https://www.donanimhaber.com/microsoft-kuantum-sonrasi-sifrelemeye-gecisini-hizlandiriyor--214444"
-    },
-    {
-      "source": "DonanımHaber",
-      "tag": "Siber Güvenlik",
-      "date": "20.12 13:00",
-      "ts": 1797760800,
-      "title": "Anthropic, Claude'un yapay zekâ geliştirmesini engelleyecek",
-      "url": "https://www.donanimhaber.com/anthropic-claude-un-yapay-zek-gelistirmesini-engelleyecek--214437"
     },
     {
       "source": "Turkinfo",
@@ -410,14 +418,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPREVLUDhHRkV6QURubFNmc2NGTDd3NElBSy03dTVQMms4VHJtZUlpSk5qRW1oQVFsSVVFb0c1Y19qTFo0N3I0bC1NYWlLQWoyQWJaVkpMTkNEZDZtdEx4SUZyVXNzRlpKemhZX1kyVnJPa2VtUWVCaF9PWGR0c2lBYk5uWUxyZw?oc=5"
     },
     {
-      "source": "Vietnam.vn",
-      "tag": "Phishing / IAM",
-      "date": "01.12 11:00",
-      "ts": 1796112000,
-      "title": "Viettel Siber Güvenlik, işletmelerin web sitelerini kimlik avı ve DDoS saldırılarına karşı korur. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWWg3WEsxVnNHd0V3XzRPdEo2bU9TWUpzVkhwTXotaVVwWUo4UmYwU1J5bGw0elJ1OFNmZmNmX3lwOW5IcEdxNjMxRkVUdWF3RXlHRVZrUmU5MjZYb3pkSzJuUGhfTU1RRjY1bzBIZHNZbHBOUEZFSlJDN19WWXpaUEZPcnZRUEpWUkJmaGxmY2hzVVhBRDg4aW9IRWZWem8?oc=5"
-    },
-    {
       "source": "İşçi Haber",
       "tag": "Phishing / IAM",
       "date": "01.12 11:00",
@@ -475,6 +475,14 @@
     }
   ],
   "en": [
+    {
+      "source": "Dark Reading",
+      "tag": "Malware / APT",
+      "date": "21.12 22:31",
+      "ts": 1797881518,
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
+    },
     {
       "source": "The Hacker News",
       "tag": "Phishing / IAM",
@@ -1186,14 +1194,6 @@
       "ts": 1796744121,
       "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
       "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps"
-    },
-    {
-      "source": "Dark Reading",
-      "tag": "Zero-Day / CVE",
-      "date": "08.12 01:53",
-      "ts": 1796684001,
-      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
     },
     {
       "source": "Unit 42",
