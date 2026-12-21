@@ -10,6 +10,9 @@ from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
 MAX_AGE_DAYS = 30
+VIDEO_PAGES_MAX = 10
+VIDEOS_PER_PAGE = 6
+MAX_VIDEOS_PER_LANG = VIDEO_PAGES_MAX * VIDEOS_PER_PAGE  # 60
 
 MYNET_CYBER_URL = "https://www.mynet.com/haberler/siber-guvenlik"
 
@@ -86,26 +89,28 @@ SEED_VIDEOS_EN = [
     },
 ]
 
-# (Kanal Adı, Channel ID, dil, başlık_filtresi_aktif_mi)
+# (Kanal Adı, Channel ID, dil, sıkı_siber_filtre)
 YT_CHANNELS = [
     ("Bebar Bilim", "UCDTSUkdlbcgEU-IGH_mHgmw", "tr", True),
-    ("Can Değer", "UCL1Rp1QrhuRhl-sjP5KYwhw", "tr", False),
+    ("Can Değer", "UCL1Rp1QrhuRhl-sjP5KYwhw", "tr", True),
     ("Computerphile", "UC9-y-6csu5WGm29I7JiwpnA", "en", True),
     ("NetworkChuck", "UC9x0AN7BWHpCDHSm9NiJFJQ", "en", True),
     ("David Bombal", "UCP7WmQ_U4GB3K51Od9QvM0w", "en", True),
-    ("John Hammond", "UCVeW9qkBjo3zosnqUbG7CFw", "en", False),
-    ("LiveOverflow", "UClcE-kVhqyiHCcjYwcpfj9w", "en", False),
+    ("John Hammond", "UCVeW9qkBjo3zosnqUbG7CFw", "en", True),
+    ("LiveOverflow", "UClcE-kVhqyiHCcjYwcpfj9w", "en", True),
 ]
 
 CYBER_POSITIVE = {
     "siber": 3, "güvenlik": 2, "guvenlik": 2, "zafiyet": 4, "fidye": 4,
     "veri ihlali": 5, "sızıntı": 3, "hacker": 4, "korsan": 3, "kimlik avı": 4,
     "phishing": 4, "malware": 4, "ransomware": 5, "exploit": 5, "cve": 5,
-    "ddos": 4, "zero-day": 5, "sıfır gün": 5, "yama": 3, "patch": 3,
+    "ddos": 4, "zero-day": 5, "0-day": 5, "sıfır gün": 5, "yama": 3, "patch": 3,
     "botnet": 4, "trojan": 4, "spyware": 4, "casus yazılım": 4, "advisory": 4,
     "apt": 4, "soc": 3, "siem": 3, "edr": 3, "firewall": 3, "kimlik": 2,
     "şifre": 2, "2fa": 3, "mfa": 3, "usom": 5, "cisa": 5, "kvkk": 4,
-    "kriptografi": 4, "saldırı": 3, "tehdit": 3, "casusluk": 4, "şifreleme": 3,
+    "kriptografi": 4, "cryptography": 4, "saldırı": 3, "tehdit": 3, "casusluk": 4,
+    "şifreleme": 3, "encryption": 3, "vulnerability": 4, "ctf": 4, "osint": 4,
+    "dns": 3, "clickfix": 4, "linux": 3, "infostealer": 4, "backdoor": 4,
 }
 
 BLOCK_KEYWORDS = (
@@ -113,26 +118,28 @@ BLOCK_KEYWORDS = (
     "gta 6", "gta6", "oyun", "gameplay", "fragman", "trailer", "starship", "roket",
     "futbol", "maç", "transfer", "dizi", "film", "magazin", "indirim", "kampanya",
     "iphone", "galaxy", "pura 100", "kamera", "batarya", "şarj", "kulaklık",
+    "suyun kaynağı", "muharrem", "anime", "shorts", "#shorts", "niye gpt",
 )
 
-VIDEO_KEYWORDS = (
+VIDEO_STRONG_KEYWORDS = (
     "siber", "cyber", "güvenlik", "security", "hack", "hacker", "zafiyet",
     "vulnerability", "cve", "ransomware", "fidye", "şifreleme", "encryption",
-    "kriptografi", "crypt", "rsa", "tls", "vpn", "linux", "network", "ağ",
-    "password", "şifre", "malware", "phishing", "zero-day", "quantum", "kuantum",
-    "yapay zeka", "ai", "firewall", "wi-fi", "ssh", "docker", "kali",
+    "kriptografi", "cryptography", "rsa", "tls", "vpn", "firewall", "malware",
+    "phishing", "zero-day", "0-day", "quantum", "kuantum", "ctf", "osint",
+    "exploit", "backdoor", "clickfix", "dns", "soc", "siem", "edr", "pentest",
+    "reverse engineering", "tersine mühendislik", "şifre kırma",
 )
 
 TAGS = [
-    ("Zero-Day / CVE", ("zero-day", "sıfır gün", "cve-", "zafiyet", "vulnerability", "patch", "yama")),
+    ("Zero-Day / CVE", ("zero-day", "0-day", "sıfır gün", "cve-", "zafiyet", "vulnerability", "patch", "yama")),
     ("Ransomware", ("ransomware", "fidye", "lockbit", "clop")),
     ("Veri İhlali", ("breach", "leak", "veri ihlali", "exposed", "records", "sızıntı", "kvkk")),
-    ("Phishing / IAM", ("phishing", "kimlik avı", "credential", "mfa", "sso", "oauth")),
-    ("Malware / APT", ("malware", "trojan", "spyware", "botnet", "apt", "rat", "stealer")),
+    ("Phishing / IAM", ("phishing", "kimlik avı", "credential", "mfa", "sso", "oauth", "clickfix")),
+    ("Malware / APT", ("malware", "trojan", "spyware", "botnet", "apt", "rat", "stealer", "backdoor")),
     ("Advisory", ("advisory", "cisa", "usom", "alert", "uyarı", "bildirim")),
 ]
 
-UA = "CyberWeerBot/5.0 (+https://cyberweer.github.io)"
+UA = "CyberWeerBot/6.0 (+https://cyberweer.github.io)"
 
 
 def clean(text: str) -> str:
@@ -152,13 +159,22 @@ def detect_tag(text: str, default_tag: str) -> str:
 def cyber_score(text: str) -> int:
     low = text.lower()
     if any(bad in low for bad in BLOCK_KEYWORDS):
-        if not re.search(r"\bcve-\d{4}-\d+\b|ransomware|advisory|usom", low):
+        if not re.search(r"\bcve-\d{4}-\d+\b|ransomware|advisory|usom|zero-day|0-day", low):
             return -100
     score = 0
     for kw, pts in CYBER_POSITIVE.items():
         if re.search(r"\b" + re.escape(kw) + r"\b", low):
             score += pts
     return score
+
+
+def is_relevant_video(title: str, summary: str, tags_text: str, url: str) -> bool:
+    if "/shorts/" in (url or "").lower():
+        return False
+    hay = f"{title} {summary} {tags_text}".lower()
+    if any(bad in hay for bad in BLOCK_KEYWORDS):
+        return False
+    return any(k in hay for k in VIDEO_STRONG_KEYWORDS)
 
 
 def is_clean_cyber_item(item: dict, cutoff_ts: int) -> bool:
@@ -265,17 +281,15 @@ def fetch_mynet_cyber(tz: ZoneInfo, cutoff_ts: int) -> list[dict]:
     if not raw:
         return []
     text = raw.decode("utf-8", errors="ignore")
-    out = []
-    seen = set()
+    out, seen = [], set()
+    now_dt = datetime.datetime.now(tz)
     for m in re.finditer(r'href="(https://www\.mynet\.com/haber/[^"#?]+)"[^>]*>([^<]{18,160})</a>', text):
         url, title = m.group(1).strip(), clean(m.group(2))
         if url in seen:
             continue
         seen.add(url)
-        score = cyber_score(title)
-        if score < 2:
+        if cyber_score(title) < 2:
             continue
-        now_dt = datetime.datetime.now(tz)
         out.append({
             "source": "Mynet",
             "tag": detect_tag(title, "Siber Güvenlik"),
@@ -283,7 +297,7 @@ def fetch_mynet_cyber(tz: ZoneInfo, cutoff_ts: int) -> list[dict]:
             "ts": int(now_dt.timestamp()),
             "title": title,
             "url": url,
-            "_score": score,
+            "_score": 3,
         })
     return out[:15]
 
@@ -325,15 +339,16 @@ def collect(
     return pool[:limit]
 
 
-def collect_videos(tz: ZoneInfo, limit_per_lang: int = 40) -> dict:
+def collect_videos(tz: ZoneInfo, cutoff_ts: int) -> dict:
     tr_map: dict[str, dict] = {v["id"]: dict(v) for v in SEED_VIDEOS_TR}
     en_map: dict[str, dict] = {v["id"]: dict(v) for v in SEED_VIDEOS_EN}
 
     ns = {
         "atom": "http://www.w3.org/2005/Atom",
         "yt": "http://www.youtube.com/xml/schemas/2015",
+        "media": "http://search.yahoo.com/mrss/",
     }
-    for channel_name, channel_id, lang, filter_tech in YT_CHANNELS:
+    for channel_name, channel_id, lang, strict_filter in YT_CHANNELS:
         url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
         raw = fetch_bytes(url)
         if not raw:
@@ -347,23 +362,45 @@ def collect_videos(tz: ZoneInfo, limit_per_lang: int = 40) -> dict:
             vid = entry.findtext("yt:videoId", default="", namespaces=ns).strip()
             title = clean(entry.findtext("atom:title", default="", namespaces=ns))
             pub = entry.findtext("atom:published", default="", namespaces=ns)
+            link_el = entry.find("atom:link", ns)
+            vurl = (link_el.attrib.get("href") if link_el is not None else "") or f"https://www.youtube.com/watch?v={vid}"
+            desc = ""
+            keywords = []
+            group = entry.find("media:group", ns)
+            if group is not None:
+                desc = clean(group.findtext("media:description", default="", namespaces=ns))
+                kw_text = group.findtext("media:keywords", default="", namespaces=ns)
+                if kw_text:
+                    keywords.append(clean(kw_text))
+            for cat in entry.findall("atom:category", ns):
+                term = (cat.attrib.get("term") or cat.attrib.get("label") or "").strip()
+                if term:
+                    keywords.append(term)
+            tags_text = " ".join(keywords)
             if not vid or not title:
                 continue
-            if filter_tech and not any(k in title.lower() for k in VIDEO_KEYWORDS):
+            if strict_filter and not is_relevant_video(title, desc, tags_text, vurl):
                 continue
             dt = parse_dt(pub, tz)
+            ts = int(dt.timestamp())
             target[vid] = {
                 "id": vid,
                 "lang": lang,
                 "channel": channel_name,
                 "title": title,
                 "date": dt.strftime("%d.%m %H:%M"),
-                "ts": int(dt.timestamp()),
-                "url": f"https://www.youtube.com/watch?v={vid}",
+                "ts": ts,
+                "url": f"https://youtu.be/{vid}",
             }
 
-    tr_list = sorted(tr_map.values(), key=lambda x: x.get("ts", 0), reverse=True)[:limit_per_lang]
-    en_list = sorted(en_map.values(), key=lambda x: x.get("ts", 0), reverse=True)[:limit_per_lang]
+    def trim_lang(mapping: dict[str, dict], seeds: list[dict]) -> list[dict]:
+        seed_ids = {s["id"] for s in seeds}
+        fresh = [v for v in mapping.values() if v["id"] in seed_ids or v.get("ts", 0) >= cutoff_ts]
+        fresh.sort(key=lambda x: x.get("ts", 0), reverse=True)
+        return fresh[:MAX_VIDEOS_PER_LANG]
+
+    tr_list = trim_lang(tr_map, SEED_VIDEOS_TR)
+    en_list = trim_lang(en_map, SEED_VIDEOS_EN)
     all_list = sorted(tr_list + en_list, key=lambda x: x.get("ts", 0), reverse=True)
     return {"tr": tr_list, "en": en_list, "items": all_list}
 
@@ -406,7 +443,7 @@ def main() -> None:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
     videos_path = os.path.join("data", "videos.json")
-    vdata = collect_videos(tz, limit_per_lang=40)
+    vdata = collect_videos(tz, cutoff_ts)
     v_payload = {
         "updated_at": now,
         "tr": vdata["tr"],
