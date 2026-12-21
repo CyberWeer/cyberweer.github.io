@@ -6,117 +6,249 @@
   <title>CyberWeer — Canlı Siber Güvenlik Haberleri</title>
   <style>
     :root {
-      --bg: #0b0806;
-      --panel: #16100c;
-      --copper: #c68b59;
-      --copper-dim: #5a3b24;
-      --text: #f3ece6;
-      --muted: #b5a395;
+      --bg: #080503;
+      --panel: rgba(20, 13, 9, 0.92);
+      --panel-solid: #140d09;
+      --copper: #d4945a;
+      --copper-bright: #f0b27a;
+      --copper-dim: #5c3a21;
+      --text: #f5ede6;
+      --muted: #b8a391;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background: radial-gradient(circle at top, #24160e 0%, var(--bg) 55%);
+      background-color: var(--bg);
       color: var(--text);
-      font-family: system-ui, -apple-system, sans-serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       min-height: 100vh;
+      overflow-x: hidden;
     }
-    .layout {
-      display: grid;
-      grid-template-columns: 180px minmax(0, 1fr) 180px;
-      gap: 16px;
-      max-width: 1440px;
+
+    /* Arka planda sağ ve sola yaslanan şablon görselleri */
+    .side-art {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 240px;
+      background-image: url("assets/side-frame.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      opacity: 0.78;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .side-art.left {
+      left: 0;
+      background-position: left center;
+      mask-image: linear-gradient(to right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);
+      -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);
+    }
+    .side-art.right {
+      right: 0;
+      background-position: right center;
+      mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);
+      -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);
+    }
+
+    /* Orta ana içerik alanı */
+    .wrapper {
+      position: relative;
+      z-index: 1;
+      max-width: 1060px;
       margin: 0 auto;
-      padding: 16px;
+      padding: 20px 18px 48px;
     }
-    .rail {
-      background: linear-gradient(180deg, rgba(198,139,89,0.12), rgba(22,16,12,0.9));
-      border: 1px solid var(--copper-dim);
-      border-radius: 12px;
-      min-height: 75vh;
-      position: sticky;
-      top: 16px;
-      padding: 14px;
-      color: var(--muted);
-      font-size: 12px;
-    }
+
     header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      flex-wrap: wrap;
+      gap: 14px;
       background: var(--panel);
       border: 1px solid var(--copper-dim);
+      box-shadow: 0 0 28px rgba(212, 148, 90, 0.1);
       border-radius: 14px;
-      padding: 14px 18px;
-      margin-bottom: 16px;
+      padding: 14px 20px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(6px);
     }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .brand img { width: 48px; height: 48px; border-radius: 10px; object-fit: cover; }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand img {
+      width: 56px;
+      height: 56px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid var(--copper-dim);
+    }
+    .brand h1 {
+      font-size: 22px;
+      letter-spacing: 0.5px;
+      color: var(--copper-bright);
+    }
+    .brand span {
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
     .tabs { display: flex; gap: 8px; }
     button {
-      background: #221710;
+      background: #1f140d;
       color: var(--text);
       border: 1px solid var(--copper-dim);
-      padding: 8px 14px;
+      padding: 9px 16px;
       border-radius: 8px;
+      font-size: 14px;
       cursor: pointer;
+      transition: 0.2s;
     }
-    button.active { background: var(--copper); color: #120b07; font-weight: 700; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    button:hover { border-color: var(--copper); }
+    button.active {
+      background: linear-gradient(135deg, var(--copper), #9c6234);
+      color: #0e0804;
+      border-color: var(--copper-bright);
+      font-weight: 700;
+    }
+
+    .section-title {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--copper);
+      margin: 10px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-title::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--copper-bright);
+      box-shadow: 0 0 8px var(--copper-bright);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
     .card {
       background: var(--panel);
       border: 1px solid var(--copper-dim);
       border-radius: 12px;
       padding: 16px;
+      transition: 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
     }
-    .card h3 { color: var(--copper); margin-bottom: 8px; font-size: 16px; }
-    .card p { color: var(--muted); font-size: 14px; line-height: 1.5; }
-    .yt { margin-top: 18px; background: var(--panel); border: 1px solid var(--copper-dim); border-radius: 12px; padding: 16px; }
-    .yt iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 10px; margin-top: 10px; }
-    @media (max-width: 980px) {
-      .layout { grid-template-columns: 1fr; }
-      .rail { display: none; }
+    .card:hover {
+      border-color: var(--copper);
+      transform: translateY(-2px);
+    }
+    .card .meta {
+      font-size: 11px;
+      color: var(--copper);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+    .card h3 {
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.35;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+    .card a {
+      color: var(--copper-bright);
+      font-size: 13px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .card a:hover { text-decoration: underline; }
+
+    .yt-box {
+      margin-top: 24px;
+      background: var(--panel);
+      border: 1px solid var(--copper-dim);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .yt-placeholder {
+      margin-top: 10px;
+      border: 1px dashed var(--copper-dim);
+      border-radius: 10px;
+      padding: 36px 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    @media (max-width: 1200px) {
+      .side-art { width: 120px; opacity: 0.45; }
+    }
+    @media (max-width: 900px) {
+      .side-art { display: none; }
     }
   </style>
 </head>
 <body>
-  <div class="layout">
-    <aside class="rail">SOL PANEL<br/>THREAT FEED</aside>
-    <main>
-      <header>
-        <div class="brand">
-          <img src="assets/logo.png" alt="CyberWeer Logo" />
-          <div>
-            <strong>CyberWeer</strong>
-            <div style="font-size:12px;color:var(--muted)">Cybersecurity News &amp; Media</div>
-          </div>
-        </div>
-        <div class="tabs">
-          <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
-          <button id="btn-en" onclick="setLang('en')">English</button>
-        </div>
-      </header>
+  <div class="side-art left"></div>
+  <div class="side-art right"></div>
 
-      <section id="news" class="grid"></section>
+  <div class="wrapper">
+    <header>
+      <div class="brand">
+        <img src="assets/logo.png" alt="CyberWeer Logo" onerror="this.style.display='none'" />
+        <div>
+          <h1>CyberWeer</h1>
+          <span>Cybersecurity News &amp; Media</span>
+        </div>
+      </div>
+      <div class="tabs">
+        <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
 
-      <section class="yt">
-        <strong>Öne Çıkan YouTube Yayını</strong>
-        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
-      </section>
-    </main>
-    <aside class="rail">SAĞ PANEL<br/>LIVE INTEL</aside>
+    <div class="section-title" id="feed-label">Son Siber Güvenlik Haberleri (TR)</div>
+    <section id="news" class="grid"></section>
+
+    <section class="yt-box">
+      <div class="section-title" style="margin-top:0;">YouTube Yayınları</div>
+      <div class="yt-placeholder">
+        Kendi YouTube kanalın veya seçtiğin siber güvenlik videoları buraya eklenecek.
+      </div>
+    </section>
   </div>
 
   <script>
     const sampleData = {
       tr: [
-        { title: "Canlı Akış Hazırlanıyor", desc: "RSS/API otomasyonu bağlandığında son Türkçe siber güvenlik haberleri burada listelenecek." }
+        { source: "Örnek • TR", title: "Canlı Türkçe Akış Hazırlanıyor", desc: "GitHub Actions RSS bağlantısı eklendiğinde güncel Türkçe siber güvenlik haberleri burada otomatik listelenecek.", url: "#" },
+        { source: "Örnek • TR", title: "Zafiyet ve Yama Bülteni", desc: "Kritik CVE duyuruları ve güvenlik uyarıları için ayrı kart yapısı hazır.", url: "#" }
       ],
       en: [
-        { title: "Live Feed Initializing", desc: "International cybersecurity headlines will appear here once the feed workflow runs." }
+        { source: "Sample • EN", title: "Live Global Feed Ready", desc: "International cybersecurity headlines will appear here automatically once the workflow runs.", url: "#" },
+        { source: "Sample • EN", title: "Threat Intelligence & CVE Alerts", desc: "Clean dark-copper card layout designed for quick scanning.", url: "#" }
       ]
     };
+
     let currentLang = "tr";
+
     async function loadNews() {
       let data = sampleData;
       try {
@@ -125,22 +257,33 @@
       } catch (_) {}
       render(data);
     }
+
     function render(data) {
       const box = document.getElementById("news");
+      const label = document.getElementById("feed-label");
+      label.textContent = currentLang === "tr"
+        ? "Son Siber Güvenlik Haberleri (TR)"
+        : "Latest Cybersecurity News (Global)";
       const list = data[currentLang] || [];
       box.innerHTML = list.map(item => `
         <article class="card">
-          <h3>${item.title}</h3>
-          <p>${item.desc}</p>
+          <div>
+            <div class="meta">${item.source || "CyberWeer"}</div>
+            <h3>${item.title}</h3>
+            <p style="margin-top:6px;">${item.desc}</p>
+          </div>
+          ${item.url && item.url !== "#" ? `<a href="${item.url}" target="_blank" rel="noopener">Habere git →</a>` : ""}
         </article>
       `).join("");
     }
+
     function setLang(lang) {
       currentLang = lang;
       document.getElementById("btn-tr").classList.toggle("active", lang === "tr");
       document.getElementById("btn-en").classList.toggle("active", lang === "en");
       loadNews();
     }
+
     loadNews();
   </script>
 </body>
