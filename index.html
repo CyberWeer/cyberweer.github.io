@@ -113,7 +113,7 @@
     .ranked-title { font-family: "Newsreader", Georgia, serif; font-size: 15px; line-height: 1.3; }
 
     .pagination { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 22px; flex-wrap: wrap; }
-    .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
+    .videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
     .video-card, .channel-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; transition: all 0.2s ease; }
     .video-card:hover, .channel-card:hover { transform: translateY(-3px); border-color: var(--rule-strong); }
     .video-card iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
@@ -121,23 +121,24 @@
     .video-meta { font-size: 11.5px; color: var(--copper); margin-bottom: 4px; }
     .video-title { font-family: "Newsreader", Georgia, serif; font-size: 17px; }
 
-    .channels-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .channels-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     .channel-card { padding: 18px 20px; text-decoration: none; color: inherit; display: block; }
     .channel-card h3 { font-family: "Newsreader", Georgia, serif; font-size: 22px; color: var(--copper-bright); margin-bottom: 6px; }
     .channel-card p { font-size: 13.5px; color: var(--muted); line-height: 1.55; margin-bottom: 10px; }
 
-    .prose { max-width: 720px; background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 24px; color: var(--muted); line-height: 1.7; }
     .empty { padding: 28px; border: 1px dashed var(--rule); border-radius: 10px; color: var(--muted); text-align: center; }
 
     footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); flex-wrap: wrap; gap: 12px; }
 
     @media (max-width: 1220px) { :root { --rail-w: 110px; } }
+    @media (max-width: 980px) { .videos, .channels-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 920px) {
       .side-rail { display: none; }
       .stage { margin: 0; padding: 16px 16px 48px; }
       .editorial-grid { grid-template-columns: 1fr; }
       .story-row { grid-template-columns: 1fr; gap: 6px; }
     }
+    @media (max-width: 620px) { .videos, .channels-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -161,12 +162,11 @@
           <button data-nav="en" onclick="go('en')">Global</button>
           <button data-nav="videos" onclick="go('videos')">Videolar</button>
           <button data-nav="channels" onclick="go('channels')">Kanallar</button>
-          <button data-nav="about" onclick="go('about')">Hakkında</button>
         </nav>
       </header>
 
       <div class="subnav">
-        <span id="subnav-crumb">İstihbarat &rsaquo; <strong>Siber Güvenlik</strong></span>
+        <span id="subnav-crumb">İstihbarat &rsaquo; <strong>Ana Akış</strong></span>
         <span id="subnav-meta">—</span>
       </div>
 
@@ -241,13 +241,6 @@
         <div id="channels-grid" class="channels-grid"></div>
       </section>
 
-      <section id="page-about" class="page">
-        <div class="section-banner"><h1>Hakkında</h1></div>
-        <div class="prose">
-          <p>CyberWeer; son 30 güne ait siber güvenlik haberlerini, tehdit istihbaratını, seçkin video arşivini ve rehber kanalları tek merkezde toplar.</p>
-        </div>
-      </section>
-
       <footer>
         <span>CyberWeer</span>
         <span id="foot-upd"></span>
@@ -256,8 +249,13 @@
   </div>
 
   <script>
-    const PER_PAGE = 5;
+    const NEWS_PER_PAGE = 5;
+    const VIDEOS_PER_PAGE = 6;
+    const VIDEO_MAX_PAGES = 10;
     const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
+
+    const BLOCK_RE = /suyun kaynağ|muharrem|anime|shorts|niye gpt|hyundai|skoda|ncap|gta 6|futbol|magazin/i;
+    const CYBER_RE = /siber|cyber|güvenlik|security|hack|zafiyet|cve|ransomware|fidye|şifreleme|encryption|kriptografi|cryptography|kuantum|quantum|ctf|osint|exploit|dns|malware|phishing|zero-day|0-day/i;
 
     const FALLBACK_VIDEOS = {
       tr: [
@@ -272,19 +270,23 @@
 
     const GUIDE_CHANNELS = {
       tr: [
-        { name: "Bebar Bilim", tag: "Kriptografi & Kuantum", desc: "Kuantum bilgisayarlar, şifreleme tarihi ve yapay zekâ güvenliği üzerine belgesel tadında anlatımlar.", url: "https://www.youtube.com/channel/UCDTSUkdlbcgEU-IGH_mHgmw" },
+        { name: "Bebar Bilim", tag: "Kriptografi & Kuantum", desc: "Kuantum bilgisayarlar, şifreleme tarihi ve yapay zekâ güvenliği üzerine belgesel anlatımlar.", url: "https://www.youtube.com/channel/UCDTSUkdlbcgEU-IGH_mHgmw" },
         { name: "Can Değer", tag: "Siber Güvenlik & SOC", desc: "Hackerlık, ağ güvenliği, güncel tehditler ve siber güvenlik kariyeri üzerine Türkçe içerikler.", url: "https://www.youtube.com/channel/UCL1Rp1QrhuRhl-sjP5KYwhw" },
         { name: "siberköprü", tag: "Temel Kriptografi", desc: "Hashleme, simetrik ve asimetrik şifreleme kavramlarını kısa ve sade biçimde anlatan eğitim kanalı.", url: "https://www.youtube.com/watch?v=F1QNk9lABwI" },
+        { name: "Atıl Samancıoğlu", tag: "Etik Hackerlık", desc: "Siber güvenlik temelleri, sızma testi ve pratik güvenlik eğitimleri.", url: "https://www.youtube.com/results?search_query=At%C4%B1l+Samanc%C4%B1o%C4%9Flu" },
+        { name: "BGA Security", tag: "Kurumsal Güvenlik", desc: "Uygulama güvenliği, zafiyet analizi ve sektörel paylaşımlar.", url: "https://www.youtube.com/results?search_query=BGA+Security" },
+        { name: "Siber Güvenlik Türkiye", tag: "Farkındalık & SOC", desc: "Türkiye odaklı siber güvenlik sohbetleri ve vaka analizleri.", url: "https://www.youtube.com/results?search_query=Siber+G%C3%BCvenlik+T%C3%BCrkiye" },
       ],
       en: [
-        { name: "Computerphile", tag: "CS & Kriptografi", desc: "RSA, TLS, güvenlik açıkları ve bilgisayar bilimi temellerini uzman akademisyenlerden dinleyin.", url: "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA" },
-        { name: "NetworkChuck", tag: "Ağ & Linux", desc: "Ağ güvenliği, Linux, Docker ve pratik siber güvenlik laboratuvarları.", url: "https://www.youtube.com/channel/UC9x0AN7BWHpCDHSm9NiJFJQ" },
-        { name: "David Bombal", tag: "Etik Hackerlık", desc: "Siber güvenlik uzmanlarıyla röportajlar, ağ analizi ve pratik güvenlik rehberleri.", url: "https://www.youtube.com/channel/UCP7WmQ_U4GB3K51Od9QvM0w" },
-        { name: "John Hammond", tag: "Malware & CTF", desc: "Zararlı yazılım analizi, CTF çözümleri ve güncel zafiyet incelemeleri.", url: "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw" },
-        { name: "LiveOverflow", tag: "Reverse Engineering", desc: "Zafiyet analizi, tersine mühendislik ve derin teknik siber güvenlik içerikleri.", url: "https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w" },
-        { name: "InfoSec Institute", tag: "Sertifika & SOC", desc: "Kurumsal siber güvenlik, farkındalık ve kariyer eğitimleri.", url: "https://www.youtube.com/c/InfoSecInstitute" },
+        { name: "Computerphile", tag: "CS & Kriptografi", desc: "RSA, TLS, güvenlik açıkları ve bilgisayar bilimi temelleri.", url: "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA" },
+        { name: "NetworkChuck", tag: "Ağ & Linux", desc: "Ağ güvenliği, Linux, Docker ve pratik güvenlik laboratuvarları.", url: "https://www.youtube.com/channel/UC9x0AN7BWHpCDHSm9NiJFJQ" },
+        { name: "David Bombal", tag: "Etik Hackerlık", desc: "Siber güvenlik uzmanlarıyla röportajlar ve ağ analizi.", url: "https://www.youtube.com/channel/UCP7WmQ_U4GB3K51Od9QvM0w" },
+        { name: "John Hammond", tag: "Malware & CTF", desc: "Zararlı yazılım analizi, CTF çözümleri ve zafiyet incelemeleri.", url: "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw" },
+        { name: "LiveOverflow", tag: "Reverse Engineering", desc: "Zafiyet analizi, tersine mühendislik ve teknik içerikler.", url: "https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w" },
+        { name: "InfoSec Institute", tag: "Sertifika & SOC", desc: "Kurumsal siber güvenlik ve kariyer eğitimleri.", url: "https://www.youtube.com/c/InfoSecInstitute" },
         { name: "Security Onion", tag: "Threat Hunting", desc: "NSM, log yönetimi ve tehdit avcılığı pratikleri.", url: "https://www.youtube.com/channel/UCNBFTyYCdjT5hnm7uW25vGQ" },
-        { name: "The CyberWire", tag: "Günlük İstihbarat", desc: "Zafiyetler, fidye yazılımları ve küresel siber güvenlik bültenleri.", url: "https://www.youtube.com/c/Thecyberwire" },
+        { name: "The CyberWire", tag: "Günlük İstihbarat", desc: "Zafiyetler, fidye yazılımları ve küresel bültenler.", url: "https://www.youtube.com/c/Thecyberwire" },
+        { name: "Gerald Auger", tag: "Blue Team & SOC", desc: "SOC analisti kariyeri, SIEM ve savunma pratikleri.", url: "https://www.youtube.com/results?search_query=Simply+Cyber+Gerald+Auger" },
       ],
     };
 
@@ -319,9 +321,8 @@
         home: [`İstihbarat › <strong>Ana Akış</strong>`, `TR: <strong>${trCount}</strong> | Global: <strong>${enCount}</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
         tr: [`İstihbarat › <strong>Türkiye</strong>`, `Kaynaklar: <strong>Mynet, USOM, Bülten, Google</strong> | Kayıt: <strong>${trCount}</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
         en: [`Intel › <strong>Global</strong>`, `Feeds: <strong>17+ Sources</strong> | Items: <strong>${enCount}</strong> | Updated: <strong>${esc(upd)}</strong>`],
-        videos: [`Arşiv › <strong>Videolar (${videoLang.toUpperCase()})</strong>`, `Aktif Liste: <strong>${vidCount}</strong> | Pencere: <strong>30 Gün / 5'li Sayfa</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
+        videos: [`Arşiv › <strong>Videolar (${videoLang.toUpperCase()})</strong>`, `Aktif: <strong>${vidCount}</strong> | Sayfa Başı: <strong>6</strong> | Max: <strong>10 Sayfa</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
         channels: [`Rehber › <strong>Kanallar (${channelLang === "tr" ? "TR" : "Global"})</strong>`, `TR: <strong>${GUIDE_CHANNELS.tr.length}</strong> | Global: <strong>${GUIDE_CHANNELS.en.length}</strong> | Son Güncelleme: <strong>${esc(upd)}</strong>`],
-        about: [`Bilgi › <strong>Hakkında</strong>`, `Filtre: <strong>Son 30 Gün</strong> | Güncelleme: <strong>${esc(upd)}</strong>`],
       };
       const [crumb, meta] = map[currentPage] || map.home;
       document.getElementById("subnav-crumb").innerHTML = crumb;
@@ -336,8 +337,8 @@
       if (!list.length) return `<div class="empty">Kayıt yok.</div>`;
       return list.slice(0, 6).map((item, i) => `<a class="ranked-item" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer"><div class="ranked-num">${i + 1}</div><div><div class="story-tag" style="margin-bottom:3px;">${esc(item.tag || item.source || "")}</div><div class="ranked-title">${esc(item.title)}</div></div></a>`).join("");
     }
-    function renderPager(elId, key, totalItems) {
-      const totalPages = Math.max(1, Math.ceil(totalItems / PER_PAGE));
+    function renderPager(elId, key, totalItems, perPage, maxPages = 99) {
+      const totalPages = Math.min(maxPages, Math.max(1, Math.ceil(totalItems / perPage)));
       if (pages[key] > totalPages) pages[key] = totalPages;
       const cur = pages[key];
       const el = document.getElementById(elId);
@@ -369,18 +370,24 @@
       const fromJson = Array.isArray(VIDEOS[lang]) && VIDEOS[lang].length
         ? VIDEOS[lang]
         : (VIDEOS.items || []).filter(v => (v.lang || "tr") === lang);
-      const merged = [...(fromJson.length ? fromJson : FALLBACK_VIDEOS[lang] || [])];
-      return merged.sort((a, b) => itemMs(b) - itemMs(a));
+      const merged = [...fromJson, ...(FALLBACK_VIDEOS[lang] || [])];
+      const byId = new Map();
+      for (const v of merged) {
+        const hay = `${v.title || ""} ${v.channel || ""}`;
+        if (BLOCK_RE.test(hay) || !CYBER_RE.test(hay)) continue;
+        if (!byId.has(v.id)) byId.set(v.id, v);
+      }
+      return [...byId.values()].sort((a, b) => itemMs(b) - itemMs(a)).slice(0, VIDEO_MAX_PAGES * VIDEOS_PER_PAGE);
     }
 
     function renderVideos() {
       const list = getVideoList(videoLang);
-      const start = (pages.videos - 1) * PER_PAGE;
-      const slice = list.slice(start, start + PER_PAGE);
+      const start = (pages.videos - 1) * VIDEOS_PER_PAGE;
+      const slice = list.slice(start, start + VIDEOS_PER_PAGE);
       document.getElementById("videos-grid").innerHTML = slice.length
         ? slice.map(v => `<article class="video-card"><iframe src="https://www.youtube.com/embed/${encodeURIComponent(v.id)}" title="${esc(v.title)}" loading="lazy" allowfullscreen></iframe><div class="video-body"><div class="video-meta">${esc(v.channel || "YouTube")} · ${esc(v.date || "")}</div><div class="video-title">${esc(v.title)}</div></div></article>`).join("")
-        : `<div class="empty">Video bulunamadı.</div>`;
-      renderPager("videos-pager", "videos", list.length);
+        : `<div class="empty">Bu dilde filtrelenmiş siber güvenlik videosu bulunamadı.</div>`;
+      renderPager("videos-pager", "videos", list.length, VIDEOS_PER_PAGE, VIDEO_MAX_PAGES);
       return list.length;
     }
 
@@ -395,21 +402,21 @@
       const combined = freshSorted([...trAll, ...enAll]);
       const trFiltered = queries.tr ? trAll.filter(i => [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(queries.tr))) : trAll;
       const enFiltered = queries.en ? enAll.filter(i => [i.title, i.tag, i.source].some(v => (v || "").toLowerCase().includes(queries.en))) : enAll;
-      const sliceOf = (list, key) => list.slice((pages[key] - 1) * PER_PAGE, pages[key] * PER_PAGE);
+      const sliceOf = (list, key) => list.slice((pages[key] - 1) * NEWS_PER_PAGE, pages[key] * NEWS_PER_PAGE);
 
       const hSlice = sliceOf(combined, "home");
       document.getElementById("home-feed").innerHTML = hSlice.length ? hSlice.map(rowHTML).join("") : `<div class="empty">Henüz filtrelenmiş başlık yok.</div>`;
-      renderPager("home-pager", "home", combined.length);
+      renderPager("home-pager", "home", combined.length, NEWS_PER_PAGE);
       document.getElementById("home-sidebar").innerHTML = rankedHTML(combined);
 
       const tSlice = sliceOf(trFiltered, "tr");
       document.getElementById("tr-feed").innerHTML = tSlice.length ? tSlice.map(rowHTML).join("") : `<div class="empty">Türkiye siber güvenlik başlığı bulunamadı.</div>`;
-      renderPager("tr-pager", "tr", trFiltered.length);
+      renderPager("tr-pager", "tr", trFiltered.length, NEWS_PER_PAGE);
       document.getElementById("tr-sidebar").innerHTML = rankedHTML(enAll);
 
       const eSlice = sliceOf(enFiltered, "en");
       document.getElementById("en-feed").innerHTML = eSlice.length ? eSlice.map(rowHTML).join("") : `<div class="empty">No global headlines.</div>`;
-      renderPager("en-pager", "en", enFiltered.length);
+      renderPager("en-pager", "en", enFiltered.length, NEWS_PER_PAGE);
       document.getElementById("en-sidebar").innerHTML = rankedHTML(trAll);
 
       const vidCount = renderVideos();
@@ -437,7 +444,7 @@
     }
 
     const h = location.hash.replace("#", "");
-    if (["home", "tr", "en", "videos", "channels", "about"].includes(h)) currentPage = h;
+    if (["home", "tr", "en", "videos", "channels"].includes(h)) currentPage = h;
     document.querySelectorAll(".page").forEach(p => p.classList.toggle("active", p.id === "page-" + currentPage));
     document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("active", b.dataset.nav === currentPage));
     init();
