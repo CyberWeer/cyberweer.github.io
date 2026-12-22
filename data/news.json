@@ -1,83 +1,83 @@
 {
-  "updated_at": "22.12.2026 19:39",
+  "updated_at": "22.12.2026 20:35",
   "tr": [
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "Avrupa'da siber güvenlik alarmı! 3 ülkede devlet siteleri kapatıldı",
       "url": "https://www.mynet.com/haber/avrupa-da-siber-guvenlik-alarmi-3-ulkede-devlet-siteleri-kapatildi-110107317970"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "Siber Güvenlik Başkanlığı'na atamalar Resmi Gazete’de",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-na-atamalar-resmi-gazete-de-110107314299"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "OpenAI, Hugging Face olayının ardından yeni güvenlik önlemleri açıkladı",
       "url": "https://www.mynet.com/haber/openai-hugging-face-olayinin-ardindan-yeni-guvenlik-onlemleri-acikladi-110107306831"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 19:39",
-      "ts": 1797957553,
+      "date": "22.12 20:35",
+      "ts": 1797960910,
       "title": "OpenAI'dan Astra için güvenlik freni: Kritik siber yetenek ihtimalini dışlayamıyor",
       "url": "https://www.mynet.com/haber/openai-dan-astra-icin-guvenlik-freni-kritik-siber-yetenek-ihtimalini-dislayamiyor-110107305505"
     },
@@ -266,14 +266,6 @@
       "url": "https://siberbulten.com/siber-saldirilar-2/milyonlarca-vize-basvurusu-sizdi-listede-unluler-de-var/"
     },
     {
-      "source": "Pasquale Pillitteri",
-      "tag": "Phishing / IAM",
-      "date": "15.12 11:52",
-      "ts": 1797324761,
-      "title": "Microsoft 365'teki SoftSeal açığı kimlik avında 100'den fazla markayı taklit etmeye yaradı - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFBaUUprc2dOWWVLQWhKWEM2czFyemYxQlA0b291ejFxZS1PaDRkeDZ3ZG1zTGJ0MXZmTXlyNUhIblBhUWQyMlk2ZElMVDljLTVIUjBfVkNINkQycjBhVXdYckxscWNXRUhFRWlueVFCZ3RIdXVDQ3RvYjNOeWZsTmpKWDRGTV9rRFhHd255dkFoTUU?oc=5"
-    },
-    {
       "source": "Siber Bülten",
       "tag": "Zero-Day / CVE",
       "date": "15.12 09:47",
@@ -354,14 +346,6 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVlWR0pLODM3UHMyRXI1SlJycVJLZTVyRGx2dkd0eDA2TWZ2YWRINWJid2h6RE9tQmFjWWJmN19PUFNwalphS0tucDU4MWNqV3lXMTVRa3VuZ21ZclpoOWZ6bW1uSWJBSnpMbVRaWDhiS201MlBMZS1lWWdfd1VLa19EWnlPX3lDRmRmdVR6RVZnVy15OFlJQUduSXZMbGFVM1HSAZcBQVVfeXFMTWl3TmVraDcxNFhRLU0xUFJKQVNkenpwaXIySlVsVy1JNmxXUTd3cU1WQm1tckVvU21uYW9naGYwTnA3ZzVSU21DOFlrRDJXWnpnUmhaWHhGYThhRWIyWHl6dEUyS1B0QzE2OFgxTHdDaXFTZGpYUzRHMHpZYktHeTRJaE9tYU90X0VDLUtValhUWDFPRVZCOA?oc=5"
     },
     {
-      "source": "Xpert.Digital - Konrad Wolfenstein",
-      "tag": "Phishing / IAM",
-      "date": "10.12 19:08",
-      "ts": 1796918900,
-      "title": "dm-Kunden im Visier von Phishing? Datenleck bei externen dm-Dienstleister: Warum echte Bestelldaten Betrug glaubwürdiger machen - Xpert.Digital - Konrad Wolfenstein",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92akJ0LVctallkUW12SWlHV1MwdVpGNVBJMU5JdFBIUzBXc2JvTjNKUHhvWXV2SWlZMzFKS3VKM1lNdGlKNXZxZlYyaDBWckhDOF8tRFJuY1ltYml6T20yVnluYUtjMzRFQ3dwenlKV0l4QWd2MkxKYVdoV2jSAYQBQVVfeXFMUGE3U0VsMTBYU3dxMnROYVRYay15S1FKRWZnOWE1NGVYUW14NU9zaTBSWndfS1ZCb0xNaUd2Y3ZDZTBKUnhmOUEyekxwcjBVaE1POXlrVnlFWmZBV2hWVlVBOXNDbklOdHFQMWNuSFQ0Wnc3RmRFQml6dEVkNG5oMHgzVTdQ?oc=5"
-    },
-    {
       "source": "Siber Bülten",
       "tag": "Ransomware",
       "date": "10.12 11:11",
@@ -434,14 +418,6 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HTWFqcHJjNjFLeU0zUTgwUXJ2T0ppUmZSQmtKYzhnUDY5aFczUjZyLXdNYmJKLUZUQTMzVGJPdFI0cHczZ0FNbE9Lc0M2ek1paXAzczV5LUVJUlpxSldWeHdlN3RtNkxzamhCa2tR?oc=5"
     },
     {
-      "source": "Avrupa Gazete",
-      "tag": "Siber Güvenlik",
-      "date": "04.12 11:00",
-      "ts": 1796371200,
-      "title": "DoorDash'e yapay zekâ destekli siber saldırı: Kullanıcıların kişisel verileri ele geçirildi - Avrupa Gazete",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOU5JWlNvOW9OQldPYUpQMUc1WWw3V2xURUpaMy1qOHpTb0JHYjdBRFh5X1hiT1gyVUMtV0RHRjhCZGlIMk9VOVpJSnJJY29acU52SUdnNXJNZUdaNGlqcVZCRGUwaUxqZk51LXRhYlFaejlXZXV0ZjU0M0hkTG5NQXJSc0NuZTN1MzV5WWdWVTB5a0Q2amM4ZjlMWm5UbXhpcnh4TTJqd0w5cnAyN3IxQ29FdjcxSEVuQks3OA?oc=5"
-    },
-    {
       "source": "Bağımsız Gazete",
       "tag": "Siber Güvenlik",
       "date": "03.12 11:00",
@@ -464,65 +440,17 @@
       "ts": 1796281592,
       "title": "Saldırılar artınca siber güvenlik firmaları müşteri beğenmemeye başladı",
       "url": "https://siberbulten.com/sektorel/saldirilar-artinca-siber-guvenlik-firmalari-musteri-begenmemeye-basladi/"
-    },
-    {
-      "source": "İşçi Haber",
-      "tag": "Phishing / IAM",
-      "date": "01.12 11:00",
-      "ts": 1796112000,
-      "title": "Instagram kullanıcılarını hedef alan kimlik avı tuzağı nedir? - İşçi Haber",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTNmNDI3QmdyTW5FdHVHV011LWtfU1NnNjBXcGVJUExsSEE0b2htUWJPemRXNlJUdzE2bVNKLVEyT2xqaThwSVU0V0hmUS1BWURaSXNNTEZLNGI5c3BBTzRuMGdmMHNBNC1IaHQwaEp6X3NRcFBjVXQ0bFN1aThiTFQ4YVplYlZkQ29yak93cjNSQjFlX0hSaXFjYWo2Q0RlaVhaY2dn?oc=5"
-    },
-    {
-      "source": "STAR - Haberler",
-      "tag": "Siber Güvenlik",
-      "date": "28.11 11:00",
-      "ts": 1795852800,
-      "title": "﻿Hedeflerinde ABD'li X Corp. vardı! İstanbul'da hacker avı: 4 gözaltı - STAR - Haberler",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXBPdVpfeDNCcXY0X2tGdjBGenlKRGRKTi16ZGFaSkFTX1NLT0RuQnIzdEUtSTk4ZzBIelhuYVNOX2VKckF5S3FyOGEwcEVIX2tWSTRUMnRzVzREZmM4ejg3YkkxLXdRUDEyVzhKbVZjQzZBSzlKck0taHliSnA0amxLYnFZZ2E3N2ZVMUFpQXhMQUJTRXpvR2JFVUVfLXZaamVjRDl1MzJEdE9W0gGvAUFVX3lxTE1ESGNkcm9KSTJTbV85UUp0Yjhqbk8xYVdlVFA0TVQ3MHR0b2gwWEQycU9hY0VKZEtPdlpfb014UUpwWnlsTFJlcTNoUU41ZjBjLVVuWWxObkdVN3U2YlVWUkMtazM5VWEzNGlYN181bW5rR2pJb1pOVU9DU2pmcGtqODdyVi1zSzBTTkZveER6X21abklmb29vZWdDUThCRS1KcGlnWm5YQ2s2U21WNjQ?oc=5"
-    },
-    {
-      "source": "BirGün Gazetesi",
-      "tag": "Siber Güvenlik",
-      "date": "26.11 11:00",
-      "ts": 1795680000,
-      "title": "1Password'a siber saldırı: Müşteri bilgileri ele geçirildi - BirGün Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXdEWkh1MnpaNlk3Q3BWV3NacngtWWxKdDVJdlJabk1NRzV2RnV4QWQ2Sk5hZU15N3JFbUtpMDFBdFRQZDkyOWVpWnFyZWVsdXM5UnViNnl3SWdPSU43QVF1YkllZ1NNUks3cTkwemJIV252T2ljVTR5YlAyQTN5Q1YzbFhXSERfWWlnZnd5cTVVVHFPekFrVA?oc=5"
-    },
-    {
-      "source": "Trabzon Haber Merkezi",
-      "tag": "Siber Güvenlik",
-      "date": "25.11 11:00",
-      "ts": 1795593600,
-      "title": "Kaspersky GTA VI Heyecanını Fırsata Çeviren 27 Binden Fazla Siber Saldırı Tespit Etti - Trabzon Haber Merkezi",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlNOcDdLN1A4YUFwRkhiaDd5SWR4amlLVkwxbmtIZ3lZUGMwRk9BblI1MnVWMVFVeUd2Q0dWVDA0ME5uYzJhRzZmRFBORlNzQ3UtcWEyZjltM1d2c0tWX2RsWkh2dmxFZG43QXNodWR6Q0M1dVpRWXZxay1IOFl2bUtteUV2VEFTWDhncmdSZGF3cmNHZUdXS3JfaVc5dm15Q3llLWlNcUl2MW43V3Nuckc0QjAwLTNwek5LdzlXZThFS2lYQ25jSA?oc=5"
-    },
-    {
-      "source": "Foreks.com",
-      "tag": "Phishing / IAM",
-      "date": "24.11 11:00",
-      "ts": 1795507200,
-      "title": "Black Friday öncesi siber alarm: Kimlik avı saldırıları yüzde 198 arttı - Foreks.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUHJrSnlVbVBDVUlSdjBRNEF4amZrU2E4M19BX3ZjR29idzlObWxwUnktUURSd09lWU85YjBUQmtULUZZakRVUEY0UFVkNXpLQmJMeDJJbmZiaHpGWTUtaDZoZTRieENWMVd5MTdaeEVuRUxxWi1CbXNnSDlUV2Z6T1JILVdjcDhucnVMRXJEekIta2RJOGRyMjZaaGVwMzlPaGExcXRGQ0JDX2xtNWhGZFpFLV9BNTdYS1RPYzNsUWYxeldoMG5VNDdRTVlfR1VWOWpmUVV3U25US1dmMk5VZGhpLUhoUQ?oc=5"
-    },
-    {
-      "source": "Habertürk",
-      "tag": "Siber Güvenlik",
-      "date": "23.11 11:00",
-      "ts": 1795420800,
-      "title": "GTA VI heyecanını fırsata çevirdiler: 27 bin siber saldırı tespit edildi - Teknoloji ve Bilim Haberleri - Habertürk",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWmlZZW1kRG0zUFdsZzlqajZ1dXNQOHBVU2Q0ZDRjQ3c2UE1Yb1B0Z3JjSnpEcXNLSmtnM2M3WlE3MHVRTm9YbnFVeGhpZ0NlZGZDZkFaS3pyT0hUdmdvc2xpODVNbWFGaDl5R1ZLWWY3SW5lUUxZZmFfZDJ0U3dJYy11Sklzai1TcEFKRjNycDZCZy0zOUUxcmdiVWFhN0hZSlNmcmFweEhiVUlLYmxhbFhTVQ?oc=5"
-    },
-    {
-      "source": "Haber Gündemim",
-      "tag": "Siber Güvenlik",
-      "date": "23.11 11:00",
-      "ts": 1795420800,
-      "title": "GTA VI için sahte kurulumlara karşı 27.416 siber saldırı tespit edildi - Haber Gündemim",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbE1VU0FRTDFoeXZaWVNUTEhTUGVsblgwQWVTZ1U2ZVduYkRQTXBsRV9iMlcxNmlHa2h6cFpYOG11bjFNZU1hSDJHd1oycldET0RDUVpRaEhESFphRTVpbkZxSFNCRDlVYktyVnhvRW9jd3QybHFibDBZWGp0Tk5TeTZldTJiRmJxakZWOUJwckNCT3NlRnF6MnhSaWllUUtWYVE4emx6V0RscUhZTS1qN244SGVLSkZtU2c?oc=5"
     }
   ],
   "en": [
+    {
+      "source": "CyberScoop",
+      "tag": "Zero-Day / CVE",
+      "date": "22.12 20:06",
+      "ts": 1797959177,
+      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+      "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+    },
     {
       "source": "BleepingComputer",
       "tag": "Phishing / IAM",
@@ -594,14 +522,6 @@
       "ts": 1797933905,
       "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
-    },
-    {
-      "source": "Graham Cluley",
-      "tag": "Threat Intel",
-      "date": "22.12 12:36",
-      "ts": 1797932185,
-      "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
-      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years"
     },
     {
       "source": "Help Net Security",
@@ -1004,14 +924,6 @@
       "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details"
     },
     {
-      "source": "Graham Cluley",
-      "tag": "Malware / APT",
-      "date": "17.12 10:27",
-      "ts": 1797492443,
-      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
-      "url": "https://grahamcluley.com/smashing-security-podcast-497/"
-    },
-    {
       "source": "Dark Reading",
       "tag": "Threat Intel",
       "date": "17.12 01:23",
@@ -1156,14 +1068,6 @@
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
     },
     {
-      "source": "Graham Cluley",
-      "tag": "Ransomware",
-      "date": "11.12 10:22",
-      "ts": 1796973751,
-      "title": "Emperador ransomware: What you need to know",
-      "url": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know"
-    },
-    {
       "source": "Talos Intelligence",
       "tag": "Zero-Day / CVE",
       "date": "11.12 04:30",
@@ -1178,14 +1082,6 @@
       "ts": 1796920382,
       "title": "Emperador Ransomware Attack Spills From One Company to Another",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
-    },
-    {
-      "source": "Graham Cluley",
-      "tag": "Threat Intel",
-      "date": "10.12 14:01",
-      "ts": 1796900517,
-      "title": "Smashing Security podcast #496: Did a router maker just burgle its own customers?",
-      "url": "https://grahamcluley.com/smashing-security-podcast-496/"
     },
     {
       "source": "Google Project Zero",
