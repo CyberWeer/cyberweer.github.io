@@ -1,85 +1,101 @@
 {
-  "updated_at": "22.12.2026 12:41",
+  "updated_at": "22.12.2026 13:39",
   "tr": [
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "Avrupa'da siber güvenlik alarmı! 3 ülkede devlet siteleri kapatıldı",
       "url": "https://www.mynet.com/haber/avrupa-da-siber-guvenlik-alarmi-3-ulkede-devlet-siteleri-kapatildi-110107317970"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "Siber Güvenlik Başkanlığı'na atamalar Resmi Gazete’de",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-na-atamalar-resmi-gazete-de-110107314299"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "OpenAI, Hugging Face olayının ardından yeni güvenlik önlemleri açıkladı",
       "url": "https://www.mynet.com/haber/openai-hugging-face-olayinin-ardindan-yeni-guvenlik-onlemleri-acikladi-110107306831"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 12:41",
-      "ts": 1797932492,
+      "date": "22.12 13:39",
+      "ts": 1797935960,
       "title": "OpenAI'dan Astra için güvenlik freni: Kritik siber yetenek ihtimalini dışlayamıyor",
       "url": "https://www.mynet.com/haber/openai-dan-astra-icin-guvenlik-freni-kritik-siber-yetenek-ihtimalini-dislayamiyor-110107305505"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "22.12 13:22",
+      "ts": 1797934920,
+      "title": "Claude Opus 5.6 ve Sonnet 5.6 tanıtıldı: Tatsız detaylar var",
+      "url": "https://www.donanimhaber.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-tatsiz-detaylar-var--214501"
+    },
+    {
+      "source": "Webtekno",
+      "tag": "Malware / APT",
+      "date": "22.12 13:01",
+      "ts": 1797933692,
+      "title": "Microsoft CEO’sundan Yapay Zekâ Şirketlerine Ağır Eleştiri: \"Önce Tehdit Oluşturup Sonra Para Kazanıyorlar\"",
+      "url": "https://www.webtekno.com/microsoft-ceosundan-yapay-zeka-sirketlerine-agir-elestiri-h230986.html"
     },
     {
       "source": "DonanımHaber",
@@ -386,6 +402,14 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLThqdHZlbEFNMVFMaGdpV2UwT0hUbjdQd3h2dmNuNm9xaVp3cmFJbnBDV2N2ckYyZE9CMXlKeXpkV1pXdXlxdElUWUg2RWZwdk43UmVrUHNPcnZrc25kTG9GVEZKNjhvT2NjVlNDcmt5ekllSDdfQXBwSXYzb2FUNDB2Y0hNNmtFeHFzVjc4NWN4ZWJnM2E4UW5KWng?oc=5"
     },
     {
+      "source": "ShiftDelete.Net",
+      "tag": "Siber Güvenlik",
+      "date": "08.12 11:00",
+      "ts": 1796716800,
+      "title": "Nestle siber saldırıya uğramış olabilir - ShiftDelete.Net",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kZ1hKajVESkNOVFVCcHR2QVMwZmJzUEJSODFsbXRnYTQwdUVvNThLNjBCTU5oQS16ODQ3anlkenhmdmZ5eWRTUk5HTmtXY3NHMldsTXIwNGxxTXJHVWZuSHcyNHg5OUpNWmc0WQ?oc=5"
+    },
+    {
       "source": "Pasquale Pillitteri",
       "tag": "Veri İhlali",
       "date": "07.12 11:00",
@@ -416,14 +440,6 @@
       "ts": 1796284800,
       "title": "Yapay zekâ destekli siber saldırılarda yüzde 56 artış: Küresel tehdit büyüyor - Bağımsız Gazete",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3VFTHhCOFY0U1lSSDM5N0RZVVN6RkZGT25hZ1NiYmtrdWZsemMtMEE2Tl9FOUFXSDRzV2k4ZGt4eHB1bnV3OU16T0YtdHB4YXFvTXQ2NUV4bjAxcmRyS3MzNVIyc1lOTFpQWnJnYTJCSU93THNvMjNad2pVRDJublBrd0JfRTJIX3Q1Y1ZVbzVpNVB0RnRRbEEwTWxicDJqV1hn?oc=5"
-    },
-    {
-      "source": "Kıbrıs Gazetesi",
-      "tag": "Malware / APT",
-      "date": "03.12 11:00",
-      "ts": 1796284800,
-      "title": "Yapay zekâ destekli siber saldırılar 2026’da küresel çapta yüzde 56 arttı - Kıbrıs Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeFV4SEQzS3JwT1RvR3IzWlRBaWUwUldzUi1Ya2kxaHhvUWtYUWVCV3pLRlJhT0VvM1FTUVg0YVdPS2hSX3hrbU5lZjVZdUM2YnFUYjBCSkM2SERMZ0l2a3psYU50SExEREZRRktpLWlfbHcxNWpRbU5XNWRseDNNSzVjZEhEbXUteUIzR2hxaUJleUUyaWpsMUJWN3RZUWs1SkE?oc=5"
     },
     {
       "source": "Siber Bülten",
@@ -492,6 +508,22 @@
   ],
   "en": [
     {
+      "source": "BleepingComputer",
+      "tag": "Zero-Day / CVE",
+      "date": "22.12 13:05",
+      "ts": 1797933905,
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+    },
+    {
+      "source": "Graham Cluley",
+      "tag": "Threat Intel",
+      "date": "22.12 12:36",
+      "ts": 1797932185,
+      "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
+      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years"
+    },
+    {
       "source": "Help Net Security",
       "tag": "Zero-Day / CVE",
       "date": "22.12 12:30",
@@ -506,6 +538,14 @@
       "ts": 1797930071,
       "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Zero-Day / CVE",
+      "date": "22.12 11:51",
+      "ts": 1797929480,
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
     },
     {
       "source": "SecurityWeek",
@@ -810,14 +850,6 @@
       "ts": 1797571286,
       "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
       "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-    },
-    {
-      "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "18.12 08:18",
-      "ts": 1797571099,
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
     },
     {
       "source": "SANS ISC",
