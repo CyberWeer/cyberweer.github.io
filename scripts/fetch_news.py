@@ -17,17 +17,18 @@ MAX_VIDEOS_PER_LANG = VIDEO_PAGES_MAX * VIDEOS_PER_PAGE  # 60
 MYNET_CYBER_URL = "https://www.mynet.com/haberler/siber-guvenlik"
 
 TR_FEEDS = [
-    ("Google Haberler TR", "https://news.google.com/rss/search?q=siber+g%C3%BCvenlik+OR+fidye+yaz%C4%B1l%C4%B1m+OR+veri+ihlali+OR+zafiyet+OR+kvkk&hl=tr&gl=TR&ceid=TR:tr"),
-    ("Google Haberler TR", "https://news.google.com/rss/search?q=siber+sald%C4%B1r%C4%B1+OR+hacker+OR+kimlik+av%C4%B1+OR+usom&hl=tr&gl=TR&ceid=TR:tr"),
     ("USOM", "https://www.usom.gov.tr/rss/duyurular.xml"),
     ("Siber Bülten", "https://siberbulten.com/feed/"),
     ("Threatory TR", "https://threatorytr.com/rss.xml"),
+    ("Google Haberler TR", "https://news.google.com/rss/search?q=siber+g%C3%BCvenlik+OR+fidye+yaz%C4%B1l%C4%B1m+OR+veri+ihlali+OR+zafiyet+OR+kvkk&hl=tr&gl=TR&ceid=TR:tr"),
+    ("Google Haberler TR", "https://news.google.com/rss/search?q=siber+sald%C4%B1r%C4%B1+OR+hacker+OR+kimlik+av%C4%B1+OR+usom&hl=tr&gl=TR&ceid=TR:tr"),
     ("Webtekno", "https://www.webtekno.com/rss.xml"),
     ("ShiftDelete", "https://shiftdelete.net/feed"),
     ("DonanımHaber", "https://www.donanimhaber.com/rss/tum/"),
 ]
 
 EN_FEEDS = [
+    ("CISA", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
     ("SecurityWeek", "https://feeds.feedburner.com/securityweek"),
@@ -44,7 +45,6 @@ EN_FEEDS = [
     ("Microsoft Security", "https://www.microsoft.com/en-us/security/blog/feed/"),
     ("Google Project Zero", "https://projectzero.google/feed.xml"),
     ("SANS ISC", "https://isc.sans.edu/rssfeed.xml"),
-    ("CISA", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
 ]
 
 SEED_VIDEOS_TR = [
@@ -139,13 +139,17 @@ TAGS = [
     ("Advisory", ("advisory", "cisa", "usom", "alert", "uyarı", "bildirim")),
 ]
 
-UA = "CyberWeerBot/6.0 (+https://cyberweer.github.io)"
+UA = "CyberWeerBot/7.0 (+https://github.com/emirhangungoroglu/CyberWeer)"
 
 
 def clean(text: str) -> str:
     text = re.sub(r"<[^>]+>", " ", text or "")
     text = html.unescape(text)
     return re.sub(r"\s+", " ", text).strip()
+
+
+def norm_key(title: str) -> str:
+    return re.sub(r"[^a-z0-9çğıöşü]+", "", (title or "").lower())
 
 
 def detect_tag(text: str, default_tag: str) -> str:
@@ -235,6 +239,7 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, mi
         if local(el.tag) not in ("item", "entry"):
             continue
         title = link = pub = summary = publisher = ""
+        categories = []
         for ch in el:
             n = local(ch.tag)
             txt = "".join(ch.itertext()).strip()
@@ -244,6 +249,8 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, mi
                 summary = clean(txt)
             elif n == "source" and not publisher:
                 publisher = clean(txt)
+            elif n == "category" and txt:
+                categories.append(clean(txt))
             elif n == "link":
                 href = (ch.attrib.get("href") or "").strip()
                 rel = (ch.attrib.get("rel") or "alternate").strip()
@@ -260,7 +267,7 @@ def parse_feed(xml_bytes: bytes, source: str, tz: ZoneInfo, default_tag: str, mi
         if ts < cutoff_ts:
             continue
         src_label = publisher if (source == "Google Haberler TR" and publisher) else source
-        hay = f"{title} {summary}"
+        hay = f"{title} {summary} {' '.join(categories)}"
         score = cyber_score(hay)
         if score < min_score:
             continue
@@ -288,7 +295,8 @@ def fetch_mynet_cyber(tz: ZoneInfo, cutoff_ts: int) -> list[dict]:
         if url in seen:
             continue
         seen.add(url)
-        if cyber_score(title) < 2:
+        score = cyber_score(title)
+        if score < 3:
             continue
         out.append({
             "source": "Mynet",
@@ -297,9 +305,54 @@ def fetch_mynet_cyber(tz: ZoneInfo, cutoff_ts: int) -> list[dict]:
             "ts": int(now_dt.timestamp()),
             "title": title,
             "url": url,
-            "_score": 3,
+            "_score": score,
         })
-    return out[:15]
+    return out[:6]
+
+
+def interleave_by_source(buckets: list[list[dict]], limit: int, max_per_source: int = 8) -> list[dict]:
+    """Tek bir kaynağın (ör. Mynet) akışın tamamını doldurmasını engeller."""
+    queues = [list(b) for b in buckets if b]
+    counts: dict[str, int] = {}
+    seen: set[str] = set()
+    result: list[dict] = []
+
+    progressed = True
+    while len(result) < limit and progressed:
+        progressed = False
+        for q in queues:
+            while q:
+                it = q.pop(0)
+                src = it.get("source", "")
+                key = norm_key(it.get("title", ""))
+                if not key or key in seen:
+                    continue
+                if counts.get(src, 0) >= max_per_source:
+                    continue
+                seen.add(key)
+                counts[src] = counts.get(src, 0) + 1
+                result.append(it)
+                progressed = True
+                break
+            if len(result) >= limit:
+                break
+
+    # Kota nedeniyle yer kaldıysa kalan yüksek puanlı kayıtlarla tamamla
+    if len(result) < limit:
+        leftovers = [it for q in queues for it in q]
+        leftovers.sort(key=lambda x: (x.get("ts", 0), x.get("_score", 0)), reverse=True)
+        for it in leftovers:
+            key = norm_key(it.get("title", ""))
+            if not key or key in seen:
+                continue
+            seen.add(key)
+            result.append(it)
+            if len(result) >= limit:
+                break
+
+    for it in result:
+        it.pop("_score", None)
+    return result
 
 
 def collect(
@@ -310,33 +363,29 @@ def collect(
     cutoff_ts: int,
     extra_items: list[dict] | None = None,
     limit: int = 100,
-    per_source_limit: int = 15,
-) -> list[dict]:
-    pool, seen = [], set()
+    per_source_limit: int = 12,
+    max_per_source: int = 10,
+) -> tuple[list[dict], dict[str, int]]:
+    buckets: list[list[dict]] = []
+    stats: dict[str, int] = {}
+
     for src, url in feeds:
         raw = fetch_bytes(url)
         if not raw:
+            stats[src] = stats.get(src, 0)
             continue
-        src_items = []
-        for it in parse_feed(raw, src, tz, default_tag, min_score, cutoff_ts):
-            key = re.sub(r"\W+", "", it["title"].lower())
-            if key in seen:
-                continue
-            seen.add(key)
-            src_items.append(it)
-        src_items.sort(key=lambda x: (x["ts"], x["_score"]), reverse=True)
-        pool.extend(src_items[:per_source_limit])
+        items = parse_feed(raw, src, tz, default_tag, min_score, cutoff_ts)
+        items.sort(key=lambda x: (x["ts"], x["_score"]), reverse=True)
+        sliced = items[:per_source_limit]
+        stats[src] = stats.get(src, 0) + len(sliced)
+        buckets.append(sliced)
 
-    for it in (extra_items or []):
-        key = re.sub(r"\W+", "", it["title"].lower())
-        if key not in seen:
-            seen.add(key)
-            pool.append(it)
+    if extra_items:
+        buckets.append(extra_items)
+        stats["Mynet"] = len(extra_items)
 
-    pool.sort(key=lambda x: (x["ts"], x["_score"]), reverse=True)
-    for it in pool:
-        it.pop("_score", None)
-    return pool[:limit]
+    merged = interleave_by_source(buckets, limit=limit, max_per_source=max_per_source)
+    return merged, stats
 
 
 def collect_videos(tz: ZoneInfo, cutoff_ts: int) -> dict:
@@ -348,6 +397,9 @@ def collect_videos(tz: ZoneInfo, cutoff_ts: int) -> dict:
         "yt": "http://www.youtube.com/xml/schemas/2015",
         "media": "http://search.yahoo.com/mrss/",
     }
+    kept_counts = {"tr": 0, "en": 0}
+    dropped_counts = {"tr": 0, "en": 0}
+
     for channel_name, channel_id, lang, strict_filter in YT_CHANNELS:
         url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
         raw = fetch_bytes(url)
@@ -380,6 +432,7 @@ def collect_videos(tz: ZoneInfo, cutoff_ts: int) -> dict:
             if not vid or not title:
                 continue
             if strict_filter and not is_relevant_video(title, desc, tags_text, vurl):
+                dropped_counts[lang] += 1
                 continue
             dt = parse_dt(pub, tz)
             ts = int(dt.timestamp())
@@ -392,6 +445,7 @@ def collect_videos(tz: ZoneInfo, cutoff_ts: int) -> dict:
                 "ts": ts,
                 "url": f"https://youtu.be/{vid}",
             }
+            kept_counts[lang] += 1
 
     def trim_lang(mapping: dict[str, dict], seeds: list[dict]) -> list[dict]:
         seed_ids = {s["id"] for s in seeds}
@@ -402,7 +456,12 @@ def collect_videos(tz: ZoneInfo, cutoff_ts: int) -> dict:
     tr_list = trim_lang(tr_map, SEED_VIDEOS_TR)
     en_list = trim_lang(en_map, SEED_VIDEOS_EN)
     all_list = sorted(tr_list + en_list, key=lambda x: x.get("ts", 0), reverse=True)
-    return {"tr": tr_list, "en": en_list, "items": all_list}
+    return {
+        "tr": tr_list,
+        "en": en_list,
+        "items": all_list,
+        "stats": {"kept": kept_counts, "dropped": dropped_counts},
+    }
 
 
 def load_existing(path: str, default: dict) -> dict:
@@ -415,6 +474,13 @@ def load_existing(path: str, default: dict) -> dict:
         except Exception:
             pass
     return default
+
+
+def write_json_atomic(path: str, payload: dict) -> None:
+    tmp = f"{path}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, path)
 
 
 def main() -> None:
@@ -431,16 +497,22 @@ def main() -> None:
     prev_en = [x for x in prev_news.get("en", []) if is_clean_cyber_item(x, cutoff_ts)]
 
     mynet_tr = fetch_mynet_cyber(tz, cutoff_ts)
-    tr = collect(TR_FEEDS, tz, "Siber Güvenlik", min_score=2, cutoff_ts=cutoff_ts, extra_items=mynet_tr, limit=100, per_source_limit=18)
-    en = collect(EN_FEEDS, tz, "Threat Intel", min_score=2, cutoff_ts=cutoff_ts, limit=140, per_source_limit=18)
+    tr, tr_stats = collect(
+        TR_FEEDS, tz, "Siber Güvenlik", min_score=3, cutoff_ts=cutoff_ts,
+        extra_items=mynet_tr, limit=100, per_source_limit=14, max_per_source=12
+    )
+    en, en_stats = collect(
+        EN_FEEDS, tz, "Threat Intel", min_score=3, cutoff_ts=cutoff_ts,
+        limit=140, per_source_limit=14, max_per_source=14
+    )
 
     payload = {
         "updated_at": now if (tr or en) else prev_news.get("updated_at", ""),
         "tr": tr if tr else prev_tr,
         "en": en if en else prev_en,
+        "stats": {"tr": tr_stats, "en": en_stats},
     }
-    with open(news_path, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
+    write_json_atomic(news_path, payload)
 
     videos_path = os.path.join("data", "videos.json")
     vdata = collect_videos(tz, cutoff_ts)
@@ -449,11 +521,15 @@ def main() -> None:
         "tr": vdata["tr"],
         "en": vdata["en"],
         "items": vdata["items"],
+        "stats": vdata["stats"],
     }
-    with open(videos_path, "w", encoding="utf-8") as f:
-        json.dump(v_payload, f, ensure_ascii=False, indent=2)
+    write_json_atomic(videos_path, v_payload)
 
-    print(f"[OK] TR={len(payload['tr'])} EN={len(payload['en'])} VID_TR={len(vdata['tr'])} VID_EN={len(vdata['en'])}")
+    print(
+        f"[OK] TR={len(payload['tr'])} EN={len(payload['en'])} "
+        f"VID_TR={len(vdata['tr'])} VID_EN={len(vdata['en'])} "
+        f"DROP_VID={vdata['stats']['dropped']}"
+    )
 
 
 if __name__ == "__main__":
