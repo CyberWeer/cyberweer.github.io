@@ -1,5 +1,5 @@
 {
-  "updated_at": "22.12.2026 23:33",
+  "updated_at": "23.12.2026 00:26",
   "tr": [
     {
       "id": "Za7CbWkS9WM",
@@ -329,5 +329,15 @@
       "ts": 1751750400,
       "url": "https://youtu.be/F1QNk9lABwI"
     }
-  ]
+  ],
+  "stats": {
+    "kept": {
+      "tr": 4,
+      "en": 22
+    },
+    "dropped": {
+      "tr": 26,
+      "en": 53
+    }
+  }
 }
