@@ -1,83 +1,83 @@
 {
-  "updated_at": "22.12.2026 07:42",
+  "updated_at": "22.12.2026 08:40",
   "tr": [
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "Avrupa'da siber güvenlik alarmı! 3 ülkede devlet siteleri kapatıldı",
       "url": "https://www.mynet.com/haber/avrupa-da-siber-guvenlik-alarmi-3-ulkede-devlet-siteleri-kapatildi-110107317970"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "Siber Güvenlik Başkanlığı'na atamalar Resmi Gazete’de",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-na-atamalar-resmi-gazete-de-110107314299"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "OpenAI, Hugging Face olayının ardından yeni güvenlik önlemleri açıkladı",
       "url": "https://www.mynet.com/haber/openai-hugging-face-olayinin-ardindan-yeni-guvenlik-onlemleri-acikladi-110107306831"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 07:42",
-      "ts": 1797914543,
+      "date": "22.12 08:40",
+      "ts": 1797918015,
       "title": "OpenAI'dan Astra için güvenlik freni: Kritik siber yetenek ihtimalini dışlayamıyor",
       "url": "https://www.mynet.com/haber/openai-dan-astra-icin-guvenlik-freni-kritik-siber-yetenek-ihtimalini-dislayamiyor-110107305505"
     },
@@ -88,6 +88,14 @@
       "ts": 1797914504,
       "title": "Kalori uygulaması Yazio'da veri ihlali yaşandı",
       "url": "https://shiftdelete.net/yazio-veri-ihlali-26-milyon-kullanici"
+    },
+    {
+      "source": "ShiftDelete.Net",
+      "tag": "Veri İhlali",
+      "date": "22.12 07:41",
+      "ts": 1797914504,
+      "title": "Kalori uygulaması Yazio'da veri ihlali yaşandı - ShiftDelete.Net",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtajd2TFlhakd3aENuM3BQMzZwbVlKaWt0djFRRGJpRHh0OEZSYTR0Z0pKSzBNVXZBYlRJaFhOU0VRWndseXA2VWNUSk5mTlNFZHNfTGd6WllMTjAxcEM2Z2FHblowbjg2VXlZMDNn?oc=5"
     },
     {
       "source": "DonanımHaber",
@@ -410,14 +418,6 @@
       "url": "https://siberbulten.com/sektorel/saldirilar-artinca-siber-guvenlik-firmalari-musteri-begenmemeye-basladi/"
     },
     {
-      "source": "Bold Medya",
-      "tag": "Siber Güvenlik",
-      "date": "02.12 08:09",
-      "ts": 1796188154,
-      "title": "Yapay zekâ destekli siber saldırılar devlet ağlarını hedef aldı - Bold Medya",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPREVLUDhHRkV6QURubFNmc2NGTDd3NElBSy03dTVQMms4VHJtZUlpSk5qRW1oQVFsSVVFb0c1Y19qTFo0N3I0bC1NYWlLQWoyQWJaVkpMTkNEZDZtdEx4SUZyVXNzRlpKemhZX1kyVnJPa2VtUWVCaF9PWGR0c2lBYk5uWUxyZw?oc=5"
-    },
-    {
       "source": "İşçi Haber",
       "tag": "Phishing / IAM",
       "date": "01.12 11:00",
@@ -475,6 +475,14 @@
     }
   ],
   "en": [
+    {
+      "source": "Help Net Security",
+      "tag": "Malware / APT",
+      "date": "22.12 08:30",
+      "ts": 1797917408,
+      "title": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy/"
+    },
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
@@ -610,14 +618,6 @@
       "ts": 1797825234,
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
-    },
-    {
-      "source": "Help Net Security",
-      "tag": "Malware / APT",
-      "date": "21.12 06:34",
-      "ts": 1797824066,
-      "title": "GitHub AI Scan now flags weak cryptography by default",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/"
     },
     {
       "source": "BleepingComputer",
