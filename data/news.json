@@ -1,83 +1,83 @@
 {
-  "updated_at": "22.12.2026 11:47",
+  "updated_at": "22.12.2026 12:41",
   "tr": [
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "Avrupa'da siber güvenlik alarmı! 3 ülkede devlet siteleri kapatıldı",
       "url": "https://www.mynet.com/haber/avrupa-da-siber-guvenlik-alarmi-3-ulkede-devlet-siteleri-kapatildi-110107317970"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "Siber Güvenlik Başkanlığı'na atamalar Resmi Gazete’de",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-na-atamalar-resmi-gazete-de-110107314299"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "OpenAI, Hugging Face olayının ardından yeni güvenlik önlemleri açıkladı",
       "url": "https://www.mynet.com/haber/openai-hugging-face-olayinin-ardindan-yeni-guvenlik-onlemleri-acikladi-110107306831"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 11:47",
-      "ts": 1797929278,
+      "date": "22.12 12:41",
+      "ts": 1797932492,
       "title": "OpenAI'dan Astra için güvenlik freni: Kritik siber yetenek ihtimalini dışlayamıyor",
       "url": "https://www.mynet.com/haber/openai-dan-astra-icin-guvenlik-freni-kritik-siber-yetenek-ihtimalini-dislayamiyor-110107305505"
     },
@@ -491,6 +491,22 @@
     }
   ],
   "en": [
+    {
+      "source": "Help Net Security",
+      "tag": "Zero-Day / CVE",
+      "date": "22.12 12:30",
+      "ts": 1797931818,
+      "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/"
+    },
+    {
+      "source": "BleepingComputer",
+      "tag": "Veri İhlali",
+      "date": "22.12 12:01",
+      "ts": 1797930071,
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    },
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
