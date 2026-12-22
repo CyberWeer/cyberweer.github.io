@@ -1,85 +1,93 @@
 {
-  "updated_at": "22.12.2026 14:33",
+  "updated_at": "22.12.2026 15:42",
   "tr": [
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "Avrupa'da siber güvenlik alarmı! 3 ülkede devlet siteleri kapatıldı",
       "url": "https://www.mynet.com/haber/avrupa-da-siber-guvenlik-alarmi-3-ulkede-devlet-siteleri-kapatildi-110107317970"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "Siber Güvenlik Başkanlığı'na atamalar Resmi Gazete’de",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-na-atamalar-resmi-gazete-de-110107314299"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "OpenAI, Hugging Face olayının ardından yeni güvenlik önlemleri açıkladı",
       "url": "https://www.mynet.com/haber/openai-hugging-face-olayinin-ardindan-yeni-guvenlik-onlemleri-acikladi-110107306831"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "22.12 14:33",
-      "ts": 1797939217,
+      "date": "22.12 15:42",
+      "ts": 1797943370,
       "title": "OpenAI'dan Astra için güvenlik freni: Kritik siber yetenek ihtimalini dışlayamıyor",
       "url": "https://www.mynet.com/haber/openai-dan-astra-icin-guvenlik-freni-kritik-siber-yetenek-ihtimalini-dislayamiyor-110107305505"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "22.12 15:28",
+      "ts": 1797942480,
+      "title": "Meta'nın korsan kitap arşivi ortaya çıktı: Yapay zekayı eğitmek için kullandı",
+      "url": "https://www.donanimhaber.com/meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri--214511"
     },
     {
       "source": "DonanımHaber",
@@ -510,6 +518,30 @@
     {
       "source": "Help Net Security",
       "tag": "Zero-Day / CVE",
+      "date": "22.12 15:27",
+      "ts": 1797942475,
+      "title": "Microsoft CEO warns AI could drive up the price of staying safe",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/"
+    },
+    {
+      "source": "The Record",
+      "tag": "Malware / APT",
+      "date": "22.12 15:19",
+      "ts": 1797941940,
+      "title": "AI agents used in hacking campaign targeting US, European defense industries",
+      "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Zero-Day / CVE",
+      "date": "22.12 15:00",
+      "ts": 1797940800,
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+    },
+    {
+      "source": "Help Net Security",
+      "tag": "Zero-Day / CVE",
       "date": "22.12 14:20",
       "ts": 1797938448,
       "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
@@ -692,14 +724,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"
     },
     {
-      "source": "SecurityWeek",
-      "tag": "Zero-Day / CVE",
-      "date": "21.12 13:40",
-      "ts": 1797849610,
-      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
-    },
-    {
       "source": "BleepingComputer",
       "tag": "Zero-Day / CVE",
       "date": "21.12 06:53",
@@ -850,14 +874,6 @@
       "ts": 1797571303,
       "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
       "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-    },
-    {
-      "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "18.12 08:21",
-      "ts": 1797571286,
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
     },
     {
       "source": "SANS ISC",
