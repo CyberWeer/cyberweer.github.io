@@ -1,5 +1,5 @@
 {
-  "updated_at": "23.12.2026 03:38",
+  "updated_at": "23.12.2026 04:52",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -35,25 +35,25 @@
     },
     {
       "source": "ShiftDelete",
-      "tag": "Veri İhlali",
-      "date": "22.12 18:11",
-      "ts": 1797952286,
-      "title": "Jesucum Discord sunucusuna operasyon düzenlendi",
-      "url": "https://shiftdelete.net/jesucum-discord-sunucusu-operasyon"
+      "tag": "Siber Güvenlik",
+      "date": "23.12 03:52",
+      "ts": 1797987158,
+      "title": "Paribu hacklendi mi? Para çekme durduruldu",
+      "url": "https://shiftdelete.net/paribu-hacklendi-mi-para-cekme-durduruldu"
     },
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "22.12 15:28",
-      "ts": 1797942480,
-      "title": "Meta'nın korsan kitap arşivi ortaya çıktı: Yapay zekayı eğitmek için kullandı",
-      "url": "https://www.donanimhaber.com/meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri--214511"
+      "date": "23.12 03:44",
+      "ts": 1797986657,
+      "title": "Paribu hacklendi: Kullanıcı varlıkları güvende mi?",
+      "url": "https://www.donanimhaber.com/paribu-hacklendi-kullanici-varliklari-guvende-mi--214541"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 03:38",
-      "ts": 1797986301,
+      "date": "23.12 04:52",
+      "ts": 1797990779,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -84,16 +84,24 @@
     {
       "source": "ShiftDelete",
       "tag": "Veri İhlali",
-      "date": "22.12 07:41",
-      "ts": 1797914504,
-      "title": "Kalori uygulaması Yazio'da veri ihlali yaşandı",
-      "url": "https://shiftdelete.net/yazio-veri-ihlali-26-milyon-kullanici"
+      "date": "22.12 18:11",
+      "ts": 1797952286,
+      "title": "Jesucum Discord sunucusuna operasyon düzenlendi",
+      "url": "https://shiftdelete.net/jesucum-discord-sunucusu-operasyon"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "22.12 15:28",
+      "ts": 1797942480,
+      "title": "Meta'nın korsan kitap arşivi ortaya çıktı: Yapay zekayı eğitmek için kullandı",
+      "url": "https://www.donanimhaber.com/meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri--214511"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 03:38",
-      "ts": 1797986301,
+      "date": "23.12 04:52",
+      "ts": 1797990779,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -122,10 +130,18 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOU5JWlNvOW9OQldPYUpQMUc1WWw3V2xURUpaMy1qOHpTb0JHYjdBRFh5X1hiT1gyVUMtV0RHRjhCZGlIMk9VOVpJSnJJY29acU52SUdnNXJNZUdaNGlqcVZCRGUwaUxqZk51LXRhYlFaejlXZXV0ZjU0M0hkTG5NQXJSc0NuZTN1MzV5WWdWVTB5a0Q2amM4ZjlMWm5UbXhpcnh4TTJqd0w5cnAyN3IxQ29FdjcxSEVuQks3OA?oc=5"
     },
     {
+      "source": "ShiftDelete",
+      "tag": "Veri İhlali",
+      "date": "22.12 07:41",
+      "ts": 1797914504,
+      "title": "Kalori uygulaması Yazio'da veri ihlali yaşandı",
+      "url": "https://shiftdelete.net/yazio-veri-ihlali-26-milyon-kullanici"
+    },
+    {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 03:38",
-      "ts": 1797986301,
+      "date": "23.12 04:52",
+      "ts": 1797990779,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -156,8 +172,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 03:38",
-      "ts": 1797986301,
+      "date": "23.12 04:52",
+      "ts": 1797990779,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -188,8 +204,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 03:38",
-      "ts": 1797986301,
+      "date": "23.12 04:52",
+      "ts": 1797990779,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -220,8 +236,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "23.12 03:38",
-      "ts": 1797986301,
+      "date": "23.12 04:52",
+      "ts": 1797990779,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -282,12 +298,12 @@
       "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-16-aralik-vcenterda-yeni-bir-kimlik-dogrulama-acigi-somuruluyor-nemesiisi-kendi-kendine-yayiliyor/"
     },
     {
-      "source": "Son Dakika",
-      "tag": "Ransomware",
-      "date": "11.12 11:00",
-      "ts": 1796976000,
-      "title": "Gıda devinde veri ihlali: Rekor fidye Bitcoin'le isteniyor - Son Dakika",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVlWR0pLODM3UHMyRXI1SlJycVJLZTVyRGx2dkd0eDA2TWZ2YWRINWJid2h6RE9tQmFjWWJmN19PUFNwalphS0tucDU4MWNqV3lXMTVRa3VuZ21ZclpoOWZ6bW1uSWJBSnpMbVRaWDhiS201MlBMZS1lWWdfd1VLa19EWnlPX3lDRmRmdVR6RVZnVy15OFlJQUduSXZMbGFVM1HSAZcBQVVfeXFMTWl3TmVraDcxNFhRLU0xUFJKQVNkenpwaXIySlVsVy1JNmxXUTd3cU1WQm1tckVvU21uYW9naGYwTnA3ZzVSU21DOFlrRDJXWnpnUmhaWHhGYThhRWIyWHl6dEUyS1B0QzE2OFgxTHdDaXFTZGpYUzRHMHpZYktHeTRJaE9tYU90X0VDLUtValhUWDFPRVZCOA?oc=5"
+      "source": "EKOTÜRK",
+      "tag": "Siber Güvenlik",
+      "date": "12.12 01:19",
+      "ts": 1797027547,
+      "title": "Deloitte’ta siber saldırı: Çalışanların bordro bilgileri ele geçirildi - EKOTÜRK",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1JvMVAyYlFOR2kyVTJLWHlGdlk1ZDNuejVhb3JZcHRNQVowUFZxZkU3VXpXaHM2eXM5Qk9aU1VfbUJFT0toRHphYnRzTkE4QkZhZXozS1NqWFBZNmNJbWlmYmY4cFY3eUhlOUlaLXJkNndwZzdQVUVmd1ozaXlyTFF1c3BqcnFPeWZxM1ducGFqMEJnMmlWbGNtM2g1UlRj?oc=5"
     },
     {
       "source": "Habertürk",
@@ -306,12 +322,12 @@
       "url": "https://siberbulten.com/siber-saldirilar-2/milyonlarca-vize-basvurusu-sizdi-listede-unluler-de-var/"
     },
     {
-      "source": "EKOTÜRK",
-      "tag": "Siber Güvenlik",
+      "source": "Son Dakika",
+      "tag": "Ransomware",
       "date": "11.12 11:00",
       "ts": 1796976000,
-      "title": "Deloitte’ta siber saldırı: Çalışanların bordro bilgileri ele geçirildi - EKOTÜRK",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1JvMVAyYlFOR2kyVTJLWHlGdlk1ZDNuejVhb3JZcHRNQVowUFZxZkU3VXpXaHM2eXM5Qk9aU1VfbUJFT0toRHphYnRzTkE4QkZhZXozS1NqWFBZNmNJbWlmYmY4cFY3eUhlOUlaLXJkNndwZzdQVUVmd1ozaXlyTFF1c3BqcnFPeWZxM1ducGFqMEJnMmlWbGNtM2g1UlRj?oc=5"
+      "title": "Gıda devinde veri ihlali: Rekor fidye Bitcoin'le isteniyor - Son Dakika",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVlWR0pLODM3UHMyRXI1SlJycVJLZTVyRGx2dkd0eDA2TWZ2YWRINWJid2h6RE9tQmFjWWJmN19PUFNwalphS0tucDU4MWNqV3lXMTVRa3VuZ21ZclpoOWZ6bW1uSWJBSnpMbVRaWDhiS201MlBMZS1lWWdfd1VLa19EWnlPX3lDRmRmdVR6RVZnVy15OFlJQUduSXZMbGFVM1HSAZcBQVVfeXFMTWl3TmVraDcxNFhRLU0xUFJKQVNkenpwaXIySlVsVy1JNmxXUTd3cU1WQm1tckVvU21uYW9naGYwTnA3ZzVSU21DOFlrRDJXWnpnUmhaWHhGYThhRWIyWHl6dEUyS1B0QzE2OFgxTHdDaXFTZGpYUzRHMHpZYktHeTRJaE9tYU90X0VDLUtValhUWDFPRVZCOA?oc=5"
     },
     {
       "source": "Haber Gündemim",
@@ -1123,8 +1139,8 @@
       "Threatory TR": 0,
       "Google Haberler TR": 24,
       "Webtekno": 1,
-      "ShiftDelete": 2,
-      "DonanımHaber": 1,
+      "ShiftDelete": 3,
+      "DonanımHaber": 2,
       "Mynet": 6
     },
     "en": {
