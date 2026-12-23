@@ -1,5 +1,5 @@
 {
-  "updated_at": "23.12.2026 19:39",
+  "updated_at": "23.12.2026 20:36",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 19:39",
-      "ts": 1798043984,
+      "date": "23.12 20:36",
+      "ts": 1798047416,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -92,8 +92,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 19:39",
-      "ts": 1798043984,
+      "date": "23.12 20:36",
+      "ts": 1798047416,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -140,8 +140,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 19:39",
-      "ts": 1798043984,
+      "date": "23.12 20:36",
+      "ts": 1798047416,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -172,8 +172,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 19:39",
-      "ts": 1798043984,
+      "date": "23.12 20:36",
+      "ts": 1798047416,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -204,8 +204,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 19:39",
-      "ts": 1798043984,
+      "date": "23.12 20:36",
+      "ts": 1798047416,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -236,8 +236,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "23.12 19:39",
-      "ts": 1798043984,
+      "date": "23.12 20:36",
+      "ts": 1798047416,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -373,11 +373,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "23.12 18:43",
-      "ts": 1798040605,
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+      "tag": "Malware / APT",
+      "date": "23.12 19:50",
+      "ts": 1798044651,
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
     },
     {
       "source": "BleepingComputer",
@@ -493,11 +493,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Malware / APT",
-      "date": "23.12 18:29",
-      "ts": 1798039746,
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 19:09",
+      "ts": 1798042140,
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
     },
     {
       "source": "BleepingComputer",
@@ -613,11 +613,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Threat Intel",
-      "date": "23.12 15:56",
-      "ts": 1798030564,
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 18:43",
+      "ts": 1798040605,
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
     },
     {
       "source": "BleepingComputer",
@@ -709,11 +709,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "23.12 15:16",
-      "ts": 1798028208,
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+      "tag": "Malware / APT",
+      "date": "23.12 18:29",
+      "ts": 1798039746,
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
     },
     {
       "source": "BleepingComputer",
@@ -782,10 +782,10 @@
     {
       "source": "The Hacker News",
       "tag": "Threat Intel",
-      "date": "23.12 11:21",
-      "ts": 1798014106,
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      "date": "23.12 15:56",
+      "ts": 1798030564,
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
     },
     {
       "source": "BleepingComputer",
@@ -845,11 +845,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Veri İhlali",
-      "date": "22.12 20:42",
-      "ts": 1797961361,
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 15:16",
+      "ts": 1798028208,
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
     },
     {
       "source": "Dark Reading",
@@ -893,11 +893,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Phishing / IAM",
-      "date": "22.12 20:31",
-      "ts": 1797960680,
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+      "tag": "Threat Intel",
+      "date": "23.12 11:21",
+      "ts": 1798014106,
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
     },
     {
       "source": "Dark Reading",
@@ -933,11 +933,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "22.12 15:00",
-      "ts": 1797940800,
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+      "tag": "Veri İhlali",
+      "date": "22.12 20:42",
+      "ts": 1797961361,
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
     },
     {
       "source": "Dark Reading",
@@ -965,11 +965,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "22.12 11:51",
-      "ts": 1797929480,
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+      "tag": "Phishing / IAM",
+      "date": "22.12 20:31",
+      "ts": 1797960680,
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
     },
     {
       "source": "Dark Reading",
@@ -998,10 +998,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "22.12 05:39",
-      "ts": 1797907180,
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      "date": "22.12 15:00",
+      "ts": 1797940800,
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
     },
     {
       "source": "Dark Reading",
@@ -1029,11 +1029,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Phishing / IAM",
-      "date": "21.12 21:53",
-      "ts": 1797879211,
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+      "tag": "Zero-Day / CVE",
+      "date": "22.12 11:51",
+      "ts": 1797929480,
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
     },
     {
       "source": "Dark Reading",
@@ -1053,11 +1053,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Threat Intel",
-      "date": "21.12 21:33",
-      "ts": 1797878009,
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+      "tag": "Zero-Day / CVE",
+      "date": "22.12 05:39",
+      "ts": 1797907180,
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
     },
     {
       "source": "Dark Reading",
@@ -1078,10 +1078,10 @@
     {
       "source": "The Hacker News",
       "tag": "Phishing / IAM",
-      "date": "21.12 20:56",
-      "ts": 1797875817,
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+      "date": "21.12 21:53",
+      "ts": 1797879211,
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
     },
     {
       "source": "Dark Reading",
@@ -1101,11 +1101,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Veri İhlali",
-      "date": "21.12 18:10",
-      "ts": 1797865841,
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+      "tag": "Threat Intel",
+      "date": "21.12 21:33",
+      "ts": 1797878009,
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
     },
     {
       "source": "Dark Reading",
