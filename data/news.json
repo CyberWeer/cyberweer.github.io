@@ -1,5 +1,5 @@
 {
-  "updated_at": "23.12.2026 05:41",
+  "updated_at": "23.12.2026 06:40",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,16 +44,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "23.12 03:44",
-      "ts": 1797986657,
+      "date": "23.12 05:42",
+      "ts": 1797993748,
       "title": "Paribu hacklendi: Kullanıcı varlıkları güvende mi?",
       "url": "https://www.donanimhaber.com/paribu-hacklendi-kullanici-varliklari-guvende-mi--214541"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 05:41",
-      "ts": 1797993681,
+      "date": "23.12 06:40",
+      "ts": 1797997238,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -100,8 +100,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 05:41",
-      "ts": 1797993681,
+      "date": "23.12 06:40",
+      "ts": 1797997238,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -140,8 +140,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 05:41",
-      "ts": 1797993681,
+      "date": "23.12 06:40",
+      "ts": 1797997238,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -172,8 +172,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 05:41",
-      "ts": 1797993681,
+      "date": "23.12 06:40",
+      "ts": 1797997238,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -204,8 +204,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 05:41",
-      "ts": 1797993681,
+      "date": "23.12 06:40",
+      "ts": 1797997238,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -236,8 +236,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "23.12 05:41",
-      "ts": 1797993681,
+      "date": "23.12 06:40",
+      "ts": 1797997238,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -477,11 +477,11 @@
     },
     {
       "source": "Microsoft Security",
-      "tag": "Malware / APT",
-      "date": "18.12 20:00",
-      "ts": 1797613200,
-      "title": "Accelerating the transition to stronger cryptography",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 05:43",
+      "ts": 1797993788,
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
     },
     {
       "source": "Google Project Zero",
@@ -597,11 +597,11 @@
     },
     {
       "source": "Microsoft Security",
-      "tag": "Threat Intel",
+      "tag": "Malware / APT",
       "date": "18.12 20:00",
       "ts": 1797613200,
-      "title": "MDASH helps teams strengthen cryptography in source code",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+      "title": "Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
     },
     {
       "source": "Google Project Zero",
@@ -709,11 +709,11 @@
     },
     {
       "source": "Microsoft Security",
-      "tag": "Zero-Day / CVE",
-      "date": "18.12 00:07",
-      "ts": 1797541636,
-      "title": "How Project Hyenas found a missing reference in ksmbd",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+      "tag": "Threat Intel",
+      "date": "18.12 20:00",
+      "ts": 1797613200,
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
     },
     {
       "source": "CISA",
@@ -789,11 +789,11 @@
     },
     {
       "source": "Microsoft Security",
-      "tag": "Phishing / IAM",
-      "date": "14.12 21:45",
-      "ts": 1797273907,
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 00:07",
+      "ts": 1797541636,
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
     },
     {
       "source": "CISA",
@@ -853,11 +853,11 @@
     },
     {
       "source": "Microsoft Security",
-      "tag": "Zero-Day / CVE",
-      "date": "12.12 06:20",
-      "ts": 1797045624,
-      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+      "tag": "Phishing / IAM",
+      "date": "14.12 21:45",
+      "ts": 1797273907,
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
     },
     {
       "source": "CISA",
@@ -902,10 +902,10 @@
     {
       "source": "Microsoft Security",
       "tag": "Zero-Day / CVE",
-      "date": "12.12 00:40",
-      "ts": 1797025218,
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+      "date": "12.12 06:20",
+      "ts": 1797045624,
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
     },
     {
       "source": "CISA",
@@ -938,6 +938,14 @@
       "ts": 1796252438,
       "title": "Perspectives on the Cryptographic Threat Horizon",
       "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
+    },
+    {
+      "source": "Microsoft Security",
+      "tag": "Zero-Day / CVE",
+      "date": "12.12 00:40",
+      "ts": 1797025218,
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
     },
     {
       "source": "CISA",
@@ -1158,7 +1166,7 @@
       "Schneier on Security": 0,
       "Graham Cluley": 6,
       "Talos Intelligence": 4,
-      "Microsoft Security": 6,
+      "Microsoft Security": 7,
       "Google Project Zero": 2,
       "SANS ISC": 2
     }
