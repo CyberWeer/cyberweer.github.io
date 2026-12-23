@@ -1,5 +1,5 @@
 {
-  "updated_at": "23.12.2026 21:37",
+  "updated_at": "23.12.2026 22:40",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 21:37",
-      "ts": 1798051050,
+      "date": "23.12 22:40",
+      "ts": 1798054811,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -92,8 +92,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 21:37",
-      "ts": 1798051050,
+      "date": "23.12 22:40",
+      "ts": 1798054811,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -140,8 +140,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 21:37",
-      "ts": 1798051050,
+      "date": "23.12 22:40",
+      "ts": 1798054811,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -172,8 +172,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 21:37",
-      "ts": 1798051050,
+      "date": "23.12 22:40",
+      "ts": 1798054811,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -204,8 +204,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 21:37",
-      "ts": 1798051050,
+      "date": "23.12 22:40",
+      "ts": 1798054811,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -236,8 +236,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "23.12 21:37",
-      "ts": 1798051050,
+      "date": "23.12 22:40",
+      "ts": 1798054811,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -366,10 +366,10 @@
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "22.12 15:00",
-      "ts": 1797940800,
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      "date": "23.12 15:00",
+      "ts": 1798027200,
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
       "source": "The Hacker News",
@@ -397,11 +397,11 @@
     },
     {
       "source": "Dark Reading",
-      "tag": "Malware / APT",
-      "date": "23.12 00:30",
-      "ts": 1797975016,
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
+      "tag": "Phishing / IAM",
+      "date": "23.12 20:05",
+      "ts": 1798045531,
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
     },
     {
       "source": "CyberScoop",
@@ -486,10 +486,10 @@
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "18.12 15:00",
-      "ts": 1797595200,
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+      "date": "22.12 15:00",
+      "ts": 1797940800,
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     },
     {
       "source": "The Hacker News",
@@ -518,10 +518,10 @@
     {
       "source": "Dark Reading",
       "tag": "Malware / APT",
-      "date": "21.12 22:31",
-      "ts": 1797881518,
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
+      "date": "23.12 00:30",
+      "ts": 1797975016,
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
     },
     {
       "source": "CyberScoop",
@@ -606,10 +606,10 @@
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "17.12 15:00",
-      "ts": 1797508800,
-      "title": "Lantronix Inc. EDS5000",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+      "date": "18.12 15:00",
+      "ts": 1797595200,
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     },
     {
       "source": "The Hacker News",
@@ -637,11 +637,11 @@
     },
     {
       "source": "Dark Reading",
-      "tag": "Zero-Day / CVE",
-      "date": "21.12 14:14",
-      "ts": 1797851651,
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"
+      "tag": "Malware / APT",
+      "date": "21.12 22:31",
+      "ts": 1797881518,
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
     },
     {
       "source": "Help Net Security",
@@ -704,8 +704,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "Tenda Technology Co. HG15",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
     },
     {
       "source": "The Hacker News",
@@ -725,11 +725,11 @@
     },
     {
       "source": "Dark Reading",
-      "tag": "Malware / APT",
-      "date": "18.12 23:11",
-      "ts": 1797624716,
-      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans"
+      "tag": "Zero-Day / CVE",
+      "date": "21.12 14:14",
+      "ts": 1797851651,
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"
     },
     {
       "source": "Malwarebytes",
@@ -776,8 +776,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "Inductive Automation Ignition",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
     },
     {
       "source": "The Hacker News",
@@ -789,11 +789,11 @@
     },
     {
       "source": "Dark Reading",
-      "tag": "Zero-Day / CVE",
-      "date": "18.12 21:38",
-      "ts": 1797619106,
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+      "tag": "Malware / APT",
+      "date": "18.12 23:11",
+      "ts": 1797624716,
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans"
     },
     {
       "source": "Malwarebytes",
@@ -832,8 +832,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "DPS Telecom NetGuardian832-G5",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
     },
     {
       "source": "The Hacker News",
@@ -845,11 +845,11 @@
     },
     {
       "source": "Dark Reading",
-      "tag": "Threat Intel",
-      "date": "17.12 01:23",
-      "ts": 1797459797,
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 21:38",
+      "ts": 1797619106,
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
     },
     {
       "source": "Unit 42",
@@ -880,8 +880,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "Crebri Technologies ERP",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
     },
     {
       "source": "The Hacker News",
@@ -893,11 +893,11 @@
     },
     {
       "source": "Dark Reading",
-      "tag": "Malware / APT",
-      "date": "16.12 23:38",
-      "ts": 1797453500,
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
+      "tag": "Threat Intel",
+      "date": "17.12 01:23",
+      "ts": 1797459797,
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
     },
     {
       "source": "Unit 42",
@@ -916,20 +916,12 @@
       "url": "https://www.fortra.com/blog/shinyhunters-is-back-what-you-need-to-know"
     },
     {
-      "source": "Microsoft Security",
-      "tag": "Zero-Day / CVE",
-      "date": "12.12 00:40",
-      "ts": 1797025218,
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
-    },
-    {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
     },
     {
       "source": "The Hacker News",
@@ -941,11 +933,11 @@
     },
     {
       "source": "Dark Reading",
-      "tag": "Phishing / IAM",
-      "date": "16.12 18:48",
-      "ts": 1797436135,
-      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover"
+      "tag": "Malware / APT",
+      "date": "16.12 23:38",
+      "ts": 1797453500,
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
     },
     {
       "source": "Unit 42",
@@ -960,8 +952,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "LPD-MAX LPD-503",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
     },
     {
       "source": "The Hacker News",
@@ -973,11 +965,11 @@
     },
     {
       "source": "Dark Reading",
-      "tag": "Ransomware",
-      "date": "16.12 01:27",
-      "ts": 1797373640,
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+      "tag": "Phishing / IAM",
+      "date": "16.12 18:48",
+      "ts": 1797436135,
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover"
     },
     {
       "source": "Unit 42",
@@ -992,8 +984,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "Oxford Instruments Imaris Viewer",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+      "title": "LPD-MAX LPD-503",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
     },
     {
       "source": "The Hacker News",
@@ -1005,11 +997,11 @@
     },
     {
       "source": "Dark Reading",
-      "tag": "Phishing / IAM",
-      "date": "16.12 01:06",
-      "ts": 1797372405,
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+      "tag": "Ransomware",
+      "date": "16.12 01:27",
+      "ts": 1797373640,
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
     },
     {
       "source": "Unit 42",
@@ -1037,6 +1029,30 @@
     },
     {
       "source": "Dark Reading",
+      "tag": "Phishing / IAM",
+      "date": "16.12 01:06",
+      "ts": 1797372405,
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+    },
+    {
+      "source": "CISA",
+      "tag": "Zero-Day / CVE",
+      "date": "17.12 15:00",
+      "ts": 1797508800,
+      "title": "Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+    },
+    {
+      "source": "The Hacker News",
+      "tag": "Zero-Day / CVE",
+      "date": "22.12 05:39",
+      "ts": 1797907180,
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
+    {
+      "source": "Dark Reading",
       "tag": "Zero-Day / CVE",
       "date": "15.12 01:32",
       "ts": 1797287528,
@@ -1053,11 +1069,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "22.12 05:39",
-      "ts": 1797907180,
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      "tag": "Phishing / IAM",
+      "date": "21.12 21:53",
+      "ts": 1797879211,
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
     },
     {
       "source": "Dark Reading",
@@ -1077,30 +1093,6 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Phishing / IAM",
-      "date": "21.12 21:53",
-      "ts": 1797879211,
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-    },
-    {
-      "source": "Dark Reading",
-      "tag": "Ransomware",
-      "date": "12.12 00:13",
-      "ts": 1797023610,
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
-    },
-    {
-      "source": "CISA",
-      "tag": "Zero-Day / CVE",
-      "date": "17.12 15:00",
-      "ts": 1797508800,
-      "title": "OFFIS DCMTK",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
-    },
-    {
-      "source": "The Hacker News",
       "tag": "Threat Intel",
       "date": "21.12 21:33",
       "ts": 1797878009,
@@ -1110,10 +1102,10 @@
     {
       "source": "Dark Reading",
       "tag": "Ransomware",
-      "date": "10.12 19:33",
-      "ts": 1796920382,
-      "title": "Emperador Ransomware Attack Spills From One Company to Another",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
+      "date": "12.12 00:13",
+      "ts": 1797023610,
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
     }
   ],
   "stats": {
@@ -1142,7 +1134,7 @@
       "Schneier on Security": 0,
       "Graham Cluley": 7,
       "Talos Intelligence": 4,
-      "Microsoft Security": 7,
+      "Microsoft Security": 6,
       "Google Project Zero": 2,
       "SANS ISC": 2
     }
