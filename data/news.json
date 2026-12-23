@@ -1,5 +1,5 @@
 {
-  "updated_at": "23.12.2026 14:33",
+  "updated_at": "23.12.2026 15:43",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -43,17 +43,17 @@
     },
     {
       "source": "DonanımHaber",
-      "tag": "Siber Güvenlik",
-      "date": "23.12 11:12",
-      "ts": 1798013520,
-      "title": "WWW'nin arkasındaki kuruluş W3C hacklendi",
-      "url": "https://www.donanimhaber.com/www-nin-arkasindaki-kurulus-w3c-hacklendi--214545"
+      "tag": "Ransomware",
+      "date": "23.12 14:45",
+      "ts": 1798026300,
+      "title": "Hackerlar Apple’ın gizli belgelerini ele geçirdi: Şirketten fidye isteniyor",
+      "url": "https://www.donanimhaber.com/hackerlar-apple-dan-fidye-istiyor-gizli-belgeler-sizdirilabilir--214556"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 14:33",
-      "ts": 1798025634,
+      "date": "23.12 15:43",
+      "ts": 1798029782,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -92,16 +92,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "23.12 05:42",
-      "ts": 1797993748,
-      "title": "Paribu hacklendi: Kullanıcı varlıkları güvende mi?",
-      "url": "https://www.donanimhaber.com/paribu-hacklendi-kullanici-varliklari-guvende-mi--214541"
+      "date": "23.12 11:12",
+      "ts": 1798013520,
+      "title": "WWW'nin arkasındaki kuruluş W3C hacklendi",
+      "url": "https://www.donanimhaber.com/www-nin-arkasindaki-kurulus-w3c-hacklendi--214545"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 14:33",
-      "ts": 1798025634,
+      "date": "23.12 15:43",
+      "ts": 1798029782,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -140,16 +140,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "22.12 15:28",
-      "ts": 1797942480,
-      "title": "Meta'nın korsan kitap arşivi ortaya çıktı: Yapay zekayı eğitmek için kullandı",
-      "url": "https://www.donanimhaber.com/meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri--214511"
+      "date": "23.12 05:42",
+      "ts": 1797993748,
+      "title": "Paribu hacklendi: Kullanıcı varlıkları güvende mi?",
+      "url": "https://www.donanimhaber.com/paribu-hacklendi-kullanici-varliklari-guvende-mi--214541"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "23.12 14:33",
-      "ts": 1798025634,
+      "date": "23.12 15:43",
+      "ts": 1798029782,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -178,10 +178,18 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTNmNDI3QmdyTW5FdHVHV011LWtfU1NnNjBXcGVJUExsSEE0b2htUWJPemRXNlJUdzE2bVNKLVEyT2xqaThwSVU0V0hmUS1BWURaSXNNTEZLNGI5c3BBTzRuMGdmMHNBNC1IaHQwaEp6X3NRcFBjVXQ0bFN1aThiTFQ4YVplYlZkQ29yak93cjNSQjFlX0hSaXFjYWo2Q0RlaVhaY2dn?oc=5"
     },
     {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "22.12 15:28",
+      "ts": 1797942480,
+      "title": "Meta'nın korsan kitap arşivi ortaya çıktı: Yapay zekayı eğitmek için kullandı",
+      "url": "https://www.donanimhaber.com/meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri--214511"
+    },
+    {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 14:33",
-      "ts": 1798025634,
+      "date": "23.12 15:43",
+      "ts": 1798029782,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -212,8 +220,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "23.12 14:33",
-      "ts": 1798025634,
+      "date": "23.12 15:43",
+      "ts": 1798029782,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -244,8 +252,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "23.12 14:33",
-      "ts": 1798025634,
+      "date": "23.12 15:43",
+      "ts": 1798029782,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -437,11 +445,11 @@
     },
     {
       "source": "Malwarebytes",
-      "tag": "Threat Intel",
-      "date": "21.12 19:14",
-      "ts": 1797869668,
-      "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
-      "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on"
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 15:05",
+      "ts": 1798027548,
+      "title": "Apple fixes exploited iPhone flaw in latest security update",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update"
     },
     {
       "source": "Unit 42",
@@ -557,11 +565,11 @@
     },
     {
       "source": "Malwarebytes",
-      "tag": "Veri İhlali",
-      "date": "17.12 14:51",
-      "ts": 1797508260,
-      "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details"
+      "tag": "Threat Intel",
+      "date": "21.12 19:14",
+      "ts": 1797869668,
+      "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on"
     },
     {
       "source": "Unit 42",
@@ -669,11 +677,11 @@
     },
     {
       "source": "Malwarebytes",
-      "tag": "Zero-Day / CVE",
-      "date": "16.12 18:20",
-      "ts": 1797434408,
-      "title": "Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps",
-      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps"
+      "tag": "Veri İhlali",
+      "date": "17.12 14:51",
+      "ts": 1797508260,
+      "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details"
     },
     {
       "source": "Unit 42",
@@ -732,14 +740,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
     },
     {
-      "source": "SecurityWeek",
-      "tag": "Veri İhlali",
-      "date": "22.12 14:52",
-      "ts": 1797940353,
-      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
-      "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
-    },
-    {
       "source": "Dark Reading",
       "tag": "Zero-Day / CVE",
       "date": "18.12 21:38",
@@ -750,10 +750,10 @@
     {
       "source": "Malwarebytes",
       "tag": "Zero-Day / CVE",
-      "date": "15.12 15:21",
-      "ts": 1797337302,
-      "title": "Update your iPhone to fix flaw that could expose passwords as you type",
-      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type"
+      "date": "16.12 18:20",
+      "ts": 1797434408,
+      "title": "Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps"
     },
     {
       "source": "Unit 42",
@@ -810,6 +810,14 @@
       "ts": 1797459797,
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
       "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
+    },
+    {
+      "source": "Malwarebytes",
+      "tag": "Zero-Day / CVE",
+      "date": "15.12 15:21",
+      "ts": 1797337302,
+      "title": "Update your iPhone to fix flaw that could expose passwords as you type",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type"
     },
     {
       "source": "Unit 42",
@@ -1116,20 +1124,20 @@
       "Google Haberler TR": 22,
       "Webtekno": 1,
       "ShiftDelete": 3,
-      "DonanımHaber": 3,
+      "DonanımHaber": 4,
       "Mynet": 6
     },
     "en": {
       "CISA": 14,
       "The Hacker News": 14,
       "BleepingComputer": 4,
-      "SecurityWeek": 4,
+      "SecurityWeek": 3,
       "Dark Reading": 14,
       "The Record": 0,
       "CyberScoop": 2,
       "Help Net Security": 3,
       "Krebs on Security": 3,
-      "Malwarebytes": 4,
+      "Malwarebytes": 5,
       "Unit 42": 10,
       "Schneier on Security": 0,
       "Graham Cluley": 6,
