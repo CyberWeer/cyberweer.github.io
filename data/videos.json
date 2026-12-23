@@ -1,5 +1,5 @@
 {
-  "updated_at": "24.12.2026 01:05",
+  "updated_at": "24.12.2026 02:04",
   "tr": [
     {
       "id": "Za7CbWkS9WM",
@@ -155,15 +155,6 @@
       "date": "28.11 03:26",
       "ts": 1795825576,
       "url": "https://youtu.be/_rUMZwo_bY0"
-    },
-    {
-      "id": "jHnQycWHW-s",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "you need to self-host Github RIGHT NOW!!",
-      "date": "27.11 01:21",
-      "ts": 1795731664,
-      "url": "https://youtu.be/jHnQycWHW-s"
     }
   ],
   "items": [
@@ -312,15 +303,6 @@
       "url": "https://youtu.be/_rUMZwo_bY0"
     },
     {
-      "id": "jHnQycWHW-s",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "you need to self-host Github RIGHT NOW!!",
-      "date": "27.11 01:21",
-      "ts": 1795731664,
-      "url": "https://youtu.be/jHnQycWHW-s"
-    },
-    {
       "id": "F1QNk9lABwI",
       "lang": "tr",
       "channel": "siberköprü",
@@ -333,11 +315,11 @@
   "stats": {
     "kept": {
       "tr": 4,
-      "en": 22
+      "en": 21
     },
     "dropped": {
       "tr": 26,
-      "en": 53
+      "en": 54
     }
   }
 }
