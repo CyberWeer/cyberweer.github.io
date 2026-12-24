@@ -1,5 +1,5 @@
 {
-  "updated_at": "24.12.2026 12:42",
+  "updated_at": "24.12.2026 13:44",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "24.12 12:42",
-      "ts": 1798105362,
+      "date": "24.12 13:44",
+      "ts": 1798109044,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -92,8 +92,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "24.12 12:42",
-      "ts": 1798105362,
+      "date": "24.12 13:44",
+      "ts": 1798109044,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -132,8 +132,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "24.12 12:42",
-      "ts": 1798105362,
+      "date": "24.12 13:44",
+      "ts": 1798109044,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -164,8 +164,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "24.12 12:42",
-      "ts": 1798105362,
+      "date": "24.12 13:44",
+      "ts": 1798109044,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -196,8 +196,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "24.12 12:42",
-      "ts": 1798105362,
+      "date": "24.12 13:44",
+      "ts": 1798109044,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -228,8 +228,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 12:42",
-      "ts": 1798105362,
+      "date": "24.12 13:44",
+      "ts": 1798109044,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -266,12 +266,12 @@
       "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
     },
     {
-      "source": "Pasquale Pillitteri",
-      "tag": "Siber Güvenlik",
-      "date": "19.12 16:21",
-      "ts": 1797686465,
-      "title": "Aralık 2026 siber saldırıları, nelerin doğrulandığı ve nelerin doğrulanmadığı - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkFyeG5EVXpnRDJDNjR2TUxLZnFKQzF5MWZjOGpMc0U5TDZlaWJlaGFJdkRBZVVWTmQ1TGZ0UC01UWU5WVRsY1owOXhrMGhxZ2J1RUpVdlYxZ3YxbVh4anJyem9xaTQwelVTR0pOOXA4NTJOZENFdDRPYjlkU01vbWtZM2tIUXJlbWQ5MDFOSk4?oc=5"
+      "source": "Turkinfo",
+      "tag": "Veri İhlali",
+      "date": "20.12 12:47",
+      "ts": 1797760048,
+      "title": "Hollanda’da siber saldırı alarmı! Bir haftada 500’den fazla kişisel veri ihlali - Turkinfo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV19xTGFWeE5aYnN6SnQ5bTFhM1ktQXl3RlpyUWZpUkh4al9lUlQxY2pUYk9IMlpaeTc0bEdlVkMyUzdpUVJpQWVNN2k4SktJbGdBZDhCam1yZ0ZqaUZLcmhMNndpc1R0akhyTENJTGxxNTNSNldBSHFyemlCSXRSU3dqdGhJZnZtb19rVVJyeXpHVkcwcEZwakdNa0huX1U?oc=5"
     },
     {
       "source": "Trabzon Haber Merkezi",
@@ -290,6 +290,22 @@
       "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
     },
     {
+      "source": "Pasquale Pillitteri",
+      "tag": "Siber Güvenlik",
+      "date": "19.12 16:21",
+      "ts": 1797686465,
+      "title": "Aralık 2026 siber saldırıları, nelerin doğrulandığı ve nelerin doğrulanmadığı - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkFyeG5EVXpnRDJDNjR2TUxLZnFKQzF5MWZjOGpMc0U5TDZlaWJlaGFJdkRBZVVWTmQ1TGZ0UC01UWU5WVRsY1owOXhrMGhxZ2J1RUpVdlYxZ3YxbVh4anJyem9xaTQwelVTR0pOOXA4NTJOZENFdDRPYjlkU01vbWtZM2tIUXJlbWQ5MDFOSk4?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Malware / APT",
+      "date": "17.12 09:20",
+      "ts": 1797488431,
+      "title": "Rusya’dan AI atağı: Kuzey Kutbu’ndaki madenleri veri merkezine çevirecek",
+      "url": "https://siberbulten.com/uluslararasi-iliskiler/putin-kuzey-kutbundaki-madenlerini-veri-merkezine-cevirmek-istiyor/"
+    },
+    {
       "source": "Yeni Ankara",
       "tag": "Veri İhlali",
       "date": "14.12 02:40",
@@ -299,11 +315,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Malware / APT",
-      "date": "17.12 09:20",
-      "ts": 1797488431,
-      "title": "Rusya’dan AI atağı: Kuzey Kutbu’ndaki madenleri veri merkezine çevirecek",
-      "url": "https://siberbulten.com/uluslararasi-iliskiler/putin-kuzey-kutbundaki-madenlerini-veri-merkezine-cevirmek-istiyor/"
+      "tag": "Zero-Day / CVE",
+      "date": "16.12 20:15",
+      "ts": 1797441357,
+      "title": "Zafiyet Günlüğü, 16 Aralık: vCenter’da yeni bir kimlik doğrulama açığı sömürülüyor, NemesIIS’i kendi kendine yayılıyor",
+      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-16-aralik-vcenterda-yeni-bir-kimlik-dogrulama-acigi-somuruluyor-nemesiisi-kendi-kendine-yayiliyor/"
     },
     {
       "source": "Turizm News",
@@ -315,11 +331,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "16.12 20:15",
-      "ts": 1797441357,
-      "title": "Zafiyet Günlüğü, 16 Aralık: vCenter’da yeni bir kimlik doğrulama açığı sömürülüyor, NemesIIS’i kendi kendine yayılıyor",
-      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-16-aralik-vcenterda-yeni-bir-kimlik-dogrulama-acigi-somuruluyor-nemesiisi-kendi-kendine-yayiliyor/"
+      "tag": "Siber Güvenlik",
+      "date": "16.12 09:29",
+      "ts": 1797402541,
+      "title": "Milyonlarca vize başvurusu sızdı: Listede ünlüler de var",
+      "url": "https://siberbulten.com/siber-saldirilar-2/milyonlarca-vize-basvurusu-sizdi-listede-unluler-de-var/"
     },
     {
       "source": "Son Dakika",
@@ -328,22 +344,6 @@
       "ts": 1796976000,
       "title": "Gıda devinde veri ihlali: Rekor fidye Bitcoin'le isteniyor - Son Dakika",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVlWR0pLODM3UHMyRXI1SlJycVJLZTVyRGx2dkd0eDA2TWZ2YWRINWJid2h6RE9tQmFjWWJmN19PUFNwalphS0tucDU4MWNqV3lXMTVRa3VuZ21ZclpoOWZ6bW1uSWJBSnpMbVRaWDhiS201MlBMZS1lWWdfd1VLa19EWnlPX3lDRmRmdVR6RVZnVy15OFlJQUduSXZMbGFVM1HSAZcBQVVfeXFMTWl3TmVraDcxNFhRLU0xUFJKQVNkenpwaXIySlVsVy1JNmxXUTd3cU1WQm1tckVvU21uYW9naGYwTnA3ZzVSU21DOFlrRDJXWnpnUmhaWHhGYThhRWIyWHl6dEUyS1B0QzE2OFgxTHdDaXFTZGpYUzRHMHpZYktHeTRJaE9tYU90X0VDLUtValhUWDFPRVZCOA?oc=5"
-    },
-    {
-      "source": "Siber Bülten",
-      "tag": "Siber Güvenlik",
-      "date": "16.12 09:29",
-      "ts": 1797402541,
-      "title": "Milyonlarca vize başvurusu sızdı: Listede ünlüler de var",
-      "url": "https://siberbulten.com/siber-saldirilar-2/milyonlarca-vize-basvurusu-sizdi-listede-unluler-de-var/"
-    },
-    {
-      "source": "EKOTÜRK",
-      "tag": "Siber Güvenlik",
-      "date": "11.12 11:00",
-      "ts": 1796976000,
-      "title": "Deloitte’ta siber saldırı: Çalışanların bordro bilgileri ele geçirildi - EKOTÜRK",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1JvMVAyYlFOR2kyVTJLWHlGdlk1ZDNuejVhb3JZcHRNQVowUFZxZkU3VXpXaHM2eXM5Qk9aU1VfbUJFT0toRHphYnRzTkE4QkZhZXozS1NqWFBZNmNJbWlmYmY4cFY3eUhlOUlaLXJkNndwZzdQVUVmd1ozaXlyTFF1c3BqcnFPeWZxM1ducGFqMEJnMmlWbGNtM2g1UlRj?oc=5"
     },
     {
       "source": "Euronews.com",
@@ -381,11 +381,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Malware / APT",
-      "date": "23.12 18:00",
-      "ts": 1798038010,
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 12:49",
+      "ts": 1798105791,
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
     },
     {
       "source": "SecurityWeek",
@@ -509,11 +509,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Zero-Day / CVE",
-      "date": "23.12 12:34",
-      "ts": 1798018457,
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+      "tag": "Malware / APT",
+      "date": "23.12 18:00",
+      "ts": 1798038010,
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
     },
     {
       "source": "SecurityWeek",
@@ -629,11 +629,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Phishing / IAM",
-      "date": "22.12 19:32",
-      "ts": 1797957128,
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 12:34",
+      "ts": 1798018457,
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
     },
     {
       "source": "SecurityWeek",
@@ -722,6 +722,14 @@
       "ts": 1798044651,
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    },
+    {
+      "source": "BleepingComputer",
+      "tag": "Phishing / IAM",
+      "date": "22.12 19:32",
+      "ts": 1797957128,
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
     },
     {
       "source": "SecurityWeek",
@@ -1122,7 +1130,7 @@
     "en": {
       "CISA": 14,
       "The Hacker News": 14,
-      "BleepingComputer": 3,
+      "BleepingComputer": 4,
       "SecurityWeek": 4,
       "Dark Reading": 14,
       "The Record": 1,
