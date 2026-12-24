@@ -1,5 +1,5 @@
 {
-  "updated_at": "24.12.2026 06:41",
+  "updated_at": "24.12.2026 07:43",
   "tr": [
     {
       "id": "Za7CbWkS9WM",
@@ -31,24 +31,6 @@
   ],
   "en": [
     {
-      "id": "lOqIh3iZy6U",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "Docker made a VM?? (Docker Sandboxes)",
-      "date": "06.12 02:16",
-      "ts": 1796512569,
-      "url": "https://youtu.be/lOqIh3iZy6U"
-    },
-    {
-      "id": "QabsECDD8ZM",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "You need to start hacking RIGHT NOW! (it's free) — DAY 1 TryHackMe 2026",
-      "date": "01.12 18:50",
-      "ts": 1796140202,
-      "url": "https://youtu.be/QabsECDD8ZM"
-    },
-    {
       "id": "inWWhr5tnEA",
       "lang": "en",
       "channel": "NetworkChuck",
@@ -56,15 +38,6 @@
       "date": "01.12 00:00",
       "ts": 1796073600,
       "url": "https://youtu.be/inWWhr5tnEA"
-    },
-    {
-      "id": "_rUMZwo_bY0",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
-      "date": "28.11 03:26",
-      "ts": 1795825576,
-      "url": "https://youtu.be/_rUMZwo_bY0"
     }
   ],
   "items": [
@@ -78,15 +51,6 @@
       "url": "https://youtu.be/Za7CbWkS9WM"
     },
     {
-      "id": "lOqIh3iZy6U",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "Docker made a VM?? (Docker Sandboxes)",
-      "date": "06.12 02:16",
-      "ts": 1796512569,
-      "url": "https://youtu.be/lOqIh3iZy6U"
-    },
-    {
       "id": "Q3Q526CvRUg",
       "lang": "tr",
       "channel": "Bebar Bilim",
@@ -96,15 +60,6 @@
       "url": "https://youtu.be/Q3Q526CvRUg"
     },
     {
-      "id": "QabsECDD8ZM",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "You need to start hacking RIGHT NOW! (it's free) — DAY 1 TryHackMe 2026",
-      "date": "01.12 18:50",
-      "ts": 1796140202,
-      "url": "https://youtu.be/QabsECDD8ZM"
-    },
-    {
       "id": "inWWhr5tnEA",
       "lang": "en",
       "channel": "NetworkChuck",
@@ -112,15 +67,6 @@
       "date": "01.12 00:00",
       "ts": 1796073600,
       "url": "https://youtu.be/inWWhr5tnEA"
-    },
-    {
-      "id": "_rUMZwo_bY0",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
-      "date": "28.11 03:26",
-      "ts": 1795825576,
-      "url": "https://youtu.be/_rUMZwo_bY0"
     },
     {
       "id": "F1QNk9lABwI",
@@ -135,11 +81,11 @@
   "stats": {
     "kept": {
       "tr": 0,
-      "en": 3
+      "en": 0
     },
     "dropped": {
-      "tr": 15,
-      "en": 12
+      "tr": 0,
+      "en": 15
     }
   }
 }
