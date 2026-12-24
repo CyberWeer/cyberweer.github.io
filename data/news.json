@@ -1,5 +1,5 @@
 {
-  "updated_at": "24.12.2026 14:37",
+  "updated_at": "24.12.2026 15:43",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "24.12 14:37",
-      "ts": 1798112251,
+      "date": "24.12 15:43",
+      "ts": 1798116190,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -92,8 +92,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "24.12 14:37",
-      "ts": 1798112251,
+      "date": "24.12 15:43",
+      "ts": 1798116190,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -124,8 +124,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "24.12 14:37",
-      "ts": 1798112251,
+      "date": "24.12 15:43",
+      "ts": 1798116190,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -156,8 +156,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "24.12 14:37",
-      "ts": 1798112251,
+      "date": "24.12 15:43",
+      "ts": 1798116190,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -188,8 +188,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "24.12 14:37",
-      "ts": 1798112251,
+      "date": "24.12 15:43",
+      "ts": 1798116190,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -220,8 +220,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 14:37",
-      "ts": 1798112251,
+      "date": "24.12 15:43",
+      "ts": 1798116190,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -382,10 +382,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 09:29",
-      "ts": 1798093755,
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+      "date": "24.12 15:34",
+      "ts": 1798115654,
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
     },
     {
       "source": "Dark Reading",
@@ -442,6 +442,14 @@
       "ts": 1797980448,
       "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
       "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+    },
+    {
+      "source": "Schneier on Security",
+      "tag": "Veri İhlali",
+      "date": "24.12 15:07",
+      "ts": 1798114067,
+      "title": "Anthropic’s 222 Cryptography Research Results",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
     },
     {
       "source": "Graham Cluley",
@@ -510,10 +518,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "23.12 12:22",
-      "ts": 1798017749,
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+      "date": "24.12 15:25",
+      "ts": 1798115147,
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
     },
     {
       "source": "Dark Reading",
@@ -630,10 +638,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "23.12 09:47",
-      "ts": 1798008442,
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+      "date": "24.12 15:19",
+      "ts": 1798114744,
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
     },
     {
       "source": "Dark Reading",
@@ -726,10 +734,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "22.12 17:30",
-      "ts": 1797949800,
-      "title": "Game Over: Continue?",
-      "url": "https://www.securityweek.com/game-over-continue/"
+      "date": "24.12 09:29",
+      "ts": 1798093755,
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
     },
     {
       "source": "Dark Reading",
@@ -804,6 +812,14 @@
       "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
     },
     {
+      "source": "SecurityWeek",
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 12:22",
+      "ts": 1798017749,
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+    },
+    {
       "source": "Dark Reading",
       "tag": "Malware / APT",
       "date": "18.12 23:11",
@@ -858,6 +874,14 @@
       "ts": 1798040605,
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
       "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    },
+    {
+      "source": "SecurityWeek",
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 09:47",
+      "ts": 1798008442,
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
     },
     {
       "source": "Dark Reading",
@@ -1123,7 +1147,7 @@
       "CISA": 14,
       "The Hacker News": 14,
       "BleepingComputer": 4,
-      "SecurityWeek": 4,
+      "SecurityWeek": 6,
       "Dark Reading": 14,
       "The Record": 1,
       "CyberScoop": 2,
@@ -1131,7 +1155,7 @@
       "Krebs on Security": 3,
       "Malwarebytes": 4,
       "Unit 42": 9,
-      "Schneier on Security": 0,
+      "Schneier on Security": 1,
       "Graham Cluley": 7,
       "Talos Intelligence": 4,
       "Microsoft Security": 5,
