@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12.2026 10:58",
+  "updated_at": "25.12.2026 11:49",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -10,12 +10,12 @@
       "url": "https://siberbulten.com/teknik/aciklik/24-aralik-zafiyet-gunlugu-trellix-hx-cihazlari-sifirinci-gun-saldirisina-ugradi/"
     },
     {
-      "source": "Pasquale Pillitteri",
-      "tag": "Siber Güvenlik",
-      "date": "24.12 22:15",
-      "ts": 1798139700,
-      "title": "USPS siber saldırıyı doğruladı, The Cabal veri çaldığını öne sürüyor - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUh5S3ZHU3RJMFdOb0ZOUG40UlhSS1lGcmIySnE2cGVQc2ZVOVIwdGJfWklSWl84aW16UnJCQlNPbWNGa2NHSk5fdnFQQmtNenBrNkVzdEpvZWJxZUx2djF1ei1ITHRaYk4xbkpNZWhrT1RrQldzN2YzVXF1WDhjN0tIbUpVNTg4ZVR1WnFyT19oZw?oc=5"
+      "source": "Diken",
+      "tag": "Veri İhlali",
+      "date": "25.12 11:40",
+      "ts": 1798188028,
+      "title": "Ekşi Sözlük sisteminde veri ihlali - Diken",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vWFI3T3c3MHZlSHR6LXZQTllnQ204UHEtdGkwLXRtWksxUjJYc1BuM2xVWVlFUGNiM25FM05FVF95MDZhV3hFcjlXU0ZQQzJaeG1TZE15OEtCaFd4aXk5M21zNjRXdDh2TFQyMg?oc=5"
     },
     {
       "source": "Çevre Gazetesi",
@@ -24,6 +24,14 @@
       "ts": 1798096126,
       "title": "Türkiye’de Siber Güvenlik Harcamaları 113,4 Milyar TL’ye Ulaştı - Çevre Gazetesi",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM29yVWtfUWZnamk0ZnpEVHd0VjNGY2R2d3BzejljZTE2X2pXRGRuUUZYUlhkUTZWM3dhUGxSR2tlQm1lbURrajhjRVZIcGpaaXNaZ2ptVmxvWDZwR3FOOUdYOEo3c1plUERwT1VYUU16Ym1GMzFhUWhpUDV6bk0zcjN6VXNuRXFiVUl3OERR?oc=5"
+    },
+    {
+      "source": "Webtekno",
+      "tag": "Veri İhlali",
+      "date": "25.12 11:07",
+      "ts": 1798186065,
+      "title": "Ekşi Sözlük'te Yeni Veri Sızıntısı Yaşandı: Hangi Veriler Etkilendi?",
+      "url": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html"
     },
     {
       "source": "ShiftDelete",
@@ -35,17 +43,17 @@
     },
     {
       "source": "DonanımHaber",
-      "tag": "Siber Güvenlik",
-      "date": "25.12 10:01",
-      "ts": 1798182075,
-      "title": "Cloudflare, yapay zeka destekli siber saldırılarda rekor artış bildirdi",
-      "url": "https://www.donanimhaber.com/cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor--214627"
+      "tag": "Veri İhlali",
+      "date": "25.12 11:40",
+      "ts": 1798188000,
+      "title": "Ekşi Sözlük'te veri sızıntısı: IP adresleri ve özel mesajlar sızdırıldı",
+      "url": "https://www.donanimhaber.com/eksi-sozluk-te-veri-sizintisi-ip-adresleri-ve-ozel-mesajlar-sizd--214643"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "25.12 10:58",
-      "ts": 1798185483,
+      "date": "25.12 11:49",
+      "ts": 1798188546,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -58,12 +66,12 @@
       "url": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
     },
     {
-      "source": "Turkville",
+      "source": "Evrensel",
       "tag": "Veri İhlali",
-      "date": "24.12 20:37",
-      "ts": 1798133878,
-      "title": "IKEA Canada'da veri ihlali, kimler etkilendi - Turkville",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX1IyZWdoVkVYZzFtRWxuRXVjVDhkNnRTazU5YmU5bGdtbjRvSGdIelB5U01xSnViaFFnUldkVzZKbjBtZmJ5cE10cnlZejU4Tk92aDRvLUxJUjY1MlRZOWt1SE53bkFNVWM0ejFqWk5xVVNDZFZoVnd1UWdndkRMbVdlN3JsazBsbzBVNmZDaHRhOVFPZ0FCekFPOTd6T3JOS1JwRDJoV0VGUXM1cldHTW02NHhKb1FTSVhPdlJMZ01NUWZoaVlCeG5CaldfNGF0eXpaQQ?oc=5"
+      "date": "25.12 11:14",
+      "ts": 1798186440,
+      "title": "Ekşi Sözlük’te 28 yıl sonra veri ihlali: Sızan ve güvende olan bilgiler açıklandı - Evrensel",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQXFjZk5JYnlxM09Zc3IxUHlXMUNqNXYzSkN2Q0RrZTByNHRFU2EzM3RFTUxOXzQ4X1JYSElCYXNFeVZLT1ctT1RFOGJmOUMxTzg5MG40blE2MVdlQzFsUWgtd1o0c0ZaQmFCYUJCX0t0U3pZTjFkYnFHbEwzVng3WDlFM21oV1EyUUR6TURxSnJKZGc4OUJpMElBSzBkcmJTT2Fpd0xRbTVkUkVxaXlMcWFGXzZKRWE3QlZZ?oc=5"
     },
     {
       "source": "Xpert.Digital - Konrad Wolfenstein",
@@ -84,16 +92,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "24.12 21:48",
-      "ts": 1798138080,
-      "title": "Açık kaynaklı Nvidia sürücüsü performansta resmi sürücüyü geçti",
-      "url": "https://www.donanimhaber.com/acik-kaynakli-nvidia-surucusu-performansta-resmi-surucuyu-gecti--214608"
+      "date": "25.12 11:14",
+      "ts": 1798186440,
+      "title": "WhatsApp'ta kuantum sonrası şifreleme dönemi başladı",
+      "url": "https://www.donanimhaber.com/whatsapp-ta-kuantum-sonrasi-sifreleme-donemi-basladi--214637"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "25.12 10:58",
-      "ts": 1798185483,
+      "date": "25.12 11:49",
+      "ts": 1798188546,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -107,11 +115,11 @@
     },
     {
       "source": "Pasquale Pillitteri",
-      "tag": "Veri İhlali",
-      "date": "24.12 18:47",
-      "ts": 1798127258,
-      "title": "Veri ihlali e-postası gerçek mi? Nasıl anlaşılır, ne yapılır - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPemMyWWxFRHU2MUtUZ1BHX3M2VkFpdC1LVzJRMFRFNHR4T2FGd216SG50RHJFZDlsNUpqLU9CUEsta1pkM01Cc1I0SlRpRjcxN1ZabHZkTUN3YjBDZmNLcVNqbUh6REcwbnNkczRrbi1zeVZjaWtRQnZaU0xXX0pGVFhjNTNkN0sycndaSzlyb3NmUVN1QlE?oc=5"
+      "tag": "Siber Güvenlik",
+      "date": "24.12 22:15",
+      "ts": 1798139700,
+      "title": "USPS siber saldırıyı doğruladı, The Cabal veri çaldığını öne sürüyor - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUh5S3ZHU3RJMFdOb0ZOUG40UlhSS1lGcmIySnE2cGVQc2ZVOVIwdGJfWklSWl84aW16UnJCQlNPbWNGa2NHSk5fdnFQQmtNenBrNkVzdEpvZWJxZUx2djF1ei1ITHRaYk4xbkpNZWhrT1RrQldzN2YzVXF1WDhjN0tIbUpVNTg4ZVR1WnFyT19oZw?oc=5"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -122,26 +130,18 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXZYNW9Xei04TE9DYUIxSC1QcklxM2NLRnB1eE9fOHFldUVyM1I0OTg5V0k4QWdwWGlJY25uVERpN282WmRHbjU1TWFEdWFjSjJCSU5RMW9KMF9aQlp0V0tEVTRNNjFEbmlscjNMd3J6MzlBTThqNzNRdWhBejRlc0gxRWNkUUxNdHVfbFkzMUd5ZTQ?oc=5"
     },
     {
-      "source": "ShiftDelete",
-      "tag": "Veri İhlali",
-      "date": "24.12 07:51",
-      "ts": 1798087874,
-      "title": "Casio veri ihlali Yotpo üzerinden yaşandı",
-      "url": "https://shiftdelete.net/casio-yotpo-veri-ihlali"
-    },
-    {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "24.12 11:22",
-      "ts": 1798100520,
-      "title": "Linux çekirdeğinde 8 yıldır fark edilmeyen ciddi bir açık keşfedildi",
-      "url": "https://www.donanimhaber.com/linux-cekirdeginde-8-yildir-fark-edilmeyen-acik-kesfedildi--214594"
+      "date": "25.12 10:01",
+      "ts": 1798182075,
+      "title": "Cloudflare, yapay zeka destekli siber saldırılarda rekor artış bildirdi",
+      "url": "https://www.donanimhaber.com/cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor--214627"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "25.12 10:58",
-      "ts": 1798185483,
+      "date": "25.12 11:49",
+      "ts": 1798188546,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -154,12 +154,12 @@
       "url": "https://siberbulten.com/kritik-altyapi-guvenligi/yeni-zelanda-halktan-evde-uc-gunluk-erzak-ve-nakit-bulundurmasini-istedi/"
     },
     {
-      "source": "Pasquale Pillitteri",
-      "tag": "Siber Güvenlik",
-      "date": "24.12 11:27",
-      "ts": 1798100868,
-      "title": "MongoDB Ops Manager'da yönetici parolasını tehdit eden kritik güvenlik açığı - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnhxWk0tUTZFbGN1LVAyY1pEYjUyY0lnZy0xenp4MEF0OU5aQ01LeXdSNjdIMkc2ZldFVFZqT3l6TGRqcVc5QndtcXNoTk4wSm13VjNheEYtcnY1WEJ3QVhEQmFmQW5qcFRsc2RQV3R5Y1doeTZQd1VDMUJpMFdFLXRyVjZtR0pYMWhvUEM4dw?oc=5"
+      "source": "Turkville",
+      "tag": "Veri İhlali",
+      "date": "24.12 20:37",
+      "ts": 1798133878,
+      "title": "IKEA Canada'da veri ihlali, kimler etkilendi - Turkville",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX1IyZWdoVkVYZzFtRWxuRXVjVDhkNnRTazU5YmU5bGdtbjRvSGdIelB5U01xSnViaFFnUldkVzZKbjBtZmJ5cE10cnlZejU4Tk92aDRvLUxJUjY1MlRZOWt1SE53bkFNVWM0ejFqWk5xVVNDZFZoVnd1UWdndkRMbVdlN3JsazBsbzBVNmZDaHRhOVFPZ0FCekFPOTd6T3JOS1JwRDJoV0VGUXM1cldHTW02NHhKb1FTSVhPdlJMZ01NUWZoaVlCeG5CaldfNGF0eXpaQQ?oc=5"
     },
     {
       "source": "İşçi Haber",
@@ -170,10 +170,18 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTNmNDI3QmdyTW5FdHVHV011LWtfU1NnNjBXcGVJUExsSEE0b2htUWJPemRXNlJUdzE2bVNKLVEyT2xqaThwSVU0V0hmUS1BWURaSXNNTEZLNGI5c3BBTzRuMGdmMHNBNC1IaHQwaEp6X3NRcFBjVXQ0bFN1aThiTFQ4YVplYlZkQ29yak93cjNSQjFlX0hSaXFjYWo2Q0RlaVhaY2dn?oc=5"
     },
     {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "24.12 21:48",
+      "ts": 1798138080,
+      "title": "Açık kaynaklı Nvidia sürücüsü performansta resmi sürücüyü geçti",
+      "url": "https://www.donanimhaber.com/acik-kaynakli-nvidia-surucusu-performansta-resmi-surucuyu-gecti--214608"
+    },
+    {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "25.12 10:58",
-      "ts": 1798185483,
+      "date": "25.12 11:49",
+      "ts": 1798188546,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -186,12 +194,12 @@
       "url": "https://siberbulten.com/teknik/aciklik/21-aralik-zafiyet-gunlugu/"
     },
     {
-      "source": "ShiftDelete.Net",
+      "source": "Pasquale Pillitteri",
       "tag": "Veri İhlali",
-      "date": "24.12 07:51",
-      "ts": 1798087874,
-      "title": "Casio veri ihlali Yotpo üzerinden yaşandı - ShiftDelete.Net",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUWpaNGpkS29jTkdoOEkyaFIxWHJMYnR6c1NvZEhISzVaSl9aN3ZCQzhUMFpibDREaURuUXlIZFBQQlZ1dm5ZNUZJU0hYMERCcmxJeEh5Y09YVEk?oc=5"
+      "date": "24.12 18:47",
+      "ts": 1798127258,
+      "title": "Veri ihlali e-postası gerçek mi? Nasıl anlaşılır, ne yapılır - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPemMyWWxFRHU2MUtUZ1BHX3M2VkFpdC1LVzJRMFRFNHR4T2FGd216SG50RHJFZDlsNUpqLU9CUEsta1pkM01Cc1I0SlRpRjcxN1ZabHZkTUN3YjBDZmNLcVNqbUh6REcwbnNkczRrbi1zeVZjaWtRQnZaU0xXX0pGVFhjNTNkN0sycndaSzlyb3NmUVN1QlE?oc=5"
     },
     {
       "source": "STAR - Haberler",
@@ -202,10 +210,18 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXBPdVpfeDNCcXY0X2tGdjBGenlKRGRKTi16ZGFaSkFTX1NLT0RuQnIzdEUtSTk4ZzBIelhuYVNOX2VKckF5S3FyOGEwcEVIX2tWSTRUMnRzVzREZmM4ejg3YkkxLXdRUDEyVzhKbVZjQzZBSzlKck0taHliSnA0amxLYnFZZ2E3N2ZVMUFpQXhMQUJTRXpvR2JFVUVfLXZaamVjRDl1MzJEdE9W0gGvAUFVX3lxTE1ESGNkcm9KSTJTbV85UUp0Yjhqbk8xYVdlVFA0TVQ3MHR0b2gwWEQycU9hY0VKZEtPdlpfb014UUpwWnlsTFJlcTNoUU41ZjBjLVVuWWxObkdVN3U2YlVWUkMtazM5VWEzNGlYN181bW5rR2pJb1pOVU9DU2pmcGtqODdyVi1zSzBTTkZveER6X21abklmb29vZWdDUThCRS1KcGlnWm5YQ2s2U21WNjQ?oc=5"
     },
     {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "24.12 11:22",
+      "ts": 1798100520,
+      "title": "Linux çekirdeğinde 8 yıldır fark edilmeyen ciddi bir açık keşfedildi",
+      "url": "https://www.donanimhaber.com/linux-cekirdeginde-8-yildir-fark-edilmeyen-acik-kesfedildi--214594"
+    },
+    {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "25.12 10:58",
-      "ts": 1798185483,
+      "date": "25.12 11:49",
+      "ts": 1798188546,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -220,10 +236,10 @@
     {
       "source": "Pasquale Pillitteri",
       "tag": "Siber Güvenlik",
-      "date": "23.12 16:56",
-      "ts": 1798034185,
-      "title": "Bankalara siber saldırılar artıyor, ECB evde nakit bulundurmayı öneriyor - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2V6QmxpTS00T29LOW5sYkdRdGNGTGF0SlJLZGtWUWVGcmtKSU9TZGMxejVfVUtGYXNzbm9SX015YUo3dlFNVzNZQXVwN1NlclB5TDJZckh1LVlzYzBZVUM2R1lFaW0zX2wtR05Xb2NVUXItRUNzN3RXazlsNFFIenNIMW9qV0pQLXZiVklR?oc=5"
+      "date": "24.12 11:27",
+      "ts": 1798100868,
+      "title": "MongoDB Ops Manager'da yönetici parolasını tehdit eden kritik güvenlik açığı - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnhxWk0tUTZFbGN1LVAyY1pEYjUyY0lnZy0xenp4MEF0OU5aQ01LeXdSNjdIMkc2ZldFVFZqT3l6TGRqcVc5QndtcXNoTk4wSm13VjNheEYtcnY1WEJ3QVhEQmFmQW5qcFRsc2RQV3R5Y1doeTZQd1VDMUJpMFdFLXRyVjZtR0pYMWhvUEM4dw?oc=5"
     },
     {
       "source": "BirGün Gazetesi",
@@ -236,8 +252,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "25.12 10:58",
-      "ts": 1798185483,
+      "date": "25.12 11:49",
+      "ts": 1798188546,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -250,20 +266,12 @@
       "url": "https://siberbulten.com/sektorel/trky/siber-guvenlik-kumelenmesi-kapandi-iddiasiyla-ilgili-bilmeniz-gereken-6-sey/"
     },
     {
-      "source": "Pasquale Pillitteri",
-      "tag": "Phishing / IAM",
-      "date": "23.12 12:21",
-      "ts": 1798017672,
-      "title": "LastPass kullanıcılarına LimoLane phishing saldırısı, hedefte ana parola ve MFA kodları - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGx5a2d2YW1nNlFKeUkxREVwei0wV3llWmRTQW1MRkZFTjJCM24zc1pLSXQ0NjBwZkRUZFJPd1lxX1I5QlhlS2pucEN4Wkl4SG9VcFdXRXVaMk0yWl9GSFhYaXg3QTdnSDhyR3ZGd0ttX2dmVE9tTTMtRDhDd0syWm1MWlRqS1B1Rjl5NUdmdkFta0NuOHZRQXpRUkxMVVUwY1lxeFhn?oc=5"
-    },
-    {
-      "source": "Trabzon Haber Merkezi",
-      "tag": "Siber Güvenlik",
-      "date": "25.11 11:00",
-      "ts": 1795593600,
-      "title": "Kaspersky GTA VI Heyecanını Fırsata Çeviren 27 Binden Fazla Siber Saldırı Tespit Etti - Trabzon Haber Merkezi",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlNOcDdLN1A4YUFwRkhiaDd5SWR4amlLVkwxbmtIZ3lZUGMwRk9BblI1MnVWMVFVeUd2Q0dWVDA0ME5uYzJhRzZmRFBORlNzQ3UtcWEyZjltM1d2c0tWX2RsWkh2dmxFZG43QXNodWR6Q0M1dVpRWXZxay1IOFl2bUtteUV2VEFTWDhncmdSZGF3cmNHZUdXS3JfaVc5dm15Q3llLWlNcUl2MW43V3Nuckc0QjAwLTNwek5LdzlXZThFS2lYQ25jSA?oc=5"
+      "source": "ShiftDelete.Net",
+      "tag": "Veri İhlali",
+      "date": "24.12 07:51",
+      "ts": 1798087874,
+      "title": "Casio veri ihlali Yotpo üzerinden yaşandı - ShiftDelete.Net",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUWpaNGpkS29jTkdoOEkyaFIxWHJMYnR6c1NvZEhISzVaSl9aN3ZCQzhUMFpibDREaURuUXlIZFBQQlZ1dm5ZNUZJU0hYMERCcmxJeEh5Y09YVEk?oc=5"
     },
     {
       "source": "Siber Bülten",
@@ -272,6 +280,38 @@
       "ts": 1797835399,
       "title": "Ransomware grupları Türkiye’yi hedef almaya devam ediyor, iki şirket daha listede",
       "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
+    },
+    {
+      "source": "Pasquale Pillitteri",
+      "tag": "Siber Güvenlik",
+      "date": "23.12 16:56",
+      "ts": 1798034185,
+      "title": "Bankalara siber saldırılar artıyor, ECB evde nakit bulundurmayı öneriyor - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2V6QmxpTS00T29LOW5sYkdRdGNGTGF0SlJLZGtWUWVGcmtKSU9TZGMxejVfVUtGYXNzbm9SX015YUo3dlFNVzNZQXVwN1NlclB5TDJZckh1LVlzYzBZVUM2R1lFaW0zX2wtR05Xb2NVUXItRUNzN3RXazlsNFFIenNIMW9qV0pQLXZiVklR?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Zero-Day / CVE",
+      "date": "19.12 09:38",
+      "ts": 1797662280,
+      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
+      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
+    },
+    {
+      "source": "Pasquale Pillitteri",
+      "tag": "Phishing / IAM",
+      "date": "23.12 12:21",
+      "ts": 1798017672,
+      "title": "LastPass kullanıcılarına LimoLane phishing saldırısı, hedefte ana parola ve MFA kodları - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGx5a2d2YW1nNlFKeUkxREVwei0wV3llWmRTQW1MRkZFTjJCM24zc1pLSXQ0NjBwZkRUZFJPd1lxX1I5QlhlS2pucEN4Wkl4SG9VcFdXRXVaMk0yWl9GSFhYaXg3QTdnSDhyR3ZGd0ttX2dmVE9tTTMtRDhDd0syWm1MWlRqS1B1Rjl5NUdmdkFta0NuOHZRQXpRUkxMVVUwY1lxeFhn?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 16:20",
+      "ts": 1797600051,
+      "title": "Zafiyet Günlüğü, 18 Aralık: Cisco ASA’daki 10 puanlık açık sahada sömürülüyor, Barracuda ESG’de Kasım’dan bu yana üçüncü sömürü",
+      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
     },
     {
       "source": "ShiftDelete.Net",
@@ -283,11 +323,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "19.12 09:38",
-      "ts": 1797662280,
-      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
-      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
+      "tag": "Siber Güvenlik",
+      "date": "18.12 09:10",
+      "ts": 1797574210,
+      "title": "19 yaşındaki Efe Işık’ın projesi İngilizlerin radarında",
+      "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
     },
     {
       "source": "T24",
@@ -299,11 +339,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "18.12 16:20",
-      "ts": 1797600051,
-      "title": "Zafiyet Günlüğü, 18 Aralık: Cisco ASA’daki 10 puanlık açık sahada sömürülüyor, Barracuda ESG’de Kasım’dan bu yana üçüncü sömürü",
-      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
+      "tag": "Malware / APT",
+      "date": "17.12 09:20",
+      "ts": 1797488431,
+      "title": "Rusya’dan AI atağı: Kuzey Kutbu’ndaki madenleri veri merkezine çevirecek",
+      "url": "https://siberbulten.com/uluslararasi-iliskiler/putin-kuzey-kutbundaki-madenlerini-veri-merkezine-cevirmek-istiyor/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -314,14 +354,6 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkFyeG5EVXpnRDJDNjR2TUxLZnFKQzF5MWZjOGpMc0U5TDZlaWJlaGFJdkRBZVVWTmQ1TGZ0UC01UWU5WVRsY1owOXhrMGhxZ2J1RUpVdlYxZ3YxbVh4anJyem9xaTQwelVTR0pOOXA4NTJOZENFdDRPYjlkU01vbWtZM2tIUXJlbWQ5MDFOSk4?oc=5"
     },
     {
-      "source": "Siber Bülten",
-      "tag": "Siber Güvenlik",
-      "date": "18.12 09:10",
-      "ts": 1797574210,
-      "title": "19 yaşındaki Efe Işık’ın projesi İngilizlerin radarında",
-      "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
-    },
-    {
       "source": "Yeni Ankara",
       "tag": "Veri İhlali",
       "date": "14.12 11:00",
@@ -330,36 +362,12 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb1NSY2NwTnY4bXl0MjlMYUZza0VxenRYUXhzV0dheExRb1ZKUl9ZcE5TV1I3OUQtOWdGRG9rRkJILTFyUmJlNkFILUlfN0J6SUFDNnBBVWRrZkthd25KWEFwcXFaUzdxX1pjNnBtSEM3bW9EbUJUUEs4TEtub1djRTM3M2pDNnYwZXo2a19PMVVLV2xzeW5YbEpsNXNxODdUMDNWUkJWc1hPVWhpbzRaaW5ySVJuZ0QtdVVB?oc=5"
     },
     {
-      "source": "Siber Bülten",
-      "tag": "Malware / APT",
-      "date": "17.12 09:20",
-      "ts": 1797488431,
-      "title": "Rusya’dan AI atağı: Kuzey Kutbu’ndaki madenleri veri merkezine çevirecek",
-      "url": "https://siberbulten.com/uluslararasi-iliskiler/putin-kuzey-kutbundaki-madenlerini-veri-merkezine-cevirmek-istiyor/"
-    },
-    {
       "source": "Milliyet",
       "tag": "Siber Güvenlik",
       "date": "12.12 11:00",
       "ts": 1797062400,
       "title": "İki dev havayolu şirketine siber saldırı! 575 bin yolcunun verileri çalındı - Milliyet",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUG9YMXRmSVl2bEZVSWdvaUpLTUVPZlhZRHJ4VXBsWURpZHdDWDZtSi1QTVlFUGR1R1NFMjVCWjVXR3lhMnR3ZmdaMG0wQi1uSGFnd25qNXZVUzFHRG53MlIxMC1yMEUtMGVyRFJTSnVqR1NkbERWRTNJU0FoMkM5RUVqZjlYbG13RmZXcUFxb2RSNjlTZV9nWmdiVi03WlJNNWEtSWM1bElfSHljR0dFSDVwT0xVWXE0dG9obGxCRTBwOVZxbnc?oc=5"
-    },
-    {
-      "source": "Son Dakika",
-      "tag": "Ransomware",
-      "date": "11.12 11:00",
-      "ts": 1796976000,
-      "title": "Gıda devinde veri ihlali: Rekor fidye Bitcoin'le isteniyor - Son Dakika",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVlWR0pLODM3UHMyRXI1SlJycVJLZTVyRGx2dkd0eDA2TWZ2YWRINWJid2h6RE9tQmFjWWJmN19PUFNwalphS0tucDU4MWNqV3lXMTVRa3VuZ21ZclpoOWZ6bW1uSWJBSnpMbVRaWDhiS201MlBMZS1lWWdfd1VLa19EWnlPX3lDRmRmdVR6RVZnVy15OFlJQUduSXZMbGFVM1HSAZcBQVVfeXFMTWl3TmVraDcxNFhRLU0xUFJKQVNkenpwaXIySlVsVy1JNmxXUTd3cU1WQm1tckVvU21uYW9naGYwTnA3ZzVSU21DOFlrRDJXWnpnUmhaWHhGYThhRWIyWHl6dEUyS1B0QzE2OFgxTHdDaXFTZGpYUzRHMHpZYktHeTRJaE9tYU90X0VDLUtValhUWDFPRVZCOA?oc=5"
-    },
-    {
-      "source": "Euronews.com",
-      "tag": "Ransomware",
-      "date": "10.12 11:00",
-      "ts": 1796889600,
-      "title": "Nestlé veri ihlali incelemesinde: Hackerlar 80 milyon dolar kripto fidye istedi - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnVLckFSaEE3SDFxX0dEU1ZxUXdtSnhHRnBoeTVsQnEzN1BTMDFIQ0EzeEsyeWRpMEdwZGhnQ2hFUjdkeW5uNmFoWnF3Z3E2TUVsSDAta3JyaEpMTlhZUHR3YlVpb0lEdmRxdnZ6c201WUxHZWR4THoydWZFNWNRQmtmZW5ZeFMzcm1GNy1WZ3J2d20yMjlLSVZxQmplU2tFZnhkeW9NQzJPeFlfQnV5MUlLUQ?oc=5"
     }
   ],
   "en": [
@@ -1145,10 +1153,10 @@
       "USOM": 0,
       "Siber Bülten": 14,
       "Threatory TR": 0,
-      "Google Haberler TR": 21,
-      "Webtekno": 0,
-      "ShiftDelete": 3,
-      "DonanımHaber": 3,
+      "Google Haberler TR": 20,
+      "Webtekno": 1,
+      "ShiftDelete": 2,
+      "DonanımHaber": 5,
       "Mynet": 6
     },
     "en": {
