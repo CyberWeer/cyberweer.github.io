@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12.2026 21:04",
+  "updated_at": "25.12.2026 22:14",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "25.12 21:04",
-      "ts": 1798221874,
+      "date": "25.12 22:14",
+      "ts": 1798226071,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -84,8 +84,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "25.12 21:04",
-      "ts": 1798221874,
+      "date": "25.12 22:14",
+      "ts": 1798226071,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -124,8 +124,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "25.12 21:04",
-      "ts": 1798221874,
+      "date": "25.12 22:14",
+      "ts": 1798226071,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -164,8 +164,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "25.12 21:04",
-      "ts": 1798221874,
+      "date": "25.12 22:14",
+      "ts": 1798226071,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -196,8 +196,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "25.12 21:04",
-      "ts": 1798221874,
+      "date": "25.12 22:14",
+      "ts": 1798226071,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -228,8 +228,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "25.12 21:04",
-      "ts": 1798221874,
+      "date": "25.12 22:14",
+      "ts": 1798226071,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -244,10 +244,10 @@
     {
       "source": "Pasquale Pillitteri",
       "tag": "Siber Güvenlik",
-      "date": "24.12 22:27",
-      "ts": 1798140463,
-      "title": "DNSSEC açığı sahte DNS yanıtlarını gerçek gibi gösteriyor - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjVGYkthcEdram1CX3AtMHZlVXctNUt3YU03SXA0MzZEUnlvZjFYM1FRakR4NXRGZ0dlbDJscHc1MXBCTFVudmNTcUE2N3h2cmh1N1pSZzNtTkpUeTVhWENEaTBVdElBcU5wSEFRUnotd0FSTWtHUEdEMVY5aUlZdVJLcF9KbFpLc0pNVmdYZ1JDZk1DZTNvUjBkOA?oc=5"
+      "date": "24.12 22:15",
+      "ts": 1798139700,
+      "title": "USPS siber saldırıyı doğruladı, The Cabal veri çaldığını öne sürüyor - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUh5S3ZHU3RJMFdOb0ZOUG40UlhSS1lGcmIySnE2cGVQc2ZVOVIwdGJfWklSWl84aW16UnJCQlNPbWNGa2NHSk5fdnFQQmtNenBrNkVzdEpvZWJxZUx2djF1ei1ITHRaYk4xbkpNZWhrT1RrQldzN2YzVXF1WDhjN0tIbUpVNTg4ZVR1WnFyT19oZw?oc=5"
     },
     {
       "source": "BirGün Gazetesi",
@@ -266,22 +266,6 @@
       "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
     },
     {
-      "source": "Pasquale Pillitteri",
-      "tag": "Siber Güvenlik",
-      "date": "24.12 22:15",
-      "ts": 1798139700,
-      "title": "USPS siber saldırıyı doğruladı, The Cabal veri çaldığını öne sürüyor - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUh5S3ZHU3RJMFdOb0ZOUG40UlhSS1lGcmIySnE2cGVQc2ZVOVIwdGJfWklSWl84aW16UnJCQlNPbWNGa2NHSk5fdnFQQmtNenBrNkVzdEpvZWJxZUx2djF1ei1ITHRaYk4xbkpNZWhrT1RrQldzN2YzVXF1WDhjN0tIbUpVNTg4ZVR1WnFyT19oZw?oc=5"
-    },
-    {
-      "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "19.12 09:38",
-      "ts": 1797662280,
-      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
-      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
-    },
-    {
       "source": "Turkville",
       "tag": "Veri İhlali",
       "date": "24.12 20:37",
@@ -292,10 +276,10 @@
     {
       "source": "Siber Bülten",
       "tag": "Zero-Day / CVE",
-      "date": "18.12 16:20",
-      "ts": 1797600051,
-      "title": "Zafiyet Günlüğü, 18 Aralık: Cisco ASA’daki 10 puanlık açık sahada sömürülüyor, Barracuda ESG’de Kasım’dan bu yana üçüncü sömürü",
-      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
+      "date": "19.12 09:38",
+      "ts": 1797662280,
+      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
+      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -307,11 +291,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Siber Güvenlik",
-      "date": "18.12 09:10",
-      "ts": 1797574210,
-      "title": "19 yaşındaki Efe Işık’ın projesi İngilizlerin radarında",
-      "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 16:20",
+      "ts": 1797600051,
+      "title": "Zafiyet Günlüğü, 18 Aralık: Cisco ASA’daki 10 puanlık açık sahada sömürülüyor, Barracuda ESG’de Kasım’dan bu yana üçüncü sömürü",
+      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -323,11 +307,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Malware / APT",
-      "date": "17.12 09:20",
-      "ts": 1797488431,
-      "title": "Rusya’dan AI atağı: Kuzey Kutbu’ndaki madenleri veri merkezine çevirecek",
-      "url": "https://siberbulten.com/uluslararasi-iliskiler/putin-kuzey-kutbundaki-madenlerini-veri-merkezine-cevirmek-istiyor/"
+      "tag": "Siber Güvenlik",
+      "date": "18.12 09:10",
+      "ts": 1797574210,
+      "title": "19 yaşındaki Efe Işık’ın projesi İngilizlerin radarında",
+      "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
     },
     {
       "source": "ShiftDelete.Net",
@@ -336,6 +320,14 @@
       "ts": 1798087874,
       "title": "Casio veri ihlali Yotpo üzerinden yaşandı - ShiftDelete.Net",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUWpaNGpkS29jTkdoOEkyaFIxWHJMYnR6c1NvZEhISzVaSl9aN3ZCQzhUMFpibDREaURuUXlIZFBQQlZ1dm5ZNUZJU0hYMERCcmxJeEh5Y09YVEk?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Malware / APT",
+      "date": "17.12 09:20",
+      "ts": 1797488431,
+      "title": "Rusya’dan AI atağı: Kuzey Kutbu’ndaki madenleri veri merkezine çevirecek",
+      "url": "https://siberbulten.com/uluslararasi-iliskiler/putin-kuzey-kutbundaki-madenlerini-veri-merkezine-cevirmek-istiyor/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -352,6 +344,14 @@
       "ts": 1798017672,
       "title": "LastPass kullanıcılarına LimoLane phishing saldırısı, hedefte ana parola ve MFA kodları - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGx5a2d2YW1nNlFKeUkxREVwei0wV3llWmRTQW1MRkZFTjJCM24zc1pLSXQ0NjBwZkRUZFJPd1lxX1I5QlhlS2pucEN4Wkl4SG9VcFdXRXVaMk0yWl9GSFhYaXg3QTdnSDhyR3ZGd0ttX2dmVE9tTTMtRDhDd0syWm1MWlRqS1B1Rjl5NUdmdkFta0NuOHZRQXpRUkxMVVUwY1lxeFhn?oc=5"
+    },
+    {
+      "source": "ShiftDelete.Net",
+      "tag": "Veri İhlali",
+      "date": "22.12 07:41",
+      "ts": 1797914504,
+      "title": "Kalori uygulaması Yazio'da veri ihlali yaşandı - ShiftDelete.Net",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtajd2TFlhakd3aENuM3BQMzZwbVlKaWt0djFRRGJpRHh0OEZSYTR0Z0pKSzBNVXZBYlRJaFhOU0VRWndseXA2VWNUSk5mTlNFZHNfTGd6WllMTjAxcEM2Z2FHblowbjg2VXlZMDNn?oc=5"
     }
   ],
   "en": [
@@ -365,11 +365,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "25.12 20:19",
-      "ts": 1798219161,
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+      "tag": "Threat Intel",
+      "date": "25.12 21:28",
+      "ts": 1798223332,
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
     },
     {
       "source": "BleepingComputer",
@@ -501,11 +501,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Malware / APT",
-      "date": "25.12 18:53",
-      "ts": 1798214027,
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+      "tag": "Zero-Day / CVE",
+      "date": "25.12 20:19",
+      "ts": 1798219161,
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
     },
     {
       "source": "BleepingComputer",
@@ -622,10 +622,10 @@
     {
       "source": "The Hacker News",
       "tag": "Malware / APT",
-      "date": "25.12 13:01",
-      "ts": 1798192861,
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+      "date": "25.12 18:53",
+      "ts": 1798214027,
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
     },
     {
       "source": "BleepingComputer",
@@ -717,11 +717,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "25.12 09:53",
-      "ts": 1798181614,
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+      "tag": "Malware / APT",
+      "date": "25.12 13:01",
+      "ts": 1798192861,
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
     },
     {
       "source": "BleepingComputer",
@@ -805,11 +805,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Veri İhlali",
-      "date": "25.12 09:09",
-      "ts": 1798178978,
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+      "tag": "Zero-Day / CVE",
+      "date": "25.12 09:53",
+      "ts": 1798181614,
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
     },
     {
       "source": "BleepingComputer",
@@ -877,11 +877,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Malware / APT",
-      "date": "25.12 08:46",
-      "ts": 1798177588,
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+      "tag": "Veri İhlali",
+      "date": "25.12 09:09",
+      "ts": 1798178978,
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
     },
     {
       "source": "SecurityWeek",
@@ -925,11 +925,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "24.12 19:02",
-      "ts": 1798128150,
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      "tag": "Malware / APT",
+      "date": "25.12 08:46",
+      "ts": 1798177588,
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
     },
     {
       "source": "Dark Reading",
@@ -948,14 +948,6 @@
       "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
     },
     {
-      "source": "Graham Cluley",
-      "tag": "Ransomware",
-      "date": "25.11 21:34",
-      "ts": 1795631679,
-      "title": "ShinyHunters is back? What you need to know",
-      "url": "https://www.fortra.com/blog/shinyhunters-is-back-what-you-need-to-know"
-    },
-    {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
@@ -965,11 +957,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Phishing / IAM",
-      "date": "24.12 17:09",
-      "ts": 1798121377,
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 19:02",
+      "ts": 1798128150,
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
     },
     {
       "source": "Dark Reading",
@@ -997,11 +989,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Malware / APT",
-      "date": "24.12 17:06",
-      "ts": 1798121180,
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+      "tag": "Phishing / IAM",
+      "date": "24.12 17:09",
+      "ts": 1798121377,
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
     },
     {
       "source": "Dark Reading",
@@ -1029,11 +1021,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "24.12 12:24",
-      "ts": 1798104256,
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+      "tag": "Malware / APT",
+      "date": "24.12 17:06",
+      "ts": 1798121180,
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
     },
     {
       "source": "Dark Reading",
@@ -1054,10 +1046,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 08:48",
-      "ts": 1798091308,
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+      "date": "24.12 12:24",
+      "ts": 1798104256,
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
     },
     {
       "source": "Dark Reading",
@@ -1078,10 +1070,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "23.12 22:36",
-      "ts": 1798054576,
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+      "date": "24.12 08:48",
+      "ts": 1798091308,
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     },
     {
       "source": "Dark Reading",
@@ -1101,11 +1093,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Malware / APT",
-      "date": "23.12 19:50",
-      "ts": 1798044651,
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 22:36",
+      "ts": 1798054576,
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
     },
     {
       "source": "Dark Reading",
@@ -1125,11 +1117,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "23.12 19:09",
-      "ts": 1798042140,
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      "tag": "Malware / APT",
+      "date": "23.12 19:50",
+      "ts": 1798044651,
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
     },
     {
       "source": "Dark Reading",
@@ -1164,7 +1156,7 @@
       "Malwarebytes": 4,
       "Unit 42": 9,
       "Schneier on Security": 1,
-      "Graham Cluley": 7,
+      "Graham Cluley": 6,
       "Talos Intelligence": 4,
       "Microsoft Security": 5,
       "Google Project Zero": 2,
