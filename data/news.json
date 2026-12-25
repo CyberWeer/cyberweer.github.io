@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 01:04",
+  "updated_at": "26.12.2026 01:58",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 01:04",
-      "ts": 1798236283,
+      "date": "26.12 01:58",
+      "ts": 1798239535,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -84,8 +84,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 01:04",
-      "ts": 1798236283,
+      "date": "26.12 01:58",
+      "ts": 1798239535,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -124,8 +124,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 01:04",
-      "ts": 1798236283,
+      "date": "26.12 01:58",
+      "ts": 1798239535,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -164,8 +164,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 01:04",
-      "ts": 1798236283,
+      "date": "26.12 01:58",
+      "ts": 1798239535,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -196,8 +196,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 01:04",
-      "ts": 1798236283,
+      "date": "26.12 01:58",
+      "ts": 1798239535,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -228,8 +228,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "26.12 01:04",
-      "ts": 1798236283,
+      "date": "26.12 01:58",
+      "ts": 1798239535,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -298,12 +298,12 @@
       "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
     },
     {
-      "source": "Pasquale Pillitteri",
-      "tag": "Siber Güvenlik",
-      "date": "24.12 11:27",
-      "ts": 1798100868,
-      "title": "MongoDB Ops Manager'da yönetici parolasını tehdit eden kritik güvenlik açığı - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnhxWk0tUTZFbGN1LVAyY1pEYjUyY0lnZy0xenp4MEF0OU5aQ01LeXdSNjdIMkc2ZldFVFZqT3l6TGRqcVc5QndtcXNoTk4wSm13VjNheEYtcnY1WEJ3QVhEQmFmQW5qcFRsc2RQV3R5Y1doeTZQd1VDMUJpMFdFLXRyVjZtR0pYMWhvUEM4dw?oc=5"
+      "source": "ShiftDelete.Net",
+      "tag": "Veri İhlali",
+      "date": "24.12 07:51",
+      "ts": 1798087874,
+      "title": "Casio veri ihlali Yotpo üzerinden yaşandı - ShiftDelete.Net",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUWpaNGpkS29jTkdoOEkyaFIxWHJMYnR6c1NvZEhISzVaSl9aN3ZCQzhUMFpibDREaURuUXlIZFBQQlZ1dm5ZNUZJU0hYMERCcmxJeEh5Y09YVEk?oc=5"
     },
     {
       "source": "Siber Bülten",
@@ -314,12 +314,12 @@
       "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
     },
     {
-      "source": "ShiftDelete.Net",
-      "tag": "Veri İhlali",
-      "date": "24.12 07:51",
-      "ts": 1798087874,
-      "title": "Casio veri ihlali Yotpo üzerinden yaşandı - ShiftDelete.Net",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUWpaNGpkS29jTkdoOEkyaFIxWHJMYnR6c1NvZEhISzVaSl9aN3ZCQzhUMFpibDREaURuUXlIZFBQQlZ1dm5ZNUZJU0hYMERCcmxJeEh5Y09YVEk?oc=5"
+      "source": "Pasquale Pillitteri",
+      "tag": "Siber Güvenlik",
+      "date": "23.12 16:56",
+      "ts": 1798034185,
+      "title": "Bankalara siber saldırılar artıyor, ECB evde nakit bulundurmayı öneriyor - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2V6QmxpTS00T29LOW5sYkdRdGNGTGF0SlJLZGtWUWVGcmtKSU9TZGMxejVfVUtGYXNzbm9SX015YUo3dlFNVzNZQXVwN1NlclB5TDJZckh1LVlzYzBZVUM2R1lFaW0zX2wtR05Xb2NVUXItRUNzN3RXazlsNFFIenNIMW9qV0pQLXZiVklR?oc=5"
     },
     {
       "source": "Siber Bülten",
@@ -328,14 +328,6 @@
       "ts": 1797488431,
       "title": "Rusya’dan AI atağı: Kuzey Kutbu’ndaki madenleri veri merkezine çevirecek",
       "url": "https://siberbulten.com/uluslararasi-iliskiler/putin-kuzey-kutbundaki-madenlerini-veri-merkezine-cevirmek-istiyor/"
-    },
-    {
-      "source": "Pasquale Pillitteri",
-      "tag": "Siber Güvenlik",
-      "date": "23.12 16:56",
-      "ts": 1798034185,
-      "title": "Bankalara siber saldırılar artıyor, ECB evde nakit bulundurmayı öneriyor - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2V6QmxpTS00T29LOW5sYkdRdGNGTGF0SlJLZGtWUWVGcmtKSU9TZGMxejVfVUtGYXNzbm9SX015YUo3dlFNVzNZQXVwN1NlclB5TDJZckh1LVlzYzBZVUM2R1lFaW0zX2wtR05Xb2NVUXItRUNzN3RXazlsNFFIenNIMW9qV0pQLXZiVklR?oc=5"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -352,6 +344,14 @@
       "ts": 1797914504,
       "title": "Kalori uygulaması Yazio'da veri ihlali yaşandı - ShiftDelete.Net",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtajd2TFlhakd3aENuM3BQMzZwbVlKaWt0djFRRGJpRHh0OEZSYTR0Z0pKSzBNVXZBYlRJaFhOU0VRWndseXA2VWNUSk5mTlNFZHNfTGd6WllMTjAxcEM2Z2FHblowbjg2VXlZMDNn?oc=5"
+    },
+    {
+      "source": "T24",
+      "tag": "Veri İhlali",
+      "date": "21.12 00:00",
+      "ts": 1797800400,
+      "title": "Füsun Sarp Nebil | Teknopolitik | Türkiye'de sessiz siber kriz: KVKK 12 veri ihlali duyurdu - T24",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMF9SdjZDenpqcm4tZEtOR081NWp3VmJUaXl1Sk1IWnViZmZKQmE3M0R2S041QWNrcmtWOVhKVDdzYVZ5cDlSMjd0V3VDSzZEbkZNR0Z4M2Z4Y0JFeDhJSS1mLVhkUGxaUUdkRkF0WHVEUkYwdllMbWJmQldGcXJ4ZXZGajNQeDlabnVMUEFYa0oydm9TUzRsTkJTWTVxUVNzc2g4Tm4zNGV1dw?oc=5"
     }
   ],
   "en": [
