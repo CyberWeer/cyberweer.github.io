@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12.2026 04:53",
+  "updated_at": "25.12.2026 05:41",
   "tr": [
     {
       "id": "Za7CbWkS9WM",
@@ -20,15 +20,6 @@
       "url": "https://youtu.be/Q3Q526CvRUg"
     },
     {
-      "id": "HjpOjMdxCyU",
-      "lang": "tr",
-      "channel": "Can Değer",
-      "title": "“Abi AI Kontrol Etti, Güvenli” Diyorsan Bu Video Sana!",
-      "date": "01.12 19:00",
-      "ts": 1796140827,
-      "url": "https://youtu.be/HjpOjMdxCyU"
-    },
-    {
       "id": "F1QNk9lABwI",
       "lang": "tr",
       "channel": "siberköprü",
@@ -39,24 +30,6 @@
     }
   ],
   "en": [
-    {
-      "id": "bjT93NoS_ZA",
-      "lang": "en",
-      "channel": "John Hammond",
-      "title": "OSINT Capture the Flag!",
-      "date": "17.12 22:07",
-      "ts": 1797534420,
-      "url": "https://youtu.be/bjT93NoS_ZA"
-    },
-    {
-      "id": "UOmlck8Q148",
-      "lang": "en",
-      "channel": "John Hammond",
-      "title": "AI Copilot is Leaking Data",
-      "date": "16.12 17:00",
-      "ts": 1797429639,
-      "url": "https://youtu.be/UOmlck8Q148"
-    },
     {
       "id": "xYiE5qLtfp0",
       "lang": "en",
@@ -74,24 +47,6 @@
       "date": "11.12 18:00",
       "ts": 1797001227,
       "url": "https://youtu.be/cY_L4BWX0P0"
-    },
-    {
-      "id": "uOl963VB3oA",
-      "lang": "en",
-      "channel": "John Hammond",
-      "title": "This Malware Hides Inside a Google DNS Lookup",
-      "date": "11.12 17:00",
-      "ts": 1796997622,
-      "url": "https://youtu.be/uOl963VB3oA"
-    },
-    {
-      "id": "c9PXZNY2zQ8",
-      "lang": "en",
-      "channel": "John Hammond",
-      "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
-      "date": "08.12 09:34",
-      "ts": 1796711676,
-      "url": "https://youtu.be/c9PXZNY2zQ8"
     },
     {
       "id": "Qsh7MimQoVs",
@@ -159,24 +114,6 @@
   ],
   "items": [
     {
-      "id": "bjT93NoS_ZA",
-      "lang": "en",
-      "channel": "John Hammond",
-      "title": "OSINT Capture the Flag!",
-      "date": "17.12 22:07",
-      "ts": 1797534420,
-      "url": "https://youtu.be/bjT93NoS_ZA"
-    },
-    {
-      "id": "UOmlck8Q148",
-      "lang": "en",
-      "channel": "John Hammond",
-      "title": "AI Copilot is Leaking Data",
-      "date": "16.12 17:00",
-      "ts": 1797429639,
-      "url": "https://youtu.be/UOmlck8Q148"
-    },
-    {
       "id": "xYiE5qLtfp0",
       "lang": "en",
       "channel": "David Bombal",
@@ -202,24 +139,6 @@
       "date": "11.12 18:00",
       "ts": 1797001227,
       "url": "https://youtu.be/cY_L4BWX0P0"
-    },
-    {
-      "id": "uOl963VB3oA",
-      "lang": "en",
-      "channel": "John Hammond",
-      "title": "This Malware Hides Inside a Google DNS Lookup",
-      "date": "11.12 17:00",
-      "ts": 1796997622,
-      "url": "https://youtu.be/uOl963VB3oA"
-    },
-    {
-      "id": "c9PXZNY2zQ8",
-      "lang": "en",
-      "channel": "John Hammond",
-      "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
-      "date": "08.12 09:34",
-      "ts": 1796711676,
-      "url": "https://youtu.be/c9PXZNY2zQ8"
     },
     {
       "id": "Qsh7MimQoVs",
@@ -256,15 +175,6 @@
       "date": "03.12 00:00",
       "ts": 1796246400,
       "url": "https://youtu.be/Q3Q526CvRUg"
-    },
-    {
-      "id": "HjpOjMdxCyU",
-      "lang": "tr",
-      "channel": "Can Değer",
-      "title": "“Abi AI Kontrol Etti, Güvenli” Diyorsan Bu Video Sana!",
-      "date": "01.12 19:00",
-      "ts": 1796140827,
-      "url": "https://youtu.be/HjpOjMdxCyU"
     },
     {
       "id": "QabsECDD8ZM",
@@ -314,12 +224,12 @@
   ],
   "stats": {
     "kept": {
-      "tr": 4,
-      "en": 21
+      "tr": 0,
+      "en": 17
     },
     "dropped": {
-      "tr": 26,
-      "en": 54
+      "tr": 15,
+      "en": 43
     }
   }
 }
