@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 17:24",
+  "updated_at": "26.12.2026 17:58",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 17:24",
-      "ts": 1798295073,
+      "date": "26.12 17:58",
+      "ts": 1798297127,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -76,8 +76,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 17:24",
-      "ts": 1798295073,
+      "date": "26.12 17:58",
+      "ts": 1798297127,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -108,8 +108,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 17:24",
-      "ts": 1798295073,
+      "date": "26.12 17:58",
+      "ts": 1798297127,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -140,8 +140,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 17:24",
-      "ts": 1798295073,
+      "date": "26.12 17:58",
+      "ts": 1798297127,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -172,8 +172,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 17:24",
-      "ts": 1798295073,
+      "date": "26.12 17:58",
+      "ts": 1798297127,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -204,8 +204,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "26.12 17:24",
-      "ts": 1798295073,
+      "date": "26.12 17:58",
+      "ts": 1798297127,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -218,6 +218,22 @@
       "url": "https://siberbulten.com/sektorel/trky/siber-guvenlik-kumelenmesi-kapandi-iddiasiyla-ilgili-bilmeniz-gereken-6-sey/"
     },
     {
+      "source": "Haber Antalya",
+      "tag": "Veri İhlali",
+      "date": "25.12 09:45",
+      "ts": 1798181114,
+      "title": "Ekşi Sözlük’te veri ihlali: Şikâyet edilen özel mesajlar da sızdırıldı - Haber Antalya",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOczJIUVJiODhfQkYwemZ2NDZlUkt2d0FvQ2pycFpxTDZGRnBYVklnMVRoYXNFVHhmak42b19wNlR1OC1TMFlhZ3Uxd2hES1hhZGRNamJKVEU5TXpSVjZ3dTFtQjZRa05mU3lHektwOE1Hd1laMzhlRWFvZDNKd2tLMURRWlpoYVNrN2dzZkZfd3FrZ3RLZU5jX29lTVZRejVtQjVaYkNqaw?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Ransomware",
+      "date": "21.12 09:43",
+      "ts": 1797835399,
+      "title": "Ransomware grupları Türkiye’yi hedef almaya devam ediyor, iki şirket daha listede",
+      "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
+    },
+    {
       "source": "Pasquale Pillitteri",
       "tag": "Siber Güvenlik",
       "date": "24.12 22:15",
@@ -227,11 +243,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "21.12 09:43",
-      "ts": 1797835399,
-      "title": "Ransomware grupları Türkiye’yi hedef almaya devam ediyor, iki şirket daha listede",
-      "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
+      "tag": "Zero-Day / CVE",
+      "date": "19.12 09:38",
+      "ts": 1797662280,
+      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
+      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
     },
     {
       "source": "Turkville",
@@ -244,10 +260,10 @@
     {
       "source": "Siber Bülten",
       "tag": "Zero-Day / CVE",
-      "date": "19.12 09:38",
-      "ts": 1797662280,
-      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
-      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
+      "date": "18.12 16:20",
+      "ts": 1797600051,
+      "title": "Zafiyet Günlüğü, 18 Aralık: Cisco ASA’daki 10 puanlık açık sahada sömürülüyor, Barracuda ESG’de Kasım’dan bu yana üçüncü sömürü",
+      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -259,11 +275,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "18.12 16:20",
-      "ts": 1797600051,
-      "title": "Zafiyet Günlüğü, 18 Aralık: Cisco ASA’daki 10 puanlık açık sahada sömürülüyor, Barracuda ESG’de Kasım’dan bu yana üçüncü sömürü",
-      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
+      "tag": "Siber Güvenlik",
+      "date": "18.12 09:10",
+      "ts": 1797574210,
+      "title": "19 yaşındaki Efe Işık’ın projesi İngilizlerin radarında",
+      "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
     },
     {
       "source": "ShiftDelete.Net",
@@ -275,11 +291,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Siber Güvenlik",
-      "date": "18.12 09:10",
-      "ts": 1797574210,
-      "title": "19 yaşındaki Efe Işık’ın projesi İngilizlerin radarında",
-      "url": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/"
+      "tag": "Malware / APT",
+      "date": "17.12 09:20",
+      "ts": 1797488431,
+      "title": "Rusya’dan AI atağı: Kuzey Kutbu’ndaki madenleri veri merkezine çevirecek",
+      "url": "https://siberbulten.com/uluslararasi-iliskiler/putin-kuzey-kutbundaki-madenlerini-veri-merkezine-cevirmek-istiyor/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -288,14 +304,6 @@
       "ts": 1798034185,
       "title": "Bankalara siber saldırılar artıyor, ECB evde nakit bulundurmayı öneriyor - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2V6QmxpTS00T29LOW5sYkdRdGNGTGF0SlJLZGtWUWVGcmtKSU9TZGMxejVfVUtGYXNzbm9SX015YUo3dlFNVzNZQXVwN1NlclB5TDJZckh1LVlzYzBZVUM2R1lFaW0zX2wtR05Xb2NVUXItRUNzN3RXazlsNFFIenNIMW9qV0pQLXZiVklR?oc=5"
-    },
-    {
-      "source": "Siber Bülten",
-      "tag": "Malware / APT",
-      "date": "17.12 09:20",
-      "ts": 1797488431,
-      "title": "Rusya’dan AI atağı: Kuzey Kutbu’ndaki madenleri veri merkezine çevirecek",
-      "url": "https://siberbulten.com/uluslararasi-iliskiler/putin-kuzey-kutbundaki-madenlerini-veri-merkezine-cevirmek-istiyor/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -312,14 +320,6 @@
       "ts": 1797800400,
       "title": "Füsun Sarp Nebil | Teknopolitik | Türkiye'de sessiz siber kriz: KVKK 12 veri ihlali duyurdu - T24",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMF9SdjZDenpqcm4tZEtOR081NWp3VmJUaXl1Sk1IWnViZmZKQmE3M0R2S041QWNrcmtWOVhKVDdzYVZ5cDlSMjd0V3VDSzZEbkZNR0Z4M2Z4Y0JFeDhJSS1mLVhkUGxaUUdkRkF0WHVEUkYwdllMbWJmQldGcXJ4ZXZGajNQeDlabnVMUEFYa0oydm9TUzRsTkJTWTVxUVNzc2g4Tm4zNGV1dw?oc=5"
-    },
-    {
-      "source": "Pasquale Pillitteri",
-      "tag": "Siber Güvenlik",
-      "date": "19.12 16:21",
-      "ts": 1797686465,
-      "title": "Aralık 2026 siber saldırıları, nelerin doğrulandığı ve nelerin doğrulanmadığı - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkFyeG5EVXpnRDJDNjR2TUxLZnFKQzF5MWZjOGpMc0U5TDZlaWJlaGFJdkRBZVVWTmQ1TGZ0UC01UWU5WVRsY1owOXhrMGhxZ2J1RUpVdlYxZ3YxbVh4anJyem9xaTQwelVTR0pOOXA4NTJOZENFdDRPYjlkU01vbWtZM2tIUXJlbWQ5MDFOSk4?oc=5"
     }
   ],
   "en": [
@@ -341,11 +341,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Malware / APT",
-      "date": "25.12 18:21",
-      "ts": 1798212092,
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      "tag": "Threat Intel",
+      "date": "26.12 17:31",
+      "ts": 1798295500,
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
     },
     {
       "source": "SecurityWeek",
@@ -477,11 +477,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Zero-Day / CVE",
-      "date": "24.12 16:02",
-      "ts": 1798117370,
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+      "tag": "Malware / APT",
+      "date": "25.12 18:21",
+      "ts": 1798212092,
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
     },
     {
       "source": "SecurityWeek",
@@ -598,10 +598,10 @@
     {
       "source": "BleepingComputer",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 12:49",
-      "ts": 1798105791,
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      "date": "24.12 16:02",
+      "ts": 1798117370,
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
     },
     {
       "source": "SecurityWeek",
@@ -693,11 +693,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Malware / APT",
-      "date": "23.12 18:00",
-      "ts": 1798038010,
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 12:49",
+      "ts": 1798105791,
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
     },
     {
       "source": "SecurityWeek",
@@ -781,11 +781,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Zero-Day / CVE",
-      "date": "23.12 12:34",
-      "ts": 1798018457,
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+      "tag": "Malware / APT",
+      "date": "23.12 18:00",
+      "ts": 1798038010,
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
     },
     {
       "source": "SecurityWeek",
@@ -850,6 +850,14 @@
       "ts": 1798181614,
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
       "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    },
+    {
+      "source": "BleepingComputer",
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 12:34",
+      "ts": 1798018457,
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
     },
     {
       "source": "SecurityWeek",
@@ -1114,7 +1122,7 @@
     "en": {
       "CISA": 14,
       "The Hacker News": 14,
-      "BleepingComputer": 5,
+      "BleepingComputer": 6,
       "SecurityWeek": 6,
       "Dark Reading": 14,
       "The Record": 1,
