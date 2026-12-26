@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 19:59",
+  "updated_at": "26.12.2026 20:30",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 19:59",
-      "ts": 1798304395,
+      "date": "26.12 20:30",
+      "ts": 1798306227,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -84,8 +84,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 19:59",
-      "ts": 1798304395,
+      "date": "26.12 20:30",
+      "ts": 1798306227,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -116,8 +116,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 19:59",
-      "ts": 1798304395,
+      "date": "26.12 20:30",
+      "ts": 1798306227,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -148,8 +148,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 19:59",
-      "ts": 1798304395,
+      "date": "26.12 20:30",
+      "ts": 1798306227,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -180,8 +180,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 19:59",
-      "ts": 1798304395,
+      "date": "26.12 20:30",
+      "ts": 1798306227,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -212,8 +212,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "26.12 19:59",
-      "ts": 1798304395,
+      "date": "26.12 20:30",
+      "ts": 1798306227,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -388,14 +388,6 @@
       "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/"
     },
     {
-      "source": "Help Net Security",
-      "tag": "Malware / APT",
-      "date": "24.12 09:00",
-      "ts": 1798092009,
-      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
-      "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/"
-    },
-    {
       "source": "Krebs on Security",
       "tag": "Zero-Day / CVE",
       "date": "16.12 06:00",
@@ -516,14 +508,6 @@
       "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
     },
     {
-      "source": "Help Net Security",
-      "tag": "Phishing / IAM",
-      "date": "24.12 08:00",
-      "ts": 1798088427,
-      "title": "Mobile phishing on employee devices is up 380%",
-      "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/"
-    },
-    {
       "source": "Krebs on Security",
       "tag": "Malware / APT",
       "date": "11.12 16:07",
@@ -628,14 +612,6 @@
       "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
     },
     {
-      "source": "Help Net Security",
-      "tag": "Veri İhlali",
-      "date": "23.12 12:58",
-      "ts": 1798019907,
-      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/"
-    },
-    {
       "source": "Krebs on Security",
       "tag": "Zero-Day / CVE",
       "date": "09.12 03:42",
@@ -724,14 +700,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"
     },
     {
-      "source": "Help Net Security",
-      "tag": "Phishing / IAM",
-      "date": "23.12 12:18",
-      "ts": 1798017499,
-      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
-    },
-    {
       "source": "Malwarebytes",
       "tag": "Zero-Day / CVE",
       "date": "16.12 18:20",
@@ -810,14 +778,6 @@
       "ts": 1797624716,
       "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
       "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans"
-    },
-    {
-      "source": "Help Net Security",
-      "tag": "Malware / APT",
-      "date": "23.12 11:08",
-      "ts": 1798013336,
-      "title": "Defending against agentic attacks without replacing your security stack",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/"
     },
     {
       "source": "Unit 42",
@@ -1135,7 +1095,7 @@
       "Dark Reading": 14,
       "The Record": 1,
       "CyberScoop": 2,
-      "Help Net Security": 5,
+      "Help Net Security": 0,
       "Krebs on Security": 3,
       "Malwarebytes": 4,
       "Unit 42": 9,
