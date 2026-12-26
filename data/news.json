@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 21:28",
+  "updated_at": "26.12.2026 22:13",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -34,6 +34,14 @@
       "url": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html"
     },
     {
+      "source": "ShiftDelete",
+      "tag": "Siber Güvenlik",
+      "date": "26.12 21:52",
+      "ts": 1798311166,
+      "title": "Paribu ön bulgu raporu: Saldırı nasıl yapıldı?",
+      "url": "https://shiftdelete.net/paribu-on-bulgu-raporu-saldiri-nasil-yapildi"
+    },
+    {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
       "date": "26.12 19:30",
@@ -44,8 +52,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 21:28",
-      "ts": 1798309687,
+      "date": "26.12 22:13",
+      "ts": 1798312415,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -84,8 +92,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 21:28",
-      "ts": 1798309687,
+      "date": "26.12 22:13",
+      "ts": 1798312415,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -116,8 +124,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 21:28",
-      "ts": 1798309687,
+      "date": "26.12 22:13",
+      "ts": 1798312415,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -148,8 +156,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 21:28",
-      "ts": 1798309687,
+      "date": "26.12 22:13",
+      "ts": 1798312415,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -180,8 +188,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 21:28",
-      "ts": 1798309687,
+      "date": "26.12 22:13",
+      "ts": 1798312415,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -212,8 +220,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "26.12 21:28",
-      "ts": 1798309687,
+      "date": "26.12 22:13",
+      "ts": 1798312415,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -1123,7 +1131,7 @@
       "Threatory TR": 0,
       "Google Haberler TR": 20,
       "Webtekno": 1,
-      "ShiftDelete": 0,
+      "ShiftDelete": 1,
       "DonanımHaber": 2,
       "Mynet": 6
     },
