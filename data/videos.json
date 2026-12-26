@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 09:36",
+  "updated_at": "26.12.2026 10:45",
   "tr": [
     {
       "id": "Za7CbWkS9WM",
@@ -49,6 +49,24 @@
       "url": "https://youtu.be/UOmlck8Q148"
     },
     {
+      "id": "xYiE5qLtfp0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "This GitHub Bug Report Hid a Secret Message for an AI Agent",
+      "date": "13.12 18:00",
+      "ts": 1797174014,
+      "url": "https://youtu.be/xYiE5qLtfp0"
+    },
+    {
+      "id": "cY_L4BWX0P0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "AI Turns Stolen AWS Access Into a C2 Channel. Here's How",
+      "date": "11.12 18:00",
+      "ts": 1797001227,
+      "url": "https://youtu.be/cY_L4BWX0P0"
+    },
+    {
       "id": "uOl963VB3oA",
       "lang": "en",
       "channel": "John Hammond",
@@ -65,6 +83,33 @@
       "date": "08.12 09:34",
       "ts": 1796711676,
       "url": "https://youtu.be/c9PXZNY2zQ8"
+    },
+    {
+      "id": "Qsh7MimQoVs",
+      "lang": "en",
+      "channel": "LiveOverflow",
+      "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+      "date": "07.12 20:30",
+      "ts": 1796664613,
+      "url": "https://youtu.be/Qsh7MimQoVs"
+    },
+    {
+      "id": "-NpQm8EsyDE",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Stop Giving AI Agents Full Access to Your PC",
+      "date": "06.12 18:00",
+      "ts": 1796569210,
+      "url": "https://youtu.be/-NpQm8EsyDE"
+    },
+    {
+      "id": "1qBOZInykM0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "VLANs are not enough. You need to isolate all devices.",
+      "date": "01.12 18:00",
+      "ts": 1796137216,
+      "url": "https://youtu.be/1qBOZInykM0"
     },
     {
       "id": "inWWhr5tnEA",
@@ -96,6 +141,15 @@
       "url": "https://youtu.be/UOmlck8Q148"
     },
     {
+      "id": "xYiE5qLtfp0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "This GitHub Bug Report Hid a Secret Message for an AI Agent",
+      "date": "13.12 18:00",
+      "ts": 1797174014,
+      "url": "https://youtu.be/xYiE5qLtfp0"
+    },
+    {
       "id": "Za7CbWkS9WM",
       "lang": "tr",
       "channel": "Bebar Bilim",
@@ -103,6 +157,15 @@
       "date": "13.12 00:00",
       "ts": 1797110400,
       "url": "https://youtu.be/Za7CbWkS9WM"
+    },
+    {
+      "id": "cY_L4BWX0P0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "AI Turns Stolen AWS Access Into a C2 Channel. Here's How",
+      "date": "11.12 18:00",
+      "ts": 1797001227,
+      "url": "https://youtu.be/cY_L4BWX0P0"
     },
     {
       "id": "uOl963VB3oA",
@@ -123,6 +186,24 @@
       "url": "https://youtu.be/c9PXZNY2zQ8"
     },
     {
+      "id": "Qsh7MimQoVs",
+      "lang": "en",
+      "channel": "LiveOverflow",
+      "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+      "date": "07.12 20:30",
+      "ts": 1796664613,
+      "url": "https://youtu.be/Qsh7MimQoVs"
+    },
+    {
+      "id": "-NpQm8EsyDE",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "Stop Giving AI Agents Full Access to Your PC",
+      "date": "06.12 18:00",
+      "ts": 1796569210,
+      "url": "https://youtu.be/-NpQm8EsyDE"
+    },
+    {
       "id": "Q3Q526CvRUg",
       "lang": "tr",
       "channel": "Bebar Bilim",
@@ -130,6 +211,15 @@
       "date": "03.12 00:00",
       "ts": 1796246400,
       "url": "https://youtu.be/Q3Q526CvRUg"
+    },
+    {
+      "id": "1qBOZInykM0",
+      "lang": "en",
+      "channel": "David Bombal",
+      "title": "VLANs are not enough. You need to isolate all devices.",
+      "date": "01.12 18:00",
+      "ts": 1796137216,
+      "url": "https://youtu.be/1qBOZInykM0"
     },
     {
       "id": "inWWhr5tnEA",
@@ -153,11 +243,11 @@
   "stats": {
     "kept": {
       "tr": 0,
-      "en": 4
+      "en": 18
     },
     "dropped": {
       "tr": 0,
-      "en": 11
+      "en": 27
     }
   }
 }
