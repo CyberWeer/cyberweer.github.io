@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 10:45",
+  "updated_at": "26.12.2026 11:33",
   "tr": [
     {
       "id": "Za7CbWkS9WM",
@@ -18,6 +18,15 @@
       "date": "03.12 00:00",
       "ts": 1796246400,
       "url": "https://youtu.be/Q3Q526CvRUg"
+    },
+    {
+      "id": "HjpOjMdxCyU",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "“Abi AI Kontrol Etti, Güvenli” Diyorsan Bu Video Sana!",
+      "date": "01.12 19:00",
+      "ts": 1796140827,
+      "url": "https://youtu.be/HjpOjMdxCyU"
     },
     {
       "id": "F1QNk9lABwI",
@@ -103,6 +112,24 @@
       "url": "https://youtu.be/-NpQm8EsyDE"
     },
     {
+      "id": "lOqIh3iZy6U",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Docker made a VM?? (Docker Sandboxes)",
+      "date": "06.12 02:16",
+      "ts": 1796512569,
+      "url": "https://youtu.be/lOqIh3iZy6U"
+    },
+    {
+      "id": "QabsECDD8ZM",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "You need to start hacking RIGHT NOW! (it's free) — DAY 1 TryHackMe 2026",
+      "date": "01.12 18:50",
+      "ts": 1796140202,
+      "url": "https://youtu.be/QabsECDD8ZM"
+    },
+    {
       "id": "1qBOZInykM0",
       "lang": "en",
       "channel": "David Bombal",
@@ -119,6 +146,15 @@
       "date": "01.12 00:00",
       "ts": 1796073600,
       "url": "https://youtu.be/inWWhr5tnEA"
+    },
+    {
+      "id": "_rUMZwo_bY0",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
+      "date": "28.11 03:26",
+      "ts": 1795825576,
+      "url": "https://youtu.be/_rUMZwo_bY0"
     }
   ],
   "items": [
@@ -204,6 +240,15 @@
       "url": "https://youtu.be/-NpQm8EsyDE"
     },
     {
+      "id": "lOqIh3iZy6U",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "Docker made a VM?? (Docker Sandboxes)",
+      "date": "06.12 02:16",
+      "ts": 1796512569,
+      "url": "https://youtu.be/lOqIh3iZy6U"
+    },
+    {
       "id": "Q3Q526CvRUg",
       "lang": "tr",
       "channel": "Bebar Bilim",
@@ -211,6 +256,24 @@
       "date": "03.12 00:00",
       "ts": 1796246400,
       "url": "https://youtu.be/Q3Q526CvRUg"
+    },
+    {
+      "id": "HjpOjMdxCyU",
+      "lang": "tr",
+      "channel": "Can Değer",
+      "title": "“Abi AI Kontrol Etti, Güvenli” Diyorsan Bu Video Sana!",
+      "date": "01.12 19:00",
+      "ts": 1796140827,
+      "url": "https://youtu.be/HjpOjMdxCyU"
+    },
+    {
+      "id": "QabsECDD8ZM",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "You need to start hacking RIGHT NOW! (it's free) — DAY 1 TryHackMe 2026",
+      "date": "01.12 18:50",
+      "ts": 1796140202,
+      "url": "https://youtu.be/QabsECDD8ZM"
     },
     {
       "id": "1qBOZInykM0",
@@ -231,6 +294,15 @@
       "url": "https://youtu.be/inWWhr5tnEA"
     },
     {
+      "id": "_rUMZwo_bY0",
+      "lang": "en",
+      "channel": "NetworkChuck",
+      "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
+      "date": "28.11 03:26",
+      "ts": 1795825576,
+      "url": "https://youtu.be/_rUMZwo_bY0"
+    },
+    {
       "id": "F1QNk9lABwI",
       "lang": "tr",
       "channel": "siberköprü",
@@ -242,12 +314,12 @@
   ],
   "stats": {
     "kept": {
-      "tr": 0,
-      "en": 18
+      "tr": 4,
+      "en": 21
     },
     "dropped": {
-      "tr": 0,
-      "en": 27
+      "tr": 26,
+      "en": 54
     }
   }
 }

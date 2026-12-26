@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 10:45",
+  "updated_at": "26.12.2026 11:33",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 10:45",
-      "ts": 1798271121,
+      "date": "26.12 11:33",
+      "ts": 1798274039,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -84,8 +84,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 10:45",
-      "ts": 1798271121,
+      "date": "26.12 11:33",
+      "ts": 1798274039,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -124,8 +124,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "26.12 10:45",
-      "ts": 1798271121,
+      "date": "26.12 11:33",
+      "ts": 1798274039,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -164,8 +164,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 10:45",
-      "ts": 1798271121,
+      "date": "26.12 11:33",
+      "ts": 1798274039,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -196,8 +196,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "26.12 10:45",
-      "ts": 1798271121,
+      "date": "26.12 11:33",
+      "ts": 1798274039,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -228,8 +228,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "26.12 10:45",
-      "ts": 1798271121,
+      "date": "26.12 11:33",
+      "ts": 1798274039,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -248,14 +248,6 @@
       "ts": 1798181114,
       "title": "Ekşi Sözlük’te veri ihlali: Şikâyet edilen özel mesajlar da sızdırıldı - Haber Antalya",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOczJIUVJiODhfQkYwemZ2NDZlUkt2d0FvQ2pycFpxTDZGRnBYVklnMVRoYXNFVHhmak42b19wNlR1OC1TMFlhZ3Uxd2hES1hhZGRNamJKVEU5TXpSVjZ3dTFtQjZRa05mU3lHektwOE1Hd1laMzhlRWFvZDNKd2tLMURRWlpoYVNrN2dzZkZfd3FrZ3RLZU5jX29lTVZRejVtQjVaYkNqaw?oc=5"
-    },
-    {
-      "source": "BirGün Gazetesi",
-      "tag": "Siber Güvenlik",
-      "date": "26.11 11:00",
-      "ts": 1795680000,
-      "title": "1Password'a siber saldırı: Müşteri bilgileri ele geçirildi - BirGün Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXdEWkh1MnpaNlk3Q3BWV3NacngtWWxKdDVJdlJabk1NRzV2RnV4QWQ2Sk5hZU15N3JFbUtpMDFBdFRQZDkyOWVpWnFyZWVsdXM5UnViNnl3SWdPSU43QVF1YkllZ1NNUks3cTkwemJIV252T2ljVTR5YlAyQTN5Q1YzbFhXSERfWWlnZnd5cTVVVHFPekFrVA?oc=5"
     },
     {
       "source": "Siber Bülten",
@@ -1137,7 +1129,7 @@
       "USOM": 0,
       "Siber Bülten": 14,
       "Threatory TR": 0,
-      "Google Haberler TR": 21,
+      "Google Haberler TR": 20,
       "Webtekno": 1,
       "ShiftDelete": 0,
       "DonanımHaber": 4,
