@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 21:31",
+  "updated_at": "27.12.2026 22:29",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -52,8 +52,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "27.12 21:31",
-      "ts": 1798396288,
+      "date": "27.12 22:29",
+      "ts": 1798399759,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -92,8 +92,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "27.12 21:31",
-      "ts": 1798396288,
+      "date": "27.12 22:29",
+      "ts": 1798399759,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -124,8 +124,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "27.12 21:31",
-      "ts": 1798396288,
+      "date": "27.12 22:29",
+      "ts": 1798399759,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -156,8 +156,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "27.12 21:31",
-      "ts": 1798396288,
+      "date": "27.12 22:29",
+      "ts": 1798399759,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -188,8 +188,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "27.12 21:31",
-      "ts": 1798396288,
+      "date": "27.12 22:29",
+      "ts": 1798399759,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -220,8 +220,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "27.12 21:31",
-      "ts": 1798396288,
+      "date": "27.12 22:29",
+      "ts": 1798399759,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -364,6 +364,14 @@
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
     },
     {
+      "source": "SecurityWeek",
+      "tag": "Zero-Day / CVE",
+      "date": "25.12 15:33",
+      "ts": 1798202026,
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+    },
+    {
       "source": "Dark Reading",
       "tag": "Phishing / IAM",
       "date": "23.12 20:05",
@@ -492,6 +500,14 @@
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
     },
     {
+      "source": "SecurityWeek",
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 15:34",
+      "ts": 1798115654,
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+    },
+    {
       "source": "Dark Reading",
       "tag": "Malware / APT",
       "date": "23.12 00:30",
@@ -604,6 +620,14 @@
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
     },
     {
+      "source": "SecurityWeek",
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 15:25",
+      "ts": 1798115147,
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    },
+    {
       "source": "Dark Reading",
       "tag": "Malware / APT",
       "date": "21.12 22:31",
@@ -692,6 +716,14 @@
       "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
     },
     {
+      "source": "SecurityWeek",
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 15:19",
+      "ts": 1798114744,
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+    },
+    {
       "source": "Dark Reading",
       "tag": "Zero-Day / CVE",
       "date": "21.12 14:14",
@@ -772,6 +804,14 @@
       "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
     },
     {
+      "source": "SecurityWeek",
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 09:29",
+      "ts": 1798093755,
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+    },
+    {
       "source": "Dark Reading",
       "tag": "Malware / APT",
       "date": "18.12 23:11",
@@ -826,6 +866,14 @@
       "ts": 1798181614,
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
       "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    },
+    {
+      "source": "SecurityWeek",
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 12:22",
+      "ts": 1798017749,
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
     },
     {
       "source": "Dark Reading",
@@ -1083,7 +1131,7 @@
       "CISA": 14,
       "The Hacker News": 14,
       "BleepingComputer": 5,
-      "SecurityWeek": 0,
+      "SecurityWeek": 6,
       "Dark Reading": 14,
       "The Record": 1,
       "CyberScoop": 2,
