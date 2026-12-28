@@ -1,13 +1,13 @@
 {
-  "updated_at": "28.12.2026 10:02",
+  "updated_at": "28.12.2026 11:40",
   "tr": [
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "28.12 08:50",
-      "ts": 1798437000,
-      "title": "Fidye yazılım çetesi, Rusya’nın taşeronu mu oldu?",
-      "url": "https://siberbulten.com/siber-saldirilar-2/fidye-yazilim-cetesi-rusyanin-taseronu-mu-oldu/"
+      "tag": "Zero-Day / CVE",
+      "date": "28.12 10:14",
+      "ts": 1798442088,
+      "title": "28 Aralık Zafiyet Günlüğü: Vim’de açılan metin dosyası komut çalıştırabiliyor",
+      "url": "https://siberbulten.com/teknik/aciklik/28-aralik-zafiyet-gunlugu-vimde-acilan-metin-dosyasi-komut-calistirabiliyor/"
     },
     {
       "source": "Vietnam.vn",
@@ -26,44 +26,28 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM29yVWtfUWZnamk0ZnpEVHd0VjNGY2R2d3BzejljZTE2X2pXRGRuUUZYUlhkUTZWM3dhUGxSR2tlQm1lbURrajhjRVZIcGpaaXNaZ2ptVmxvWDZwR3FOOUdYOEo3c1plUERwT1VYUU16Ym1GMzFhUWhpUDV6bk0zcjN6VXNuRXFiVUl3OERR?oc=5"
     },
     {
-      "source": "Webtekno",
-      "tag": "Veri İhlali",
-      "date": "25.12 11:07",
-      "ts": 1798186065,
-      "title": "Ekşi Sözlük'te Yeni Veri Sızıntısı Yaşandı: Hangi Veriler Etkilendi?",
-      "url": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html"
-    },
-    {
-      "source": "ShiftDelete",
-      "tag": "Siber Güvenlik",
-      "date": "26.12 21:52",
-      "ts": 1798311166,
-      "title": "Paribu ön bulgu raporu: Saldırı nasıl yapıldı?",
-      "url": "https://shiftdelete.net/paribu-on-bulgu-raporu-saldiri-nasil-yapildi"
-    },
-    {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "26.12 19:30",
-      "ts": 1798302600,
-      "title": "Avrupa'da siber saldırı alarmı: Enerji, telekomünikasyon ve kamu kurumları hedefte",
-      "url": "https://www.donanimhaber.com/avrupa-da-siber-saldiri-alarmi-kritik-altyapilar-hedefte--214687"
+      "date": "28.12 10:10",
+      "ts": 1798441800,
+      "title": "Samsung'a siber saldırı: Çalışan bilgileri çalındı",
+      "url": "https://www.donanimhaber.com/samsung-a-siber-saldiri-calisan-bilgileri-calindi--214723"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "28.12 10:02",
-      "ts": 1798441369,
+      "date": "28.12 11:40",
+      "ts": 1798447240,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Siber Bülten",
       "tag": "Ransomware",
-      "date": "27.12 17:29",
-      "ts": 1798381742,
-      "title": "Film gibi haber: Ransomware grubu, Google araştırmacısının peşine kiralık katil mi taktı?",
-      "url": "https://siberbulten.com/siber-saldirilar-2/film-gibi-haber-ransomware-grubu-google-arastirmacisinin-basina-odul-mu-koydu/"
+      "date": "28.12 08:50",
+      "ts": 1798437000,
+      "title": "Fidye yazılım çetesi, Rusya’nın taşeronu mu oldu?",
+      "url": "https://siberbulten.com/siber-saldirilar-2/fidye-yazilim-cetesi-rusyanin-taseronu-mu-oldu/"
     },
     {
       "source": "Haber Hürriyeti",
@@ -84,26 +68,26 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "26.12 14:00",
-      "ts": 1798282800,
-      "title": "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı",
-      "url": "https://www.donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681"
+      "date": "26.12 19:30",
+      "ts": 1798302600,
+      "title": "Avrupa'da siber saldırı alarmı: Enerji, telekomünikasyon ve kamu kurumları hedefte",
+      "url": "https://www.donanimhaber.com/avrupa-da-siber-saldiri-alarmi-kritik-altyapilar-hedefte--214687"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 10:02",
-      "ts": 1798441369,
+      "date": "28.12 11:40",
+      "ts": 1798447240,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "27.12 16:24",
-      "ts": 1798377879,
-      "title": "27 Aralık Zafiyet Günlüğü: PaperCut sunucularındaki yamasız açıklar sömürülüyor",
-      "url": "https://siberbulten.com/teknik/aciklik/25-aralik-zafiyet-gunlugu-papercut-sunucularindaki-yamasiz-aciklar-somuruluyor/"
+      "tag": "Ransomware",
+      "date": "27.12 17:29",
+      "ts": 1798381742,
+      "title": "Film gibi haber: Ransomware grubu, Google araştırmacısının peşine kiralık katil mi taktı?",
+      "url": "https://siberbulten.com/siber-saldirilar-2/film-gibi-haber-ransomware-grubu-google-arastirmacisinin-basina-odul-mu-koydu/"
     },
     {
       "source": "TamgaTürk",
@@ -122,20 +106,28 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92akJ0LVctallkUW12SWlHV1MwdVpGNVBJMU5JdFBIUzBXc2JvTjNKUHhvWXV2SWlZMzFKS3VKM1lNdGlKNXZxZlYyaDBWckhDOF8tRFJuY1ltYml6T20yVnluYUtjMzRFQ3dwenlKV0l4QWd2MkxKYVdoV2jSAYQBQVVfeXFMUGE3U0VsMTBYU3dxMnROYVRYay15S1FKRWZnOWE1NGVYUW14NU9zaTBSWndfS1ZCb0xNaUd2Y3ZDZTBKUnhmOUEyekxwcjBVaE1POXlrVnlFWmZBV2hWVlVBOXNDbklOdHFQMWNuSFQ0Wnc3RmRFQml6dEVkNG5oMHgzVTdQ?oc=5"
     },
     {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "26.12 14:00",
+      "ts": 1798282800,
+      "title": "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı",
+      "url": "https://www.donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681"
+    },
+    {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "28.12 10:02",
-      "ts": 1798441369,
+      "date": "28.12 11:40",
+      "ts": 1798447240,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Siber Bülten",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 20:34",
-      "ts": 1798133697,
-      "title": "24 Aralık Zafiyet Günlüğü: Trellix HX cihazları sıfırıncı gün saldırısına uğradı",
-      "url": "https://siberbulten.com/teknik/aciklik/24-aralik-zafiyet-gunlugu-trellix-hx-cihazlari-sifirinci-gun-saldirisina-ugradi/"
+      "date": "27.12 16:24",
+      "ts": 1798377879,
+      "title": "27 Aralık Zafiyet Günlüğü: PaperCut sunucularındaki yamasız açıklar sömürülüyor",
+      "url": "https://siberbulten.com/teknik/aciklik/25-aralik-zafiyet-gunlugu-papercut-sunucularindaki-yamasiz-aciklar-somuruluyor/"
     },
     {
       "source": "Diken",
@@ -156,18 +148,18 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 10:02",
-      "ts": 1798441369,
+      "date": "28.12 11:40",
+      "ts": 1798447240,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "24.12 19:38",
-      "ts": 1798130305,
-      "title": "CEO, “küçük çaplı güvenlik hadisesi” dedi 13 milyon dolar çalındı",
-      "url": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 20:34",
+      "ts": 1798133697,
+      "title": "24 Aralık Zafiyet Günlüğü: Trellix HX cihazları sıfırıncı gün saldırısına uğradı",
+      "url": "https://siberbulten.com/teknik/aciklik/24-aralik-zafiyet-gunlugu-trellix-hx-cihazlari-sifirinci-gun-saldirisina-ugradi/"
     },
     {
       "source": "Manşet Haber",
@@ -188,18 +180,18 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 10:02",
-      "ts": 1798441369,
+      "date": "28.12 11:40",
+      "ts": 1798447240,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "23.12 17:46",
-      "ts": 1798037163,
-      "title": "23 Aralık Zafiyet Günlüğü: Ivanti bütün ITSM bulutunu kapattı",
-      "url": "https://siberbulten.com/teknik/aciklik/23-aralik-zafiyet-gunlugu-ivanti-butun-itsm-bulutunu-kapatti/"
+      "tag": "Ransomware",
+      "date": "24.12 19:38",
+      "ts": 1798130305,
+      "title": "CEO, “küçük çaplı güvenlik hadisesi” dedi 13 milyon dolar çalındı",
+      "url": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
     },
     {
       "source": "Evrensel",
@@ -210,28 +202,20 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQXFjZk5JYnlxM09Zc3IxUHlXMUNqNXYzSkN2Q0RrZTByNHRFU2EzM3RFTUxOXzQ4X1JYSElCYXNFeVZLT1ctT1RFOGJmOUMxTzg5MG40blE2MVdlQzFsUWgtd1o0c0ZaQmFCYUJCX0t0U3pZTjFkYnFHbEwzVng3WDlFM21oV1EyUUR6TURxSnJKZGc4OUJpMElBSzBkcmJTT2Fpd0xRbTVkUkVxaXlMcWFGXzZKRWE3QlZZ?oc=5"
     },
     {
-      "source": "STAR - Haberler",
-      "tag": "Siber Güvenlik",
-      "date": "28.11 11:00",
-      "ts": 1795852800,
-      "title": "﻿Hedeflerinde ABD'li X Corp. vardı! İstanbul'da hacker avı: 4 gözaltı - STAR - Haberler",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXBPdVpfeDNCcXY0X2tGdjBGenlKRGRKTi16ZGFaSkFTX1NLT0RuQnIzdEUtSTk4ZzBIelhuYVNOX2VKckF5S3FyOGEwcEVIX2tWSTRUMnRzVzREZmM4ejg3YkkxLXdRUDEyVzhKbVZjQzZBSzlKck0taHliSnA0amxLYnFZZ2E3N2ZVMUFpQXhMQUJTRXpvR2JFVUVfLXZaamVjRDl1MzJEdE9W0gGvAUFVX3lxTE1ESGNkcm9KSTJTbV85UUp0Yjhqbk8xYVdlVFA0TVQ3MHR0b2gwWEQycU9hY0VKZEtPdlpfb014UUpwWnlsTFJlcTNoUU41ZjBjLVVuWWxObkdVN3U2YlVWUkMtazM5VWEzNGlYN181bW5rR2pJb1pOVU9DU2pmcGtqODdyVi1zSzBTTkZveER6X21abklmb29vZWdDUThCRS1KcGlnWm5YQ2s2U21WNjQ?oc=5"
-    },
-    {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "28.12 10:02",
-      "ts": 1798441369,
+      "date": "28.12 11:40",
+      "ts": 1798447240,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Siber Güvenlik",
-      "date": "23.12 09:02",
-      "ts": 1798005724,
-      "title": "Yeni Zelanda’da siber kıyamet alarmı: “Evde üç günlük erzak bulundurun”",
-      "url": "https://siberbulten.com/kritik-altyapi-guvenligi/yeni-zelanda-halktan-evde-uc-gunluk-erzak-ve-nakit-bulundurmasini-istedi/"
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 17:46",
+      "ts": 1798037163,
+      "title": "23 Aralık Zafiyet Günlüğü: Ivanti bütün ITSM bulutunu kapattı",
+      "url": "https://siberbulten.com/teknik/aciklik/23-aralik-zafiyet-gunlugu-ivanti-butun-itsm-bulutunu-kapatti/"
     },
     {
       "source": "Haber Antalya",
@@ -243,11 +227,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "21.12 18:20",
-      "ts": 1797866416,
-      "title": "21 Aralık Zafiyet Günlüğü",
-      "url": "https://siberbulten.com/teknik/aciklik/21-aralik-zafiyet-gunlugu/"
+      "tag": "Siber Güvenlik",
+      "date": "23.12 09:02",
+      "ts": 1798005724,
+      "title": "Yeni Zelanda’da siber kıyamet alarmı: “Evde üç günlük erzak bulundurun”",
+      "url": "https://siberbulten.com/kritik-altyapi-guvenligi/yeni-zelanda-halktan-evde-uc-gunluk-erzak-ve-nakit-bulundurmasini-istedi/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -259,11 +243,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Siber Güvenlik",
-      "date": "21.12 11:06",
-      "ts": 1797840413,
-      "title": "Kimlik bilgilerim başkasının eline geçti, tehdit ediliyorum: Ne yapmalıyım?",
-      "url": "https://siberbulten.com/ihbar-hatti/kimlik-bilgilerim-baskasinin-eline-gecti-ne-yapmaliyim/"
+      "tag": "Zero-Day / CVE",
+      "date": "21.12 18:20",
+      "ts": 1797866416,
+      "title": "21 Aralık Zafiyet Günlüğü",
+      "url": "https://siberbulten.com/teknik/aciklik/21-aralik-zafiyet-gunlugu/"
     },
     {
       "source": "Turkville",
@@ -276,10 +260,10 @@
     {
       "source": "Siber Bülten",
       "tag": "Siber Güvenlik",
-      "date": "21.12 09:48",
-      "ts": 1797835734,
-      "title": "“Siber Güvenlik Kümelenmesi kapandı” iddiasıyla ilgili bilmeniz gereken 6 şey",
-      "url": "https://siberbulten.com/sektorel/trky/siber-guvenlik-kumelenmesi-kapandi-iddiasiyla-ilgili-bilmeniz-gereken-6-sey/"
+      "date": "21.12 11:06",
+      "ts": 1797840413,
+      "title": "Kimlik bilgilerim başkasının eline geçti, tehdit ediliyorum: Ne yapmalıyım?",
+      "url": "https://siberbulten.com/ihbar-hatti/kimlik-bilgilerim-baskasinin-eline-gecti-ne-yapmaliyim/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -291,11 +275,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "21.12 09:43",
-      "ts": 1797835399,
-      "title": "Ransomware grupları Türkiye’yi hedef almaya devam ediyor, iki şirket daha listede",
-      "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
+      "tag": "Siber Güvenlik",
+      "date": "21.12 09:48",
+      "ts": 1797835734,
+      "title": "“Siber Güvenlik Kümelenmesi kapandı” iddiasıyla ilgili bilmeniz gereken 6 şey",
+      "url": "https://siberbulten.com/sektorel/trky/siber-guvenlik-kumelenmesi-kapandi-iddiasiyla-ilgili-bilmeniz-gereken-6-sey/"
     },
     {
       "source": "ShiftDelete.Net",
@@ -307,19 +291,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "19.12 09:38",
-      "ts": 1797662280,
-      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
-      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
-    },
-    {
-      "source": "Borsatek",
       "tag": "Ransomware",
-      "date": "23.12 23:21",
-      "ts": 1798057281,
-      "title": "Apple siber saldırı ve fidye tehdidi altında - Borsatek",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTnNZQ0JyMkljbVRoTHprQXRtdl9HRE1zbGZjOUJfWXhPV1lwRnZITHF2anJveGdfZ1pKR1drZzFQcWtKZkgtUXR3dy1mdDh3RkRKZWFxa1pWWGNTYlEzS2ZVSVBpYm95WnJKX05XWQ?oc=5"
+      "date": "21.12 09:43",
+      "ts": 1797835399,
+      "title": "Ransomware grupları Türkiye’yi hedef almaya devam ediyor, iki şirket daha listede",
+      "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -336,6 +312,14 @@
       "ts": 1798017672,
       "title": "LastPass kullanıcılarına LimoLane phishing saldırısı, hedefte ana parola ve MFA kodları - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGx5a2d2YW1nNlFKeUkxREVwei0wV3llWmRTQW1MRkZFTjJCM24zc1pLSXQ0NjBwZkRUZFJPd1lxX1I5QlhlS2pucEN4Wkl4SG9VcFdXRXVaMk0yWl9GSFhYaXg3QTdnSDhyR3ZGd0ttX2dmVE9tTTMtRDhDd0syWm1MWlRqS1B1Rjl5NUdmdkFta0NuOHZRQXpRUkxMVVUwY1lxeFhn?oc=5"
+    },
+    {
+      "source": "Pasquale Pillitteri",
+      "tag": "Veri İhlali",
+      "date": "21.12 20:21",
+      "ts": 1797873707,
+      "title": "AU10TIX veri ihlali Coinbase, Saxo ve Payoneer müşterilerini etkiledi - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0FSUjJMaDU5TFFjdXpQd1dZT3RIc2JUb1Q2N1RDS21hSTZyaGowYVcxUTJmMVhEcU5QZXdCdXg0Zk1PQktPei1aTk1NNGJ6SXhwNk8xMVZyZ3pzdlY0M0d0YU1lOFdJc0RzcEJvSVRUWmRUb0NWS3RQcGRjUWtyVlBPLTIwY2VtclNzeXFIOA?oc=5"
     }
   ],
   "en": [
@@ -366,10 +350,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "25.12 15:33",
-      "ts": 1798202026,
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+      "date": "28.12 10:27",
+      "ts": 1798442829,
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
     },
     {
       "source": "Dark Reading",
@@ -468,6 +452,14 @@
       "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html"
     },
     {
+      "source": "SANS ISC",
+      "tag": "Malware / APT",
+      "date": "22.12 09:48",
+      "ts": 1797922096,
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648"
+    },
+    {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
       "date": "22.12 15:00",
@@ -494,10 +486,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 15:34",
-      "ts": 1798115654,
-      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+      "date": "25.12 15:33",
+      "ts": 1798202026,
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
     },
     {
       "source": "Dark Reading",
@@ -580,6 +572,14 @@
       "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
     },
     {
+      "source": "SANS ISC",
+      "tag": "Zero-Day / CVE",
+      "date": "18.12 04:04",
+      "ts": 1797555860,
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33636"
+    },
+    {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
       "date": "18.12 15:00",
@@ -606,10 +606,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 15:25",
-      "ts": 1798115147,
-      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+      "date": "24.12 15:34",
+      "ts": 1798115654,
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
     },
     {
       "source": "Dark Reading",
@@ -702,10 +702,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 15:19",
-      "ts": 1798114744,
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+      "date": "24.12 15:25",
+      "ts": 1798115147,
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
     },
     {
       "source": "Dark Reading",
@@ -790,10 +790,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 09:29",
-      "ts": 1798093755,
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+      "date": "24.12 15:19",
+      "ts": 1798114744,
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
     },
     {
       "source": "Dark Reading",
@@ -854,10 +854,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "23.12 12:22",
-      "ts": 1798017749,
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+      "date": "24.12 09:29",
+      "ts": 1798093755,
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
     },
     {
       "source": "Dark Reading",
@@ -1105,10 +1105,10 @@
       "USOM": 0,
       "Siber Bülten": 14,
       "Threatory TR": 0,
-      "Google Haberler TR": 20,
-      "Webtekno": 1,
-      "ShiftDelete": 1,
-      "DonanımHaber": 2,
+      "Google Haberler TR": 19,
+      "Webtekno": 0,
+      "ShiftDelete": 0,
+      "DonanımHaber": 3,
       "Mynet": 6
     },
     "en": {
@@ -1128,7 +1128,7 @@
       "Talos Intelligence": 4,
       "Microsoft Security": 5,
       "Google Project Zero": 2,
-      "SANS ISC": 0
+      "SANS ISC": 2
     }
   }
 }
