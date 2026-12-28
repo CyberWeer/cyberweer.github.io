@@ -1,5 +1,5 @@
 {
-  "updated_at": "28.12.2026 14:39",
+  "updated_at": "28.12.2026 15:45",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -28,16 +28,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "28.12 10:10",
-      "ts": 1798441800,
-      "title": "Samsung'a siber saldırı: Çalışan bilgileri çalındı",
-      "url": "https://www.donanimhaber.com/samsung-a-siber-saldiri-calisan-bilgileri-calindi--214723"
+      "date": "28.12 14:50",
+      "ts": 1798458600,
+      "title": "Google, şifreleri korumak için Gemini’a yeni kısıtlamalar getiriyor",
+      "url": "https://www.donanimhaber.com/google-gemini-icin-yeni-kisitlamalar-getiriyor--214746"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "28.12 14:39",
-      "ts": 1798457976,
+      "date": "28.12 15:45",
+      "ts": 1798461914,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -68,16 +68,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "26.12 19:30",
-      "ts": 1798302600,
-      "title": "Avrupa'da siber saldırı alarmı: Enerji, telekomünikasyon ve kamu kurumları hedefte",
-      "url": "https://www.donanimhaber.com/avrupa-da-siber-saldiri-alarmi-kritik-altyapilar-hedefte--214687"
+      "date": "28.12 10:10",
+      "ts": 1798441800,
+      "title": "Samsung'a siber saldırı: Çalışan bilgileri çalındı",
+      "url": "https://www.donanimhaber.com/samsung-a-siber-saldiri-calisan-bilgileri-calindi--214723"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 14:39",
-      "ts": 1798457976,
+      "date": "28.12 15:45",
+      "ts": 1798461914,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -108,8 +108,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "28.12 14:39",
-      "ts": 1798457976,
+      "date": "28.12 15:45",
+      "ts": 1798461914,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -140,8 +140,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 14:39",
-      "ts": 1798457976,
+      "date": "28.12 15:45",
+      "ts": 1798461914,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -172,8 +172,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 14:39",
-      "ts": 1798457976,
+      "date": "28.12 15:45",
+      "ts": 1798461914,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -196,8 +196,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "28.12 14:39",
-      "ts": 1798457976,
+      "date": "28.12 15:45",
+      "ts": 1798461914,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -405,19 +405,11 @@
     },
     {
       "source": "Schneier on Security",
-      "tag": "Veri İhlali",
-      "date": "24.12 15:07",
-      "ts": 1798114067,
-      "title": "Anthropic’s 222 Cryptography Research Results",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
-    },
-    {
-      "source": "Graham Cluley",
-      "tag": "Phishing / IAM",
-      "date": "23.12 16:33",
-      "ts": 1798032790,
-      "title": "The job interview that led to Binance’s $6.3 billion crypto heist",
-      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist"
+      "tag": "Malware / APT",
+      "date": "28.12 15:04",
+      "ts": 1798459478,
+      "title": "Backdoor in Debian Linux",
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
     },
     {
       "source": "Talos Intelligence",
@@ -532,12 +524,12 @@
       "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
     },
     {
-      "source": "Graham Cluley",
-      "tag": "Threat Intel",
-      "date": "22.12 12:36",
-      "ts": 1797932185,
-      "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
-      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years"
+      "source": "Schneier on Security",
+      "tag": "Veri İhlali",
+      "date": "24.12 15:07",
+      "ts": 1798114067,
+      "title": "Anthropic’s 222 Cryptography Research Results",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
     },
     {
       "source": "Talos Intelligence",
@@ -644,14 +636,6 @@
       "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
     },
     {
-      "source": "Graham Cluley",
-      "tag": "Malware / APT",
-      "date": "17.12 10:27",
-      "ts": 1797492443,
-      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
-      "url": "https://grahamcluley.com/smashing-security-podcast-497/"
-    },
-    {
       "source": "Talos Intelligence",
       "tag": "Zero-Day / CVE",
       "date": "09.12 00:47",
@@ -732,14 +716,6 @@
       "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
     },
     {
-      "source": "Graham Cluley",
-      "tag": "Ransomware",
-      "date": "11.12 10:22",
-      "ts": 1796973751,
-      "title": "Emperador ransomware: What you need to know",
-      "url": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know"
-    },
-    {
       "source": "Talos Intelligence",
       "tag": "Phishing / IAM",
       "date": "03.12 14:00",
@@ -812,14 +788,6 @@
       "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
     },
     {
-      "source": "Graham Cluley",
-      "tag": "Zero-Day / CVE",
-      "date": "10.12 14:01",
-      "ts": 1796900517,
-      "title": "Smashing Security podcast #496: Did a router maker just burgle its own customers?",
-      "url": "https://grahamcluley.com/smashing-security-podcast-496/"
-    },
-    {
       "source": "Microsoft Security",
       "tag": "Phishing / IAM",
       "date": "14.12 21:45",
@@ -858,14 +826,6 @@
       "ts": 1796338813,
       "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
       "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
-    },
-    {
-      "source": "Graham Cluley",
-      "tag": "Threat Intel",
-      "date": "03.12 18:36",
-      "ts": 1796312191,
-      "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
-      "url": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/"
     },
     {
       "source": "CISA",
@@ -1107,8 +1067,8 @@
       "Krebs on Security": 3,
       "Malwarebytes": 4,
       "Unit 42": 9,
-      "Schneier on Security": 1,
-      "Graham Cluley": 6,
+      "Schneier on Security": 2,
+      "Graham Cluley": 0,
       "Talos Intelligence": 4,
       "Microsoft Security": 5,
       "Google Project Zero": 2,
