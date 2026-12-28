@@ -1,13 +1,13 @@
 {
-  "updated_at": "28.12.2026 08:54",
+  "updated_at": "28.12.2026 10:02",
   "tr": [
     {
       "source": "Siber Bülten",
       "tag": "Ransomware",
-      "date": "27.12 17:29",
-      "ts": 1798381742,
-      "title": "Film gibi haber: Ransomware grubu, Google araştırmacısının peşine kiralık katil mi taktı?",
-      "url": "https://siberbulten.com/siber-saldirilar-2/film-gibi-haber-ransomware-grubu-google-arastirmacisinin-basina-odul-mu-koydu/"
+      "date": "28.12 08:50",
+      "ts": 1798437000,
+      "title": "Fidye yazılım çetesi, Rusya’nın taşeronu mu oldu?",
+      "url": "https://siberbulten.com/siber-saldirilar-2/fidye-yazilim-cetesi-rusyanin-taseronu-mu-oldu/"
     },
     {
       "source": "Vietnam.vn",
@@ -52,18 +52,18 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "28.12 08:54",
-      "ts": 1798437289,
+      "date": "28.12 10:02",
+      "ts": 1798441369,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "27.12 16:24",
-      "ts": 1798377879,
-      "title": "27 Aralık Zafiyet Günlüğü: PaperCut sunucularındaki yamasız açıklar sömürülüyor",
-      "url": "https://siberbulten.com/teknik/aciklik/25-aralik-zafiyet-gunlugu-papercut-sunucularindaki-yamasiz-aciklar-somuruluyor/"
+      "tag": "Ransomware",
+      "date": "27.12 17:29",
+      "ts": 1798381742,
+      "title": "Film gibi haber: Ransomware grubu, Google araştırmacısının peşine kiralık katil mi taktı?",
+      "url": "https://siberbulten.com/siber-saldirilar-2/film-gibi-haber-ransomware-grubu-google-arastirmacisinin-basina-odul-mu-koydu/"
     },
     {
       "source": "Haber Hürriyeti",
@@ -92,18 +92,18 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 08:54",
-      "ts": 1798437289,
+      "date": "28.12 10:02",
+      "ts": 1798441369,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
     {
       "source": "Siber Bülten",
       "tag": "Zero-Day / CVE",
-      "date": "24.12 20:34",
-      "ts": 1798133697,
-      "title": "24 Aralık Zafiyet Günlüğü: Trellix HX cihazları sıfırıncı gün saldırısına uğradı",
-      "url": "https://siberbulten.com/teknik/aciklik/24-aralik-zafiyet-gunlugu-trellix-hx-cihazlari-sifirinci-gun-saldirisina-ugradi/"
+      "date": "27.12 16:24",
+      "ts": 1798377879,
+      "title": "27 Aralık Zafiyet Günlüğü: PaperCut sunucularındaki yamasız açıklar sömürülüyor",
+      "url": "https://siberbulten.com/teknik/aciklik/25-aralik-zafiyet-gunlugu-papercut-sunucularindaki-yamasiz-aciklar-somuruluyor/"
     },
     {
       "source": "TamgaTürk",
@@ -124,18 +124,18 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "28.12 08:54",
-      "ts": 1798437289,
+      "date": "28.12 10:02",
+      "ts": 1798441369,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "24.12 19:38",
-      "ts": 1798130305,
-      "title": "CEO, “küçük çaplı güvenlik hadisesi” dedi 13 milyon dolar çalındı",
-      "url": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 20:34",
+      "ts": 1798133697,
+      "title": "24 Aralık Zafiyet Günlüğü: Trellix HX cihazları sıfırıncı gün saldırısına uğradı",
+      "url": "https://siberbulten.com/teknik/aciklik/24-aralik-zafiyet-gunlugu-trellix-hx-cihazlari-sifirinci-gun-saldirisina-ugradi/"
     },
     {
       "source": "Diken",
@@ -156,18 +156,18 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 08:54",
-      "ts": 1798437289,
+      "date": "28.12 10:02",
+      "ts": 1798441369,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "23.12 17:46",
-      "ts": 1798037163,
-      "title": "23 Aralık Zafiyet Günlüğü: Ivanti bütün ITSM bulutunu kapattı",
-      "url": "https://siberbulten.com/teknik/aciklik/23-aralik-zafiyet-gunlugu-ivanti-butun-itsm-bulutunu-kapatti/"
+      "tag": "Ransomware",
+      "date": "24.12 19:38",
+      "ts": 1798130305,
+      "title": "CEO, “küçük çaplı güvenlik hadisesi” dedi 13 milyon dolar çalındı",
+      "url": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
     },
     {
       "source": "Manşet Haber",
@@ -188,18 +188,18 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 08:54",
-      "ts": 1798437289,
+      "date": "28.12 10:02",
+      "ts": 1798441369,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Siber Güvenlik",
-      "date": "23.12 09:02",
-      "ts": 1798005724,
-      "title": "Yeni Zelanda’da siber kıyamet alarmı: “Evde üç günlük erzak bulundurun”",
-      "url": "https://siberbulten.com/kritik-altyapi-guvenligi/yeni-zelanda-halktan-evde-uc-gunluk-erzak-ve-nakit-bulundurmasini-istedi/"
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 17:46",
+      "ts": 1798037163,
+      "title": "23 Aralık Zafiyet Günlüğü: Ivanti bütün ITSM bulutunu kapattı",
+      "url": "https://siberbulten.com/teknik/aciklik/23-aralik-zafiyet-gunlugu-ivanti-butun-itsm-bulutunu-kapatti/"
     },
     {
       "source": "Evrensel",
@@ -220,18 +220,18 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "28.12 08:54",
-      "ts": 1798437289,
+      "date": "28.12 10:02",
+      "ts": 1798441369,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "21.12 18:20",
-      "ts": 1797866416,
-      "title": "21 Aralık Zafiyet Günlüğü",
-      "url": "https://siberbulten.com/teknik/aciklik/21-aralik-zafiyet-gunlugu/"
+      "tag": "Siber Güvenlik",
+      "date": "23.12 09:02",
+      "ts": 1798005724,
+      "title": "Yeni Zelanda’da siber kıyamet alarmı: “Evde üç günlük erzak bulundurun”",
+      "url": "https://siberbulten.com/kritik-altyapi-guvenligi/yeni-zelanda-halktan-evde-uc-gunluk-erzak-ve-nakit-bulundurmasini-istedi/"
     },
     {
       "source": "Haber Antalya",
@@ -243,11 +243,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Siber Güvenlik",
-      "date": "21.12 11:06",
-      "ts": 1797840413,
-      "title": "Kimlik bilgilerim başkasının eline geçti, tehdit ediliyorum: Ne yapmalıyım?",
-      "url": "https://siberbulten.com/ihbar-hatti/kimlik-bilgilerim-baskasinin-eline-gecti-ne-yapmaliyim/"
+      "tag": "Zero-Day / CVE",
+      "date": "21.12 18:20",
+      "ts": 1797866416,
+      "title": "21 Aralık Zafiyet Günlüğü",
+      "url": "https://siberbulten.com/teknik/aciklik/21-aralik-zafiyet-gunlugu/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -260,10 +260,10 @@
     {
       "source": "Siber Bülten",
       "tag": "Siber Güvenlik",
-      "date": "21.12 09:48",
-      "ts": 1797835734,
-      "title": "“Siber Güvenlik Kümelenmesi kapandı” iddiasıyla ilgili bilmeniz gereken 6 şey",
-      "url": "https://siberbulten.com/sektorel/trky/siber-guvenlik-kumelenmesi-kapandi-iddiasiyla-ilgili-bilmeniz-gereken-6-sey/"
+      "date": "21.12 11:06",
+      "ts": 1797840413,
+      "title": "Kimlik bilgilerim başkasının eline geçti, tehdit ediliyorum: Ne yapmalıyım?",
+      "url": "https://siberbulten.com/ihbar-hatti/kimlik-bilgilerim-baskasinin-eline-gecti-ne-yapmaliyim/"
     },
     {
       "source": "Turkville",
@@ -275,11 +275,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "21.12 09:43",
-      "ts": 1797835399,
-      "title": "Ransomware grupları Türkiye’yi hedef almaya devam ediyor, iki şirket daha listede",
-      "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
+      "tag": "Siber Güvenlik",
+      "date": "21.12 09:48",
+      "ts": 1797835734,
+      "title": "“Siber Güvenlik Kümelenmesi kapandı” iddiasıyla ilgili bilmeniz gereken 6 şey",
+      "url": "https://siberbulten.com/sektorel/trky/siber-guvenlik-kumelenmesi-kapandi-iddiasiyla-ilgili-bilmeniz-gereken-6-sey/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -291,11 +291,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "19.12 09:38",
-      "ts": 1797662280,
-      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
-      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
+      "tag": "Ransomware",
+      "date": "21.12 09:43",
+      "ts": 1797835399,
+      "title": "Ransomware grupları Türkiye’yi hedef almaya devam ediyor, iki şirket daha listede",
+      "url": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
     },
     {
       "source": "ShiftDelete.Net",
@@ -308,10 +308,18 @@
     {
       "source": "Siber Bülten",
       "tag": "Zero-Day / CVE",
-      "date": "18.12 16:20",
-      "ts": 1797600051,
-      "title": "Zafiyet Günlüğü, 18 Aralık: Cisco ASA’daki 10 puanlık açık sahada sömürülüyor, Barracuda ESG’de Kasım’dan bu yana üçüncü sömürü",
-      "url": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
+      "date": "19.12 09:38",
+      "ts": 1797662280,
+      "title": "Siber felaketi durduran şirket meğer 0-day satıyormuş",
+      "url": "https://siberbulten.com/teknik/zararli-yazilim/siber-felaketi-durduran-sirket-meger-day-satiyormus/"
+    },
+    {
+      "source": "Borsatek",
+      "tag": "Ransomware",
+      "date": "23.12 23:21",
+      "ts": 1798057281,
+      "title": "Apple siber saldırı ve fidye tehdidi altında - Borsatek",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTnNZQ0JyMkljbVRoTHprQXRtdl9HRE1zbGZjOUJfWXhPV1lwRnZITHF2anJveGdfZ1pKR1drZzFQcWtKZkgtUXR3dy1mdDh3RkRKZWFxa1pWWGNTYlEzS2ZVSVBpYm95WnJKX05XWQ?oc=5"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -328,14 +336,6 @@
       "ts": 1798017672,
       "title": "LastPass kullanıcılarına LimoLane phishing saldırısı, hedefte ana parola ve MFA kodları - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGx5a2d2YW1nNlFKeUkxREVwei0wV3llWmRTQW1MRkZFTjJCM24zc1pLSXQ0NjBwZkRUZFJPd1lxX1I5QlhlS2pucEN4Wkl4SG9VcFdXRXVaMk0yWl9GSFhYaXg3QTdnSDhyR3ZGd0ttX2dmVE9tTTMtRDhDd0syWm1MWlRqS1B1Rjl5NUdmdkFta0NuOHZRQXpRUkxMVVUwY1lxeFhn?oc=5"
-    },
-    {
-      "source": "Pasquale Pillitteri",
-      "tag": "Veri İhlali",
-      "date": "21.12 20:21",
-      "ts": 1797873707,
-      "title": "AU10TIX veri ihlali Coinbase, Saxo ve Payoneer müşterilerini etkiledi - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0FSUjJMaDU5TFFjdXpQd1dZT3RIc2JUb1Q2N1RDS21hSTZyaGowYVcxUTJmMVhEcU5QZXdCdXg0Zk1PQktPei1aTk1NNGJ6SXhwNk8xMVZyZ3pzdlY0M0d0YU1lOFdJc0RzcEJvSVRUWmRUb0NWS3RQcGRjUWtyVlBPLTIwY2VtclNzeXFIOA?oc=5"
     }
   ],
   "en": [
@@ -349,11 +349,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "28.12 07:16",
-      "ts": 1798431380,
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+      "tag": "Malware / APT",
+      "date": "28.12 08:46",
+      "ts": 1798436815,
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
     },
     {
       "source": "BleepingComputer",
@@ -468,14 +468,6 @@
       "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html"
     },
     {
-      "source": "SANS ISC",
-      "tag": "Malware / APT",
-      "date": "22.12 09:48",
-      "ts": 1797922096,
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33648"
-    },
-    {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
       "date": "22.12 15:00",
@@ -485,11 +477,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Threat Intel",
-      "date": "28.12 06:49",
-      "ts": 1798429764,
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+      "tag": "Zero-Day / CVE",
+      "date": "28.12 07:16",
+      "ts": 1798431380,
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
     },
     {
       "source": "BleepingComputer",
@@ -588,14 +580,6 @@
       "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
     },
     {
-      "source": "SANS ISC",
-      "tag": "Zero-Day / CVE",
-      "date": "18.12 04:04",
-      "ts": 1797555860,
-      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33636"
-    },
-    {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
       "date": "18.12 15:00",
@@ -605,11 +589,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "28.12 06:04",
-      "ts": 1798427069,
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+      "tag": "Threat Intel",
+      "date": "28.12 06:49",
+      "ts": 1798429764,
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
     },
     {
       "source": "BleepingComputer",
@@ -701,11 +685,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Phishing / IAM",
-      "date": "26.12 01:10",
-      "ts": 1798236654,
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+      "tag": "Zero-Day / CVE",
+      "date": "28.12 06:04",
+      "ts": 1798427069,
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
     },
     {
       "source": "BleepingComputer",
@@ -789,11 +773,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Threat Intel",
-      "date": "25.12 21:28",
-      "ts": 1798223332,
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+      "tag": "Phishing / IAM",
+      "date": "26.12 01:10",
+      "ts": 1798236654,
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
     },
     {
       "source": "BleepingComputer",
@@ -861,11 +845,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "25.12 20:19",
-      "ts": 1798219161,
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+      "tag": "Threat Intel",
+      "date": "25.12 21:28",
+      "ts": 1798223332,
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
     },
     {
       "source": "SecurityWeek",
@@ -882,14 +866,6 @@
       "ts": 1797619106,
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
-    },
-    {
-      "source": "Help Net Security",
-      "tag": "Malware / APT",
-      "date": "23.12 11:08",
-      "ts": 1798013336,
-      "title": "Defending against agentic attacks without replacing your security stack",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/"
     },
     {
       "source": "Unit 42",
@@ -917,11 +893,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Malware / APT",
-      "date": "25.12 18:53",
-      "ts": 1798214027,
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+      "tag": "Zero-Day / CVE",
+      "date": "25.12 20:19",
+      "ts": 1798219161,
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
     },
     {
       "source": "Dark Reading",
@@ -950,10 +926,10 @@
     {
       "source": "The Hacker News",
       "tag": "Malware / APT",
-      "date": "25.12 13:01",
-      "ts": 1798192861,
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+      "date": "25.12 18:53",
+      "ts": 1798214027,
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
     },
     {
       "source": "Dark Reading",
@@ -981,11 +957,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "25.12 09:53",
-      "ts": 1798181614,
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+      "tag": "Malware / APT",
+      "date": "25.12 13:01",
+      "ts": 1798192861,
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
     },
     {
       "source": "Dark Reading",
@@ -1013,11 +989,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Veri İhlali",
-      "date": "25.12 09:09",
-      "ts": 1798178978,
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+      "tag": "Zero-Day / CVE",
+      "date": "25.12 09:53",
+      "ts": 1798181614,
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
     },
     {
       "source": "Dark Reading",
@@ -1037,11 +1013,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Malware / APT",
-      "date": "25.12 08:46",
-      "ts": 1798177588,
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+      "tag": "Veri İhlali",
+      "date": "25.12 09:09",
+      "ts": 1798178978,
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
     },
     {
       "source": "Dark Reading",
@@ -1061,11 +1037,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "24.12 19:02",
-      "ts": 1798128150,
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      "tag": "Malware / APT",
+      "date": "25.12 08:46",
+      "ts": 1798177588,
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
     },
     {
       "source": "Dark Reading",
@@ -1085,11 +1061,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Phishing / IAM",
-      "date": "24.12 17:09",
-      "ts": 1798121377,
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 19:02",
+      "ts": 1798128150,
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
     },
     {
       "source": "Dark Reading",
@@ -1109,11 +1085,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Malware / APT",
-      "date": "24.12 17:06",
-      "ts": 1798121180,
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+      "tag": "Phishing / IAM",
+      "date": "24.12 17:09",
+      "ts": 1798121377,
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
     },
     {
       "source": "Dark Reading",
@@ -1143,7 +1119,7 @@
       "Dark Reading": 14,
       "The Record": 1,
       "CyberScoop": 2,
-      "Help Net Security": 6,
+      "Help Net Security": 5,
       "Krebs on Security": 3,
       "Malwarebytes": 4,
       "Unit 42": 9,
@@ -1152,7 +1128,7 @@
       "Talos Intelligence": 4,
       "Microsoft Security": 5,
       "Google Project Zero": 2,
-      "SANS ISC": 2
+      "SANS ISC": 0
     }
   }
 }
