@@ -1,5 +1,5 @@
 {
-  "updated_at": "28.12.2026 15:45",
+  "updated_at": "28.12.2026 16:55",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -26,6 +26,14 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM29yVWtfUWZnamk0ZnpEVHd0VjNGY2R2d3BzejljZTE2X2pXRGRuUUZYUlhkUTZWM3dhUGxSR2tlQm1lbURrajhjRVZIcGpaaXNaZ2ptVmxvWDZwR3FOOUdYOEo3c1plUERwT1VYUU16Ym1GMzFhUWhpUDV6bk0zcjN6VXNuRXFiVUl3OERR?oc=5"
     },
     {
+      "source": "Webtekno",
+      "tag": "Siber Güvenlik",
+      "date": "28.12 16:29",
+      "ts": 1798464543,
+      "title": "Samsung’a Siber Saldırı: 1.625 Kişisel Bilgi Kaydı Ele Geçirildi",
+      "url": "https://www.webtekno.com/samsung-siber-saldiri-h231277.html"
+    },
+    {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
       "date": "28.12 14:50",
@@ -36,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "28.12 15:45",
-      "ts": 1798461914,
+      "date": "28.12 16:55",
+      "ts": 1798466144,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -76,8 +84,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 15:45",
-      "ts": 1798461914,
+      "date": "28.12 16:55",
+      "ts": 1798466144,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -108,8 +116,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "28.12 15:45",
-      "ts": 1798461914,
+      "date": "28.12 16:55",
+      "ts": 1798466144,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -140,8 +148,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 15:45",
-      "ts": 1798461914,
+      "date": "28.12 16:55",
+      "ts": 1798466144,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -172,8 +180,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "28.12 15:45",
-      "ts": 1798461914,
+      "date": "28.12 16:55",
+      "ts": 1798466144,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -196,8 +204,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "28.12 15:45",
-      "ts": 1798461914,
+      "date": "28.12 16:55",
+      "ts": 1798466144,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -412,6 +420,14 @@
       "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
     },
     {
+      "source": "Graham Cluley",
+      "tag": "Phishing / IAM",
+      "date": "23.12 16:33",
+      "ts": 1798032790,
+      "title": "The job interview that led to Binance’s $6.3 billion crypto heist",
+      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist"
+    },
+    {
       "source": "Talos Intelligence",
       "tag": "Zero-Day / CVE",
       "date": "11.12 04:30",
@@ -532,6 +548,14 @@
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
     },
     {
+      "source": "Graham Cluley",
+      "tag": "Threat Intel",
+      "date": "22.12 12:36",
+      "ts": 1797932185,
+      "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
+      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years"
+    },
+    {
       "source": "Talos Intelligence",
       "tag": "Zero-Day / CVE",
       "date": "10.12 03:22",
@@ -636,6 +660,14 @@
       "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
     },
     {
+      "source": "Graham Cluley",
+      "tag": "Malware / APT",
+      "date": "17.12 10:27",
+      "ts": 1797492443,
+      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+      "url": "https://grahamcluley.com/smashing-security-podcast-497/"
+    },
+    {
       "source": "Talos Intelligence",
       "tag": "Zero-Day / CVE",
       "date": "09.12 00:47",
@@ -716,6 +748,14 @@
       "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
     },
     {
+      "source": "Graham Cluley",
+      "tag": "Ransomware",
+      "date": "11.12 10:22",
+      "ts": 1796973751,
+      "title": "Emperador ransomware: What you need to know",
+      "url": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know"
+    },
+    {
       "source": "Talos Intelligence",
       "tag": "Phishing / IAM",
       "date": "03.12 14:00",
@@ -788,6 +828,14 @@
       "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
     },
     {
+      "source": "Graham Cluley",
+      "tag": "Zero-Day / CVE",
+      "date": "10.12 14:01",
+      "ts": 1796900517,
+      "title": "Smashing Security podcast #496: Did a router maker just burgle its own customers?",
+      "url": "https://grahamcluley.com/smashing-security-podcast-496/"
+    },
+    {
       "source": "Microsoft Security",
       "tag": "Phishing / IAM",
       "date": "14.12 21:45",
@@ -826,6 +874,14 @@
       "ts": 1796338813,
       "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
       "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+    },
+    {
+      "source": "Graham Cluley",
+      "tag": "Threat Intel",
+      "date": "03.12 18:36",
+      "ts": 1796312191,
+      "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
+      "url": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/"
     },
     {
       "source": "CISA",
@@ -1050,7 +1106,7 @@
       "Siber Bülten": 14,
       "Threatory TR": 0,
       "Google Haberler TR": 19,
-      "Webtekno": 0,
+      "Webtekno": 1,
       "ShiftDelete": 0,
       "DonanımHaber": 2,
       "Mynet": 6
@@ -1068,7 +1124,7 @@
       "Malwarebytes": 4,
       "Unit 42": 9,
       "Schneier on Security": 2,
-      "Graham Cluley": 0,
+      "Graham Cluley": 6,
       "Talos Intelligence": 4,
       "Microsoft Security": 5,
       "Google Project Zero": 2,
