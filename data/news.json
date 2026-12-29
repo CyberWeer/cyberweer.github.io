@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.12.2026 20:37",
+  "updated_at": "29.12.2026 21:39",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -36,8 +36,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "29.12 20:37",
-      "ts": 1798565840,
+      "date": "29.12 21:39",
+      "ts": 1798569579,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -76,8 +76,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "29.12 20:37",
-      "ts": 1798565840,
+      "date": "29.12 21:39",
+      "ts": 1798569579,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -108,8 +108,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "29.12 20:37",
-      "ts": 1798565840,
+      "date": "29.12 21:39",
+      "ts": 1798569579,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -140,8 +140,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "29.12 20:37",
-      "ts": 1798565840,
+      "date": "29.12 21:39",
+      "ts": 1798569579,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -164,8 +164,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "29.12 20:37",
-      "ts": 1798565840,
+      "date": "29.12 21:39",
+      "ts": 1798569579,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -188,8 +188,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 20:37",
-      "ts": 1798565840,
+      "date": "29.12 21:39",
+      "ts": 1798569579,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -333,11 +333,11 @@
     },
     {
       "source": "SecurityWeek",
-      "tag": "Zero-Day / CVE",
-      "date": "29.12 16:00",
-      "ts": 1798549219,
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+      "tag": "Veri İhlali",
+      "date": "29.12 20:58",
+      "ts": 1798567108,
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
     },
     {
       "source": "Dark Reading",
@@ -357,11 +357,11 @@
     },
     {
       "source": "CyberScoop",
-      "tag": "Veri İhlali",
-      "date": "29.12 18:34",
-      "ts": 1798558499,
-      "title": "Hackers breached Citrix’s cloud service for managing work devices",
-      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/"
+      "tag": "Malware / APT",
+      "date": "29.12 20:34",
+      "ts": 1798565659,
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+      "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
     },
     {
       "source": "Help Net Security",
@@ -470,10 +470,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 13:50",
-      "ts": 1798541400,
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+      "date": "29.12 16:00",
+      "ts": 1798549219,
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
     },
     {
       "source": "Dark Reading",
@@ -493,11 +493,11 @@
     },
     {
       "source": "CyberScoop",
-      "tag": "Zero-Day / CVE",
-      "date": "29.12 14:00",
-      "ts": 1798542000,
-      "title": "In 2027, the hardest part of remediation will be the fix itself",
-      "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/"
+      "tag": "Veri İhlali",
+      "date": "29.12 18:34",
+      "ts": 1798558499,
+      "title": "Hackers breached Citrix’s cloud service for managing work devices",
+      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/"
     },
     {
       "source": "Help Net Security",
@@ -590,10 +590,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 13:25",
-      "ts": 1798539943,
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+      "date": "29.12 13:50",
+      "ts": 1798541400,
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
     },
     {
       "source": "Dark Reading",
@@ -605,11 +605,11 @@
     },
     {
       "source": "CyberScoop",
-      "tag": "Advisory",
-      "date": "28.12 19:59",
-      "ts": 1798477153,
-      "title": "Google is putting crypto-cracking guardrails on Gemini",
-      "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/"
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 14:00",
+      "ts": 1798542000,
+      "title": "In 2027, the hardest part of remediation will be the fix itself",
+      "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/"
     },
     {
       "source": "Help Net Security",
@@ -694,10 +694,10 @@
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 11:42",
-      "ts": 1798533720,
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+      "date": "29.12 13:25",
+      "ts": 1798539943,
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
     },
     {
       "source": "Dark Reading",
@@ -709,11 +709,11 @@
     },
     {
       "source": "CyberScoop",
-      "tag": "Threat Intel",
-      "date": "23.12 21:15",
-      "ts": 1798049710,
-      "title": "House leaders press financial industry on quantum-era encryption",
-      "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/"
+      "tag": "Advisory",
+      "date": "28.12 19:59",
+      "ts": 1798477153,
+      "title": "Google is putting crypto-cracking guardrails on Gemini",
+      "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/"
     },
     {
       "source": "Help Net Security",
@@ -773,11 +773,11 @@
     },
     {
       "source": "SecurityWeek",
-      "tag": "Ransomware",
-      "date": "29.12 11:22",
-      "ts": 1798532566,
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 11:42",
+      "ts": 1798533720,
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
     },
     {
       "source": "Dark Reading",
@@ -786,6 +786,14 @@
       "ts": 1797624716,
       "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
       "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans"
+    },
+    {
+      "source": "CyberScoop",
+      "tag": "Threat Intel",
+      "date": "23.12 21:15",
+      "ts": 1798049710,
+      "title": "House leaders press financial industry on quantum-era encryption",
+      "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/"
     },
     {
       "source": "Unit 42",
@@ -826,6 +834,14 @@
       "ts": 1798517884,
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
       "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
+      "source": "SecurityWeek",
+      "tag": "Ransomware",
+      "date": "29.12 11:22",
+      "ts": 1798532566,
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
     },
     {
       "source": "Dark Reading",
@@ -1083,10 +1099,10 @@
       "CISA": 14,
       "The Hacker News": 14,
       "BleepingComputer": 2,
-      "SecurityWeek": 5,
+      "SecurityWeek": 6,
       "Dark Reading": 14,
       "The Record": 2,
-      "CyberScoop": 4,
+      "CyberScoop": 5,
       "Help Net Security": 4,
       "Krebs on Security": 3,
       "Malwarebytes": 3,
