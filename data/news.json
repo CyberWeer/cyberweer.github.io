@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 14:34",
+  "updated_at": "30.12.2026 15:40",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -26,14 +26,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM29yVWtfUWZnamk0ZnpEVHd0VjNGY2R2d3BzejljZTE2X2pXRGRuUUZYUlhkUTZWM3dhUGxSR2tlQm1lbURrajhjRVZIcGpaaXNaZ2ptVmxvWDZwR3FOOUdYOEo3c1plUERwT1VYUU16Ym1GMzFhUWhpUDV6bk0zcjN6VXNuRXFiVUl3OERR?oc=5"
     },
     {
-      "source": "Webtekno",
-      "tag": "Siber Güvenlik",
-      "date": "28.12 17:59",
-      "ts": 1798469998,
-      "title": "Google, Gemini Modellerinin Şifre Kırmasını Önleyecek Güvenlik Kalkanını Duyurdu",
-      "url": "https://www.webtekno.com/google-gemini-sifre-kirmasini-onleyecek-guvenlik-kalkani-h231325.html"
-    },
-    {
       "source": "ShiftDelete",
       "tag": "Zero-Day / CVE",
       "date": "30.12 06:48",
@@ -52,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "30.12 14:34",
-      "ts": 1798630465,
+      "date": "30.12 15:40",
+      "ts": 1798634402,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -84,8 +76,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "30.12 14:34",
-      "ts": 1798630465,
+      "date": "30.12 15:40",
+      "ts": 1798634402,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -116,8 +108,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "30.12 14:34",
-      "ts": 1798630465,
+      "date": "30.12 15:40",
+      "ts": 1798634402,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -148,8 +140,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "30.12 14:34",
-      "ts": 1798630465,
+      "date": "30.12 15:40",
+      "ts": 1798634402,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -172,8 +164,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "30.12 14:34",
-      "ts": 1798630465,
+      "date": "30.12 15:40",
+      "ts": 1798634402,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -196,8 +188,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "30.12 14:34",
-      "ts": 1798630465,
+      "date": "30.12 15:40",
+      "ts": 1798634402,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -325,11 +317,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "30.12 08:18",
-      "ts": 1798607925,
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+      "tag": "Phishing / IAM",
+      "date": "30.12 14:42",
+      "ts": 1798630968,
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
     },
     {
       "source": "BleepingComputer",
@@ -462,10 +454,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 19:11",
-      "ts": 1798560708,
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      "date": "30.12 08:18",
+      "ts": 1798607925,
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
     },
     {
       "source": "BleepingComputer",
@@ -582,10 +574,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 15:46",
-      "ts": 1798548399,
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      "date": "29.12 19:11",
+      "ts": 1798560708,
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
     },
     {
       "source": "BleepingComputer",
@@ -694,10 +686,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 15:31",
-      "ts": 1798547475,
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+      "date": "29.12 15:46",
+      "ts": 1798548399,
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
     },
     {
       "source": "BleepingComputer",
@@ -781,11 +773,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Advisory",
-      "date": "29.12 15:03",
-      "ts": 1798545785,
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 15:31",
+      "ts": 1798547475,
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
     },
     {
       "source": "BleepingComputer",
@@ -853,11 +845,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "29.12 10:50",
-      "ts": 1798530625,
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      "tag": "Advisory",
+      "date": "29.12 15:03",
+      "ts": 1798545785,
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
     },
     {
       "source": "SecurityWeek",
@@ -902,10 +894,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 07:18",
-      "ts": 1798517884,
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+      "date": "29.12 10:50",
+      "ts": 1798530625,
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
     },
     {
       "source": "Dark Reading",
@@ -933,11 +925,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Veri İhlali",
-      "date": "29.12 07:07",
-      "ts": 1798517264,
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 07:18",
+      "ts": 1798517884,
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
     },
     {
       "source": "Dark Reading",
@@ -966,10 +958,10 @@
     {
       "source": "The Hacker News",
       "tag": "Veri İhlali",
-      "date": "29.12 06:48",
-      "ts": 1798516120,
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+      "date": "29.12 07:07",
+      "ts": 1798517264,
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
     },
     {
       "source": "Dark Reading",
@@ -998,10 +990,10 @@
     {
       "source": "The Hacker News",
       "tag": "Veri İhlali",
-      "date": "29.12 06:18",
-      "ts": 1798514280,
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
+      "date": "29.12 06:48",
+      "ts": 1798516120,
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
     },
     {
       "source": "Dark Reading",
@@ -1029,11 +1021,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "28.12 20:00",
-      "ts": 1798477239,
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+      "tag": "Veri İhlali",
+      "date": "29.12 06:18",
+      "ts": 1798514280,
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
     },
     {
       "source": "Dark Reading",
@@ -1053,11 +1045,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Phishing / IAM",
-      "date": "28.12 19:09",
-      "ts": 1798474164,
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+      "tag": "Zero-Day / CVE",
+      "date": "28.12 20:00",
+      "ts": 1798477239,
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
     },
     {
       "source": "Dark Reading",
@@ -1077,11 +1069,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Malware / APT",
-      "date": "28.12 19:04",
-      "ts": 1798473890,
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+      "tag": "Phishing / IAM",
+      "date": "28.12 19:09",
+      "ts": 1798474164,
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
     },
     {
       "source": "Dark Reading",
@@ -1094,10 +1086,10 @@
     {
       "source": "The Hacker News",
       "tag": "Malware / APT",
-      "date": "28.12 18:47",
-      "ts": 1798472825,
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+      "date": "28.12 19:04",
+      "ts": 1798473890,
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
     },
     {
       "source": "Dark Reading",
@@ -1114,7 +1106,7 @@
       "Siber Bülten": 14,
       "Threatory TR": 0,
       "Google Haberler TR": 18,
-      "Webtekno": 1,
+      "Webtekno": 0,
       "ShiftDelete": 1,
       "DonanımHaber": 1,
       "Mynet": 6
