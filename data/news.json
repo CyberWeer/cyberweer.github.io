@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 01:30",
+  "updated_at": "31.12.2026 02:27",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "31.12 01:30",
-      "ts": 1798669833,
+      "date": "31.12 02:27",
+      "ts": 1798673234,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -84,8 +84,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "31.12 01:30",
-      "ts": 1798669833,
+      "date": "31.12 02:27",
+      "ts": 1798673234,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -116,8 +116,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "31.12 01:30",
-      "ts": 1798669833,
+      "date": "31.12 02:27",
+      "ts": 1798673234,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -140,8 +140,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "31.12 01:30",
-      "ts": 1798669833,
+      "date": "31.12 02:27",
+      "ts": 1798673234,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -164,8 +164,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "31.12 01:30",
-      "ts": 1798669833,
+      "date": "31.12 02:27",
+      "ts": 1798673234,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -188,8 +188,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "31.12 01:30",
-      "ts": 1798669833,
+      "date": "31.12 02:27",
+      "ts": 1798673234,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -325,11 +325,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Phishing / IAM",
-      "date": "30.12 19:31",
-      "ts": 1798648302,
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      "tag": "Threat Intel",
+      "date": "31.12 01:47",
+      "ts": 1798670848,
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
     },
     {
       "source": "SecurityWeek",
@@ -461,11 +461,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Malware / APT",
-      "date": "30.12 18:26",
-      "ts": 1798644378,
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+      "tag": "Phishing / IAM",
+      "date": "30.12 19:31",
+      "ts": 1798648302,
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
     },
     {
       "source": "SecurityWeek",
@@ -589,11 +589,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Threat Intel",
-      "date": "30.12 15:51",
-      "ts": 1798635112,
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+      "tag": "Malware / APT",
+      "date": "30.12 18:26",
+      "ts": 1798644378,
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
     },
     {
       "source": "SecurityWeek",
@@ -702,10 +702,10 @@
     {
       "source": "BleepingComputer",
       "tag": "Threat Intel",
-      "date": "30.12 11:14",
-      "ts": 1798618451,
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+      "date": "30.12 15:51",
+      "ts": 1798635112,
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
     },
     {
       "source": "SecurityWeek",
@@ -789,11 +789,11 @@
     },
     {
       "source": "BleepingComputer",
-      "tag": "Zero-Day / CVE",
-      "date": "29.12 23:36",
-      "ts": 1798576605,
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+      "tag": "Threat Intel",
+      "date": "30.12 11:14",
+      "ts": 1798618451,
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
     },
     {
       "source": "SecurityWeek",
@@ -854,10 +854,10 @@
     {
       "source": "BleepingComputer",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 22:17",
-      "ts": 1798571852,
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+      "date": "29.12 23:36",
+      "ts": 1798576605,
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
     },
     {
       "source": "SecurityWeek",
@@ -910,10 +910,10 @@
     {
       "source": "BleepingComputer",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 12:16",
-      "ts": 1798535792,
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+      "date": "29.12 22:17",
+      "ts": 1798571852,
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
     },
     {
       "source": "Dark Reading",
