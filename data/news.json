@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 21:37",
+  "updated_at": "30.12.2026 22:42",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "30.12 21:37",
-      "ts": 1798655872,
+      "date": "30.12 22:42",
+      "ts": 1798659737,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -84,8 +84,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "30.12 21:37",
-      "ts": 1798655872,
+      "date": "30.12 22:42",
+      "ts": 1798659737,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -116,8 +116,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "30.12 21:37",
-      "ts": 1798655872,
+      "date": "30.12 22:42",
+      "ts": 1798659737,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -148,8 +148,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "30.12 21:37",
-      "ts": 1798655872,
+      "date": "30.12 22:42",
+      "ts": 1798659737,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -172,8 +172,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "30.12 21:37",
-      "ts": 1798655872,
+      "date": "30.12 22:42",
+      "ts": 1798659737,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -196,8 +196,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "30.12 21:37",
-      "ts": 1798655872,
+      "date": "30.12 22:42",
+      "ts": 1798659737,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -242,22 +242,6 @@
       "url": "https://siberbulten.com/teknik/aciklik/25-aralik-zafiyet-gunlugu-papercut-sunucularindaki-yamasiz-aciklar-somuruluyor/"
     },
     {
-      "source": "Vietnam.vn",
-      "tag": "Siber Güvenlik",
-      "date": "25.12 12:30",
-      "ts": 1798191054,
-      "title": "Malezya siber güvenlik alarm seviyesini yükseltti ve kişisel veri korumasını güçlendirdi. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWZLV0phN2JCeFprYmp3ZEUxb0ZBSUdmaDEzUHZ4Y0JScnp3YndEcWUtOGlQY211eUE0R0NJTU5BaHJCTTV2RWc0Q2VxSWd6dFdCak9wZGd1QjluU2FobnoydUhxc3UyZ1JVOVgtYmFfeVBiSjRRT2RNclk2R0NWbjNuUVFJbFJLM09XX1R4MUV3d2VTQXo1b0NCVGRjZ1Bp?oc=5"
-    },
-    {
-      "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "24.12 20:34",
-      "ts": 1798133697,
-      "title": "24 Aralık Zafiyet Günlüğü: Trellix HX cihazları sıfırıncı gün saldırısına uğradı",
-      "url": "https://siberbulten.com/teknik/aciklik/24-aralik-zafiyet-gunlugu-trellix-hx-cihazlari-sifirinci-gun-saldirisina-ugradi/"
-    },
-    {
       "source": "Haber Hürriyeti",
       "tag": "Veri İhlali",
       "date": "25.12 12:23",
@@ -267,11 +251,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "24.12 19:38",
-      "ts": 1798130305,
-      "title": "CEO, “küçük çaplı güvenlik hadisesi” dedi 13 milyon dolar çalındı",
-      "url": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
+      "tag": "Zero-Day / CVE",
+      "date": "24.12 20:34",
+      "ts": 1798133697,
+      "title": "24 Aralık Zafiyet Günlüğü: Trellix HX cihazları sıfırıncı gün saldırısına uğradı",
+      "url": "https://siberbulten.com/teknik/aciklik/24-aralik-zafiyet-gunlugu-trellix-hx-cihazlari-sifirinci-gun-saldirisina-ugradi/"
     },
     {
       "source": "Diken",
@@ -283,11 +267,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "23.12 17:46",
-      "ts": 1798037163,
-      "title": "23 Aralık Zafiyet Günlüğü: Ivanti bütün ITSM bulutunu kapattı",
-      "url": "https://siberbulten.com/teknik/aciklik/23-aralik-zafiyet-gunlugu-ivanti-butun-itsm-bulutunu-kapatti/"
+      "tag": "Ransomware",
+      "date": "24.12 19:38",
+      "ts": 1798130305,
+      "title": "CEO, “küçük çaplı güvenlik hadisesi” dedi 13 milyon dolar çalındı",
+      "url": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
     },
     {
       "source": "Evrensel",
@@ -296,6 +280,14 @@
       "ts": 1798186440,
       "title": "Ekşi Sözlük’te 28 yıl sonra veri ihlali: Sızan ve güvende olan bilgiler açıklandı - Evrensel",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQXFjZk5JYnlxM09Zc3IxUHlXMUNqNXYzSkN2Q0RrZTByNHRFU2EzM3RFTUxOXzQ4X1JYSElCYXNFeVZLT1ctT1RFOGJmOUMxTzg5MG40blE2MVdlQzFsUWgtd1o0c0ZaQmFCYUJCX0t0U3pZTjFkYnFHbEwzVng3WDlFM21oV1EyUUR6TURxSnJKZGc4OUJpMElBSzBkcmJTT2Fpd0xRbTVkUkVxaXlMcWFGXzZKRWE3QlZZ?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Zero-Day / CVE",
+      "date": "23.12 17:46",
+      "ts": 1798037163,
+      "title": "23 Aralık Zafiyet Günlüğü: Ivanti bütün ITSM bulutunu kapattı",
+      "url": "https://siberbulten.com/teknik/aciklik/23-aralik-zafiyet-gunlugu-ivanti-butun-itsm-bulutunu-kapatti/"
     },
     {
       "source": "Haber Antalya",
@@ -312,16 +304,24 @@
       "ts": 1798139700,
       "title": "USPS siber saldırıyı doğruladı, The Cabal veri çaldığını öne sürüyor - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUh5S3ZHU3RJMFdOb0ZOUG40UlhSS1lGcmIySnE2cGVQc2ZVOVIwdGJfWklSWl84aW16UnJCQlNPbWNGa2NHSk5fdnFQQmtNenBrNkVzdEpvZWJxZUx2djF1ei1ITHRaYk4xbkpNZWhrT1RrQldzN2YzVXF1WDhjN0tIbUpVNTg4ZVR1WnFyT19oZw?oc=5"
+    },
+    {
+      "source": "Turkville",
+      "tag": "Veri İhlali",
+      "date": "24.12 20:37",
+      "ts": 1798133878,
+      "title": "IKEA Canada'da veri ihlali, kimler etkilendi - Turkville",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX1IyZWdoVkVYZzFtRWxuRXVjVDhkNnRTazU5YmU5bGdtbjRvSGdIelB5U01xSnViaFFnUldkVzZKbjBtZmJ5cE10cnlZejU4Tk92aDRvLUxJUjY1MlRZOWt1SE53bkFNVWM0ejFqWk5xVVNDZFZoVnd1UWdndkRMbVdlN3JsazBsbzBVNmZDaHRhOVFPZ0FCekFPOTd6T3JOS1JwRDJoV0VGUXM1cldHTW02NHhKb1FTSVhPdlJMZ01NUWZoaVlCeG5CaldfNGF0eXpaQQ?oc=5"
     }
   ],
   "en": [
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 15:00",
-      "ts": 1798545600,
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      "date": "30.12 15:00",
+      "ts": 1798632000,
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
     },
     {
       "source": "The Hacker News",
@@ -358,10 +358,10 @@
     {
       "source": "The Record",
       "tag": "Veri İhlali",
-      "date": "30.12 16:00",
-      "ts": 1798635600,
-      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+      "date": "30.12 21:30",
+      "ts": 1798655400,
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai"
     },
     {
       "source": "CyberScoop",
@@ -454,10 +454,10 @@
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "28.12 15:00",
-      "ts": 1798459200,
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      "date": "29.12 15:00",
+      "ts": 1798545600,
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
       "source": "The Hacker News",
@@ -490,6 +490,14 @@
       "ts": 1797975016,
       "title": "Identity Security 2027: Four Predictions and Recommendations",
       "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
+    },
+    {
+      "source": "The Record",
+      "tag": "Veri İhlali",
+      "date": "30.12 16:00",
+      "ts": 1798635600,
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
     },
     {
       "source": "CyberScoop",
@@ -574,10 +582,10 @@
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "22.12 15:00",
-      "ts": 1797940800,
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      "date": "28.12 15:00",
+      "ts": 1798459200,
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     },
     {
       "source": "The Hacker News",
@@ -686,10 +694,10 @@
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "18.12 15:00",
-      "ts": 1797595200,
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+      "date": "22.12 15:00",
+      "ts": 1797940800,
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     },
     {
       "source": "The Hacker News",
@@ -774,10 +782,10 @@
     {
       "source": "CISA",
       "tag": "Zero-Day / CVE",
-      "date": "17.12 15:00",
-      "ts": 1797508800,
-      "title": "Lantronix Inc. EDS5000",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+      "date": "18.12 15:00",
+      "ts": 1797595200,
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     },
     {
       "source": "The Hacker News",
@@ -848,8 +856,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "Tenda Technology Co. HG15",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
     },
     {
       "source": "The Hacker News",
@@ -904,8 +912,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "Inductive Automation Ignition",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
     },
     {
       "source": "The Hacker News",
@@ -944,8 +952,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "DPS Telecom NetGuardian832-G5",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
     },
     {
       "source": "The Hacker News",
@@ -976,8 +984,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "Crebri Technologies ERP",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
     },
     {
       "source": "The Hacker News",
@@ -1008,8 +1016,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
     },
     {
       "source": "The Hacker News",
@@ -1040,8 +1048,8 @@
       "tag": "Zero-Day / CVE",
       "date": "17.12 15:00",
       "ts": 1797508800,
-      "title": "LPD-MAX LPD-503",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
     },
     {
       "source": "The Hacker News",
@@ -1141,7 +1149,7 @@
       "BleepingComputer": 7,
       "SecurityWeek": 6,
       "Dark Reading": 14,
-      "The Record": 1,
+      "The Record": 2,
       "CyberScoop": 5,
       "Help Net Security": 4,
       "Krebs on Security": 3,
