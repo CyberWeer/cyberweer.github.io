@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 11:00",
+  "updated_at": "31.12.2026 12:13",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -10,12 +10,12 @@
       "url": "https://siberbulten.com/uluslararasi-iliskiler/abd/pentagondan-kritik-adim-siber-operasyonlar-icin-ozel-sirketlere-gorev-verecek/"
     },
     {
-      "source": "Meteora Web",
-      "tag": "Siber Güvenlik",
-      "date": "30.12 21:35",
-      "ts": 1798655754,
-      "title": "İtalya siber saldırılar – Ekim 2026'dan bu yana 1.422 olay - Meteora Web",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2RBUngzTlQ0Nlp0LU5OaEpWbGs5bnNJRGhVQThsR2d2TGw0ZVpzYUllZFpremdtcVhWb3BrbmFuLWVPZFZ4eUtScDVMajJTUHhTOHpQeEYzODV0MXpMMlNWNENpZVhON0c5RzlUX28tVHM4aTRTYmYzd0wxa011S1dlTGlMY0E?oc=5"
+      "source": "Pasquale Pillitteri",
+      "tag": "Veri İhlali",
+      "date": "31.12 11:55",
+      "ts": 1798707349,
+      "title": "Basecamp ve HEY veri ihlali, 76.000 hesabın bilgileri açığa çıktı - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMkpfNFM5NXl0QU85QUFHcG1Ib3lxRmxoaHlYb2FIRkEwNmxwRmI2SWFTOVZZaWUtMWdjTVhuNjRHQVNJZ0xWN3B0d0JFRm0xdTZIU19uenVTUXp2MWFnR3ZIM0k4dEliSzViQWtNTEo2WFBiLU5hekdZVVIzM3ZCaFNNc0lrbEE?oc=5"
     },
     {
       "source": "Çevre Gazetesi",
@@ -35,17 +35,17 @@
     },
     {
       "source": "DonanımHaber",
-      "tag": "Siber Güvenlik",
-      "date": "30.12 16:18",
-      "ts": 1798636680,
-      "title": "Avrupa’da bankalar siber güvenlik alarmına geçti",
-      "url": "https://www.donanimhaber.com/avrupa-da-bankalar-siber-guvenlik-alarmina-gecti--214842"
+      "tag": "Advisory",
+      "date": "31.12 11:00",
+      "ts": 1798704048,
+      "title": "Durum ciddi: NSA, savunmasız şifreleme algoritmalarını açıkladı",
+      "url": "https://www.donanimhaber.com/durum-ciddi-nsa-savunmasiz-sifreleme-algoritmalarini-acikladi--214870"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "31.12 11:00",
-      "ts": 1798704028,
+      "date": "31.12 12:13",
+      "ts": 1798708415,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -58,12 +58,12 @@
       "url": "https://siberbulten.com/teknik/aciklik/30-aralik-zafiyet-gunlugu-web-standartlari-kurulusu-w3cye-sizmada-kullanilan-acik-keve-girdi/"
     },
     {
-      "source": "Pasquale Pillitteri",
+      "source": "Meteora Web",
       "tag": "Siber Güvenlik",
-      "date": "30.12 11:15",
-      "ts": 1798618504,
-      "title": "Wyoming, yapay zekâ destekli siber saldırılar nedeniyle olağanüstü hal ilan etti - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3NObHkxODczallET1NiZVFDVlg5Rk1pN0hKcDgtcVJ1Y0I5QTNQN2tncUg3dy03SEpEbEVKVVQzUFBtbUhkczNHQU1pbzdZdGRkT183WWkwOFM4SkV0c1RVbmJaWUduM0k4ckV4a1ZXVVFyUklhQ20yckk5VHRoWnZHb2lCeEwtN3g4TUl6bWpqRFhldlE?oc=5"
+      "date": "30.12 21:35",
+      "ts": 1798655754,
+      "title": "İtalya siber saldırılar – Ekim 2026'dan bu yana 1.422 olay - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2RBUngzTlQ0Nlp0LU5OaEpWbGs5bnNJRGhVQThsR2d2TGw0ZVpzYUllZFpremdtcVhWb3BrbmFuLWVPZFZ4eUtScDVMajJTUHhTOHpQeEYzODV0MXpMMlNWNENpZVhON0c5RzlUX28tVHM4aTRTYmYzd0wxa011S1dlTGlMY0E?oc=5"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -76,16 +76,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "30.12 00:40",
-      "ts": 1798580400,
-      "title": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı",
-      "url": "https://www.donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824"
+      "date": "30.12 16:18",
+      "ts": 1798636680,
+      "title": "Avrupa’da bankalar siber güvenlik alarmına geçti",
+      "url": "https://www.donanimhaber.com/avrupa-da-bankalar-siber-guvenlik-alarmina-gecti--214842"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "31.12 11:00",
-      "ts": 1798704028,
+      "date": "31.12 12:13",
+      "ts": 1798708415,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -98,18 +98,26 @@
       "url": "https://siberbulten.com/uluslararasi-iliskiler/abd/artex-ve-nemesiisin-son-kurbani-abd-adalet-bakanligi-kolluk-kuvvetlerinin-bilgisi-calindi/"
     },
     {
-      "source": "Bugün Kıbrıs",
+      "source": "Pasquale Pillitteri",
       "tag": "Siber Güvenlik",
-      "date": "30.12 08:07",
-      "ts": 1798607278,
-      "title": "Kıbrıs’ın iki tarafında siber güvenlik alarmı: Yapay zeka dolandırıcılık riskini artırıyor - Bugün Kıbrıs",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVdaLW1GTExEWFNnRF9iWkx1dE5ncUFGRlpMM1hCakxnQk4tNjRMUUxCOTR1MFdCeE9ORmdYR3Zyd3poeEMzVzhvdmdRZXIwdjEyNlZYbUNJdWJRWVRSTmdRbk12WW1OZDRIUWhHTzZ1V1RWUnN4ekhYb3BhUzFVMTlydlJOR2FULVVWWjdqeXBjblBuZ0N4Ny1seHlMbk03RkN1QVFaUXRpOVY0eFNTd0Nrbw?oc=5"
+      "date": "30.12 11:15",
+      "ts": 1798618504,
+      "title": "Wyoming, yapay zekâ destekli siber saldırılar nedeniyle olağanüstü hal ilan etti - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3NObHkxODczallET1NiZVFDVlg5Rk1pN0hKcDgtcVJ1Y0I5QTNQN2tncUg3dy03SEpEbEVKVVQzUFBtbUhkczNHQU1pbzdZdGRkT183WWkwOFM4SkV0c1RVbmJaWUduM0k4ckV4a1ZXVVFyUklhQ20yckk5VHRoWnZHb2lCeEwtN3g4TUl6bWpqRFhldlE?oc=5"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "30.12 00:40",
+      "ts": 1798580400,
+      "title": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı",
+      "url": "https://www.donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "31.12 11:00",
-      "ts": 1798704028,
+      "date": "31.12 12:13",
+      "ts": 1798708415,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -122,18 +130,18 @@
       "url": "https://siberbulten.com/teknik/aciklik/29-aralik-zafiyet-gunlugu-halopsadaki-sifirinci-gun-acigi-sahada-somuruluyor/"
     },
     {
-      "source": "British Yaşam TV",
+      "source": "Bugün Kıbrıs",
       "tag": "Siber Güvenlik",
-      "date": "29.12 14:15",
-      "ts": 1798542900,
-      "title": "Vodafone’a Siber Saldırı: Müşteri Bilgileri Ele Geçirildi - British Yaşam TV",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94NHNDNXJBcENTeHhxQWo4MjJJZm5pVy1sYzlPQkxpNlVnaWRlbS1FX3c3ZkZaTlpKZ0ZBbW9RaXZVMkl2RFZTdWR3aFFLWUtXTDRvNjhrTHdiZ3dMaWJ0Qk4xNjR5N21zM1VhUkJR?oc=5"
+      "date": "30.12 08:07",
+      "ts": 1798607278,
+      "title": "Kıbrıs’ın iki tarafında siber güvenlik alarmı: Yapay zeka dolandırıcılık riskini artırıyor - Bugün Kıbrıs",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVdaLW1GTExEWFNnRF9iWkx1dE5ncUFGRlpMM1hCakxnQk4tNjRMUUxCOTR1MFdCeE9ORmdYR3Zyd3poeEMzVzhvdmdRZXIwdjEyNlZYbUNJdWJRWVRSTmdRbk12WW1OZDRIUWhHTzZ1V1RWUnN4ekhYb3BhUzFVMTlydlJOR2FULVVWWjdqeXBjblBuZ0N4Ny1seHlMbk03RkN1QVFaUXRpOVY0eFNTd0Nrbw?oc=5"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "31.12 11:00",
-      "ts": 1798704028,
+      "date": "31.12 12:13",
+      "ts": 1798708415,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -146,18 +154,18 @@
       "url": "https://siberbulten.com/siber-saldirilar-2/dikkat-ceza-oderken-kart-bilgilerinizi-caldirmayin/"
     },
     {
-      "source": "Canlı Gaste",
+      "source": "British Yaşam TV",
       "tag": "Siber Güvenlik",
-      "date": "29.12 11:05",
-      "ts": 1798531557,
-      "title": "GRAFİKLİ - Yapay zekayla siber saldırıların hızlanmasının kurumların güvenlik harcamalarını artırması bekleniyor - Canlı Gaste",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDVpSWFTWHhSRVd4SGV0VHlIWjNxVDFLWXNXYzR6eUVqdXNkcktRR2R0ZGV2RGkzdW5ZcGFlNHdXRXRONWNianB3Q1RILWRqWUpadDlncFRsaDJTVll5d0JtdkNYWTF4cjFEVktIdWtBci16RHNsc2FJeWI1TEFGU0ZIcGp3RDlRQ3BGNlNOZ210SmZLdHd0RUtka2o3M00yQURCd0ZaT2I1dXJyUlZ3UDJwYUxKcW1kSkhXT3ZIcjZqMUpEMENubWMzemhmeFJEeU8xOTBYNFhEa2xPaWc?oc=5"
+      "date": "29.12 14:15",
+      "ts": 1798542900,
+      "title": "Vodafone’a Siber Saldırı: Müşteri Bilgileri Ele Geçirildi - British Yaşam TV",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94NHNDNXJBcENTeHhxQWo4MjJJZm5pVy1sYzlPQkxpNlVnaWRlbS1FX3c3ZkZaTlpKZ0ZBbW9RaXZVMkl2RFZTdWR3aFFLWUtXTDRvNjhrTHdiZ3dMaWJ0Qk4xNjR5N21zM1VhUkJR?oc=5"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "31.12 11:00",
-      "ts": 1798704028,
+      "date": "31.12 12:13",
+      "ts": 1798708415,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -170,18 +178,18 @@
       "url": "https://siberbulten.com/sektorel/trky/turkiyenin-siber-guvenlik-fotografi-iki-kurumdan-biri-kendini-oldugundan-daha-hazir-saniyor/"
     },
     {
-      "source": "Turkville",
+      "source": "Canlı Gaste",
       "tag": "Siber Güvenlik",
-      "date": "29.12 00:01",
-      "ts": 1798491661,
-      "title": "Rogers Müşteri Bilgileri Sızdı: Siber İhlal - Turkville",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEpxQ2xDb3d3cWVYSnFORlF3ZTVkd1RiOXRhcy00WDZVTmVHbmgxSzFDRkRMazRIVWVFSW0teTZWOFhCTEdRd1lCckxwT2drbXN6WnppQWctUmlGdk1rQnpkUnBnTVQwMkx3RE9qSUZ6ODljakFoNG5uV0lXWGo4MHZidnZHMGV3MWc?oc=5"
+      "date": "29.12 11:05",
+      "ts": 1798531557,
+      "title": "GRAFİKLİ - Yapay zekayla siber saldırıların hızlanmasının kurumların güvenlik harcamalarını artırması bekleniyor - Canlı Gaste",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDVpSWFTWHhSRVd4SGV0VHlIWjNxVDFLWXNXYzR6eUVqdXNkcktRR2R0ZGV2RGkzdW5ZcGFlNHdXRXRONWNianB3Q1RILWRqWUpadDlncFRsaDJTVll5d0JtdkNYWTF4cjFEVktIdWtBci16RHNsc2FJeWI1TEFGU0ZIcGp3RDlRQ3BGNlNOZ210SmZLdHd0RUtka2o3M00yQURCd0ZaT2I1dXJyUlZ3UDJwYUxKcW1kSkhXT3ZIcjZqMUpEMENubWMzemhmeFJEeU8xOTBYNFhEa2xPaWc?oc=5"
     },
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "31.12 11:00",
-      "ts": 1798704028,
+      "date": "31.12 12:13",
+      "ts": 1798708415,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -194,6 +202,22 @@
       "url": "https://siberbulten.com/teknik/aciklik/28-aralik-zafiyet-gunlugu-vimde-acilan-metin-dosyasi-komut-calistirabiliyor/"
     },
     {
+      "source": "Turkville",
+      "tag": "Siber Güvenlik",
+      "date": "29.12 00:01",
+      "ts": 1798491661,
+      "title": "Rogers Müşteri Bilgileri Sızdı: Siber İhlal - Turkville",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEpxQ2xDb3d3cWVYSnFORlF3ZTVkd1RiOXRhcy00WDZVTmVHbmgxSzFDRkRMazRIVWVFSW0teTZWOFhCTEdRd1lCckxwT2drbXN6WnppQWctUmlGdk1rQnpkUnBnTVQwMkx3RE9qSUZ6ODljakFoNG5uV0lXWGo4MHZidnZHMGV3MWc?oc=5"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Ransomware",
+      "date": "28.12 08:50",
+      "ts": 1798437000,
+      "title": "Fidye yazılım çetesi, Rusya’nın taşeronu mu oldu?",
+      "url": "https://siberbulten.com/siber-saldirilar-2/fidye-yazilim-cetesi-rusyanin-taseronu-mu-oldu/"
+    },
+    {
       "source": "Pasquale Pillitteri",
       "tag": "Phishing / IAM",
       "date": "28.12 12:10",
@@ -204,10 +228,10 @@
     {
       "source": "Siber Bülten",
       "tag": "Ransomware",
-      "date": "28.12 08:50",
-      "ts": 1798437000,
-      "title": "Fidye yazılım çetesi, Rusya’nın taşeronu mu oldu?",
-      "url": "https://siberbulten.com/siber-saldirilar-2/fidye-yazilim-cetesi-rusyanin-taseronu-mu-oldu/"
+      "date": "27.12 17:29",
+      "ts": 1798381742,
+      "title": "Film gibi haber: Ransomware grubu, Google araştırmacısının peşine kiralık katil mi taktı?",
+      "url": "https://siberbulten.com/siber-saldirilar-2/film-gibi-haber-ransomware-grubu-google-arastirmacisinin-basina-odul-mu-koydu/"
     },
     {
       "source": "Turkville",
@@ -219,11 +243,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "27.12 17:29",
-      "ts": 1798381742,
-      "title": "Film gibi haber: Ransomware grubu, Google araştırmacısının peşine kiralık katil mi taktı?",
-      "url": "https://siberbulten.com/siber-saldirilar-2/film-gibi-haber-ransomware-grubu-google-arastirmacisinin-basina-odul-mu-koydu/"
+      "tag": "Zero-Day / CVE",
+      "date": "27.12 16:24",
+      "ts": 1798377879,
+      "title": "27 Aralık Zafiyet Günlüğü: PaperCut sunucularındaki yamasız açıklar sömürülüyor",
+      "url": "https://siberbulten.com/teknik/aciklik/25-aralik-zafiyet-gunlugu-papercut-sunucularindaki-yamasiz-aciklar-somuruluyor/"
     },
     {
       "source": "Haber Hürriyeti",
@@ -236,10 +260,10 @@
     {
       "source": "Siber Bülten",
       "tag": "Zero-Day / CVE",
-      "date": "27.12 16:24",
-      "ts": 1798377879,
-      "title": "27 Aralık Zafiyet Günlüğü: PaperCut sunucularındaki yamasız açıklar sömürülüyor",
-      "url": "https://siberbulten.com/teknik/aciklik/25-aralik-zafiyet-gunlugu-papercut-sunucularindaki-yamasiz-aciklar-somuruluyor/"
+      "date": "24.12 20:34",
+      "ts": 1798133697,
+      "title": "24 Aralık Zafiyet Günlüğü: Trellix HX cihazları sıfırıncı gün saldırısına uğradı",
+      "url": "https://siberbulten.com/teknik/aciklik/24-aralik-zafiyet-gunlugu-trellix-hx-cihazlari-sifirinci-gun-saldirisina-ugradi/"
     },
     {
       "source": "Diken",
@@ -251,11 +275,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "24.12 20:34",
-      "ts": 1798133697,
-      "title": "24 Aralık Zafiyet Günlüğü: Trellix HX cihazları sıfırıncı gün saldırısına uğradı",
-      "url": "https://siberbulten.com/teknik/aciklik/24-aralik-zafiyet-gunlugu-trellix-hx-cihazlari-sifirinci-gun-saldirisina-ugradi/"
+      "tag": "Ransomware",
+      "date": "24.12 19:38",
+      "ts": 1798130305,
+      "title": "CEO, “küçük çaplı güvenlik hadisesi” dedi 13 milyon dolar çalındı",
+      "url": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
     },
     {
       "source": "Evrensel",
@@ -264,14 +288,6 @@
       "ts": 1798186440,
       "title": "Ekşi Sözlük’te 28 yıl sonra veri ihlali: Sızan ve güvende olan bilgiler açıklandı - Evrensel",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQXFjZk5JYnlxM09Zc3IxUHlXMUNqNXYzSkN2Q0RrZTByNHRFU2EzM3RFTUxOXzQ4X1JYSElCYXNFeVZLT1ctT1RFOGJmOUMxTzg5MG40blE2MVdlQzFsUWgtd1o0c0ZaQmFCYUJCX0t0U3pZTjFkYnFHbEwzVng3WDlFM21oV1EyUUR6TURxSnJKZGc4OUJpMElBSzBkcmJTT2Fpd0xRbTVkUkVxaXlMcWFGXzZKRWE3QlZZ?oc=5"
-    },
-    {
-      "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "24.12 19:38",
-      "ts": 1798130305,
-      "title": "CEO, “küçük çaplı güvenlik hadisesi” dedi 13 milyon dolar çalındı",
-      "url": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
     },
     {
       "source": "Haber Antalya",
@@ -288,14 +304,6 @@
       "ts": 1798139700,
       "title": "USPS siber saldırıyı doğruladı, The Cabal veri çaldığını öne sürüyor - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUh5S3ZHU3RJMFdOb0ZOUG40UlhSS1lGcmIySnE2cGVQc2ZVOVIwdGJfWklSWl84aW16UnJCQlNPbWNGa2NHSk5fdnFQQmtNenBrNkVzdEpvZWJxZUx2djF1ei1ITHRaYk4xbkpNZWhrT1RrQldzN2YzVXF1WDhjN0tIbUpVNTg4ZVR1WnFyT19oZw?oc=5"
-    },
-    {
-      "source": "Turkville",
-      "tag": "Veri İhlali",
-      "date": "24.12 20:37",
-      "ts": 1798133878,
-      "title": "IKEA Canada'da veri ihlali, kimler etkilendi - Turkville",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX1IyZWdoVkVYZzFtRWxuRXVjVDhkNnRTazU5YmU5bGdtbjRvSGdIelB5U01xSnViaFFnUldkVzZKbjBtZmJ5cE10cnlZejU4Tk92aDRvLUxJUjY1MlRZOWt1SE53bkFNVWM0ejFqWk5xVVNDZFZoVnd1UWdndkRMbVdlN3JsazBsbzBVNmZDaHRhOVFPZ0FCekFPOTd6T3JOS1JwRDJoV0VGUXM1cldHTW02NHhKb1FTSVhPdlJMZ01NUWZoaVlCeG5CaldfNGF0eXpaQQ?oc=5"
     }
   ],
   "en": [
@@ -309,27 +317,27 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Advisory",
-      "date": "31.12 05:17",
-      "ts": 1798683470,
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      "tag": "Zero-Day / CVE",
+      "date": "31.12 11:48",
+      "ts": 1798706915,
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
     },
     {
       "source": "BleepingComputer",
-      "tag": "Threat Intel",
-      "date": "31.12 01:47",
-      "ts": 1798670848,
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+      "tag": "Zero-Day / CVE",
+      "date": "31.12 11:15",
+      "ts": 1798704923,
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
     },
     {
       "source": "SecurityWeek",
-      "tag": "Zero-Day / CVE",
-      "date": "30.12 20:34",
-      "ts": 1798652073,
-      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
-      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+      "tag": "Threat Intel",
+      "date": "31.12 11:33",
+      "ts": 1798705999,
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
     },
     {
       "source": "Dark Reading",
@@ -445,27 +453,27 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "30.12 18:18",
-      "ts": 1798643938,
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      "tag": "Advisory",
+      "date": "31.12 05:17",
+      "ts": 1798683470,
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
     },
     {
       "source": "BleepingComputer",
-      "tag": "Phishing / IAM",
-      "date": "30.12 19:31",
-      "ts": 1798648302,
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      "tag": "Threat Intel",
+      "date": "31.12 01:47",
+      "ts": 1798670848,
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
     },
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "30.12 11:22",
-      "ts": 1798618962,
-      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+      "date": "30.12 20:34",
+      "ts": 1798652073,
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
     },
     {
       "source": "Dark Reading",
@@ -574,26 +582,26 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "30.12 18:07",
-      "ts": 1798643246,
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+      "date": "30.12 18:18",
+      "ts": 1798643938,
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
     },
     {
       "source": "BleepingComputer",
-      "tag": "Malware / APT",
-      "date": "30.12 18:26",
-      "ts": 1798644378,
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+      "tag": "Phishing / IAM",
+      "date": "30.12 19:31",
+      "ts": 1798648302,
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
     },
     {
       "source": "SecurityWeek",
-      "tag": "Veri İhlali",
-      "date": "29.12 20:58",
-      "ts": 1798567108,
-      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+      "tag": "Zero-Day / CVE",
+      "date": "30.12 11:22",
+      "ts": 1798618962,
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
     },
     {
       "source": "Dark Reading",
@@ -685,27 +693,27 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Phishing / IAM",
-      "date": "30.12 14:42",
-      "ts": 1798630968,
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+      "tag": "Zero-Day / CVE",
+      "date": "30.12 18:07",
+      "ts": 1798643246,
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
     },
     {
       "source": "BleepingComputer",
-      "tag": "Threat Intel",
-      "date": "30.12 15:51",
-      "ts": 1798635112,
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+      "tag": "Malware / APT",
+      "date": "30.12 18:26",
+      "ts": 1798644378,
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
     },
     {
       "source": "SecurityWeek",
-      "tag": "Zero-Day / CVE",
-      "date": "29.12 16:00",
-      "ts": 1798549219,
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+      "tag": "Veri İhlali",
+      "date": "29.12 20:58",
+      "ts": 1798567108,
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
     },
     {
       "source": "Dark Reading",
@@ -765,27 +773,27 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "30.12 08:18",
-      "ts": 1798607925,
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+      "tag": "Phishing / IAM",
+      "date": "30.12 14:42",
+      "ts": 1798630968,
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
     },
     {
       "source": "BleepingComputer",
       "tag": "Threat Intel",
-      "date": "30.12 11:14",
-      "ts": 1798618451,
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+      "date": "30.12 15:51",
+      "ts": 1798635112,
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
     },
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 13:50",
-      "ts": 1798541400,
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+      "date": "29.12 16:00",
+      "ts": 1798549219,
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
     },
     {
       "source": "Dark Reading",
@@ -830,26 +838,26 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 19:11",
-      "ts": 1798560708,
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      "date": "30.12 08:18",
+      "ts": 1798607925,
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
     },
     {
       "source": "BleepingComputer",
-      "tag": "Zero-Day / CVE",
-      "date": "29.12 23:36",
-      "ts": 1798576605,
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+      "tag": "Threat Intel",
+      "date": "30.12 11:14",
+      "ts": 1798618451,
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
     },
     {
       "source": "SecurityWeek",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 13:25",
-      "ts": 1798539943,
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+      "date": "29.12 13:50",
+      "ts": 1798541400,
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
     },
     {
       "source": "Dark Reading",
@@ -886,18 +894,18 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 15:46",
-      "ts": 1798548399,
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      "date": "29.12 19:11",
+      "ts": 1798560708,
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
     },
     {
       "source": "BleepingComputer",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 22:17",
-      "ts": 1798571852,
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+      "date": "29.12 23:36",
+      "ts": 1798576605,
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
     },
     {
       "source": "Dark Reading",
@@ -926,10 +934,18 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 15:31",
-      "ts": 1798547475,
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+      "date": "29.12 15:46",
+      "ts": 1798548399,
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+      "source": "BleepingComputer",
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 22:17",
+      "ts": 1798571852,
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
     },
     {
       "source": "Dark Reading",
@@ -957,11 +973,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Advisory",
-      "date": "29.12 15:03",
-      "ts": 1798545785,
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 15:31",
+      "ts": 1798547475,
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
     },
     {
       "source": "Dark Reading",
@@ -989,11 +1005,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "29.12 10:50",
-      "ts": 1798530625,
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      "tag": "Advisory",
+      "date": "29.12 15:03",
+      "ts": 1798545785,
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
     },
     {
       "source": "Dark Reading",
@@ -1014,10 +1030,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 07:18",
-      "ts": 1798517884,
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+      "date": "29.12 10:50",
+      "ts": 1798530625,
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
     },
     {
       "source": "Dark Reading",
@@ -1037,11 +1053,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Veri İhlali",
-      "date": "29.12 07:07",
-      "ts": 1798517264,
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 07:18",
+      "ts": 1798517884,
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
     },
     {
       "source": "Dark Reading",
@@ -1062,10 +1078,10 @@
     {
       "source": "The Hacker News",
       "tag": "Veri İhlali",
-      "date": "29.12 06:48",
-      "ts": 1798516120,
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+      "date": "29.12 07:07",
+      "ts": 1798517264,
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
     },
     {
       "source": "Dark Reading",
@@ -1078,10 +1094,10 @@
     {
       "source": "The Hacker News",
       "tag": "Veri İhlali",
-      "date": "29.12 06:18",
-      "ts": 1798514280,
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
+      "date": "29.12 06:48",
+      "ts": 1798516120,
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
     },
     {
       "source": "Dark Reading",
@@ -1100,13 +1116,13 @@
       "Google Haberler TR": 16,
       "Webtekno": 0,
       "ShiftDelete": 1,
-      "DonanımHaber": 2,
+      "DonanımHaber": 3,
       "Mynet": 6
     },
     "en": {
       "CISA": 14,
       "The Hacker News": 14,
-      "BleepingComputer": 7,
+      "BleepingComputer": 8,
       "SecurityWeek": 6,
       "Dark Reading": 14,
       "The Record": 2,
