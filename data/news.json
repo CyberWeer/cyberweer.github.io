@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 17:23",
+  "updated_at": "31.12.2026 18:14",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "31.12 17:23",
-      "ts": 1798726987,
+      "date": "31.12 18:14",
+      "ts": 1798730066,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -92,8 +92,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "31.12 17:23",
-      "ts": 1798726987,
+      "date": "31.12 18:14",
+      "ts": 1798730066,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -124,8 +124,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "31.12 17:23",
-      "ts": 1798726987,
+      "date": "31.12 18:14",
+      "ts": 1798730066,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -148,8 +148,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "31.12 17:23",
-      "ts": 1798726987,
+      "date": "31.12 18:14",
+      "ts": 1798730066,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -172,8 +172,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "31.12 17:23",
-      "ts": 1798726987,
+      "date": "31.12 18:14",
+      "ts": 1798730066,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -196,8 +196,8 @@
     {
       "source": "Mynet",
       "tag": "Zero-Day / CVE",
-      "date": "31.12 17:23",
-      "ts": 1798726987,
+      "date": "31.12 18:14",
+      "ts": 1798730066,
       "title": "Siber Güvenlik Başkanlığınca kritik güvenlik zafiyetlerine karşı ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317994"
     },
@@ -357,11 +357,11 @@
     },
     {
       "source": "The Record",
-      "tag": "Threat Intel",
-      "date": "31.12 01:00",
-      "ts": 1798668000,
-      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
-      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+      "tag": "Ransomware",
+      "date": "31.12 17:37",
+      "ts": 1798727820,
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
     },
     {
       "source": "CyberScoop",
@@ -397,11 +397,11 @@
     },
     {
       "source": "Unit 42",
-      "tag": "Malware / APT",
-      "date": "28.12 18:00",
-      "ts": 1798470014,
-      "title": "Abuse With RMMs: The Needle in a Haystack",
-      "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+      "tag": "Phishing / IAM",
+      "date": "31.12 18:00",
+      "ts": 1798729231,
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
     },
     {
       "source": "Schneier on Security",
@@ -492,6 +492,14 @@
       "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
     },
     {
+      "source": "The Record",
+      "tag": "Threat Intel",
+      "date": "31.12 01:00",
+      "ts": 1798668000,
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+    },
+    {
       "source": "CyberScoop",
       "tag": "Zero-Day / CVE",
       "date": "31.12 14:00",
@@ -525,11 +533,11 @@
     },
     {
       "source": "Unit 42",
-      "tag": "Threat Intel",
-      "date": "23.12 02:00",
-      "ts": 1797980448,
-      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+      "tag": "Malware / APT",
+      "date": "28.12 18:00",
+      "ts": 1798470014,
+      "title": "Abuse With RMMs: The Needle in a Haystack",
+      "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
     },
     {
       "source": "Schneier on Security",
@@ -645,11 +653,11 @@
     },
     {
       "source": "Unit 42",
-      "tag": "Phishing / IAM",
-      "date": "18.12 18:00",
-      "ts": 1797606021,
-      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
-      "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+      "tag": "Threat Intel",
+      "date": "23.12 02:00",
+      "ts": 1797980448,
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
     },
     {
       "source": "Schneier on Security",
@@ -742,10 +750,10 @@
     {
       "source": "Unit 42",
       "tag": "Phishing / IAM",
-      "date": "17.12 02:00",
-      "ts": 1797462045,
-      "title": "The Future of OAuth Threats",
-      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
+      "date": "18.12 18:00",
+      "ts": 1797606021,
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
     },
     {
       "source": "Graham Cluley",
@@ -821,11 +829,11 @@
     },
     {
       "source": "Unit 42",
-      "tag": "Malware / APT",
-      "date": "15.12 18:00",
-      "ts": 1797346808,
-      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
+      "tag": "Phishing / IAM",
+      "date": "17.12 02:00",
+      "ts": 1797462045,
+      "title": "The Future of OAuth Threats",
+      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
     },
     {
       "source": "Graham Cluley",
@@ -885,11 +893,11 @@
     },
     {
       "source": "Unit 42",
-      "tag": "Zero-Day / CVE",
-      "date": "11.12 21:38",
-      "ts": 1797014309,
-      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
-      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+      "tag": "Malware / APT",
+      "date": "15.12 18:00",
+      "ts": 1797346808,
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
     },
     {
       "source": "Graham Cluley",
@@ -941,11 +949,11 @@
     },
     {
       "source": "Unit 42",
-      "tag": "Phishing / IAM",
-      "date": "04.12 02:00",
-      "ts": 1796338813,
-      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
-      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+      "tag": "Zero-Day / CVE",
+      "date": "11.12 21:38",
+      "ts": 1797014309,
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
     },
     {
       "source": "CISA",
@@ -981,11 +989,11 @@
     },
     {
       "source": "Unit 42",
-      "tag": "Malware / APT",
-      "date": "03.12 02:00",
-      "ts": 1796252438,
-      "title": "Perspectives on the Cryptographic Threat Horizon",
-      "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
+      "tag": "Phishing / IAM",
+      "date": "04.12 02:00",
+      "ts": 1796338813,
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
     },
     {
       "source": "CISA",
@@ -1013,11 +1021,11 @@
     },
     {
       "source": "Unit 42",
-      "tag": "Ransomware",
-      "date": "02.12 18:00",
-      "ts": 1796223642,
-      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+      "tag": "Malware / APT",
+      "date": "03.12 02:00",
+      "ts": 1796252438,
+      "title": "Perspectives on the Cryptographic Threat Horizon",
+      "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
     },
     {
       "source": "CISA",
@@ -1149,7 +1157,7 @@
       "BleepingComputer": 8,
       "SecurityWeek": 6,
       "Dark Reading": 14,
-      "The Record": 1,
+      "The Record": 2,
       "CyberScoop": 7,
       "Help Net Security": 3,
       "Krebs on Security": 3,
