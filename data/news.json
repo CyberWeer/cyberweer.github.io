@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027 18:15",
+  "updated_at": "01.01.2027 19:13",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -36,16 +36,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "31.12 23:35",
-      "ts": 1798749300,
-      "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
-      "url": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907"
+      "date": "01.01 18:30",
+      "ts": 1798817400,
+      "title": "Avukatların kullandığı Yargı PRO hacklendiği iddia edildi: Bazı veriler ele geçirildi",
+      "url": "https://www.donanimhaber.com/yargi-pro-hacklendigi-iddia-edildi-bazi-veriler-ele-gecirildi--214916"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "01.01 18:15",
-      "ts": 1798816556,
+      "date": "01.01 19:13",
+      "ts": 1798819992,
       "title": "ABD'nin Virginia eyaletinde siber saldırılar nedeniyle OHAL ilan edildi",
       "url": "https://www.mynet.com/haber/abd-nin-virginia-eyaletinde-siber-saldirilar-nedeniyle-ohal-ilan-edildi-110107327379"
     },
@@ -76,16 +76,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "31.12 22:49",
-      "ts": 1798746540,
-      "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
-      "url": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905"
+      "date": "31.12 23:35",
+      "ts": 1798749300,
+      "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
+      "url": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "01.01 18:15",
-      "ts": 1798816556,
+      "date": "01.01 19:13",
+      "ts": 1798819992,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -108,16 +108,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "31.12 19:29",
-      "ts": 1798734540,
-      "title": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
-      "url": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883"
+      "date": "31.12 22:49",
+      "ts": 1798746540,
+      "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+      "url": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "01.01 18:15",
-      "ts": 1798816556,
+      "date": "01.01 19:13",
+      "ts": 1798819992,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -140,16 +140,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "31.12 13:14",
-      "ts": 1798712040,
-      "title": "Google, eski telefonlara kuantum koruması getiriyor",
-      "url": "https://www.donanimhaber.com/google-eski-telefonlara-kuantum-korumasi-getiriyor--214877"
+      "date": "31.12 19:29",
+      "ts": 1798734540,
+      "title": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
+      "url": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "01.01 18:15",
-      "ts": 1798816556,
+      "date": "01.01 19:13",
+      "ts": 1798819992,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -171,17 +171,17 @@
     },
     {
       "source": "DonanımHaber",
-      "tag": "Advisory",
-      "date": "31.12 11:00",
-      "ts": 1798704048,
-      "title": "Durum ciddi: NSA, savunmasız şifreleme algoritmalarını açıkladı",
-      "url": "https://www.donanimhaber.com/durum-ciddi-nsa-savunmasiz-sifreleme-algoritmalarini-acikladi--214870"
+      "tag": "Siber Güvenlik",
+      "date": "31.12 13:14",
+      "ts": 1798712040,
+      "title": "Google, eski telefonlara kuantum koruması getiriyor",
+      "url": "https://www.donanimhaber.com/google-eski-telefonlara-kuantum-korumasi-getiriyor--214877"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "01.01 18:15",
-      "ts": 1798816556,
+      "date": "01.01 19:13",
+      "ts": 1798819992,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -202,10 +202,18 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hY1M3TzdlVEZscTBxcTRQel90N3Z2OXRKa3l0UGtnWWRsaENsTl9Td3huLUc0cTVYRUp0YU1JMDRTNkg2a0ZpOElwa2sxQXExUFZwci1ZTzZ1bFdkcGJ5dnNTcUplRldUMUZQSXVWNmRxR21SWXpOcmc0bDNpWU3SAYQBQVVfeXFMTXhhd1RNcmN4ZVYybm9KU05GbEs4RmtlRWtrMk1YdXgyMlJnRHptOGpGajczaDYyWUlVSnlKVUJSTXNTYXlFTFZsOUcwN3RPZEJSbXotcWJDX2NicUxTeXF2bkNYeE9TRFlSaEpWUTRGbzB2a0d4YnBUZlFab0gxVXpuZ2o4?oc=5"
     },
     {
+      "source": "DonanımHaber",
+      "tag": "Advisory",
+      "date": "31.12 11:00",
+      "ts": 1798704048,
+      "title": "Durum ciddi: NSA, savunmasız şifreleme algoritmalarını açıkladı",
+      "url": "https://www.donanimhaber.com/durum-ciddi-nsa-savunmasiz-sifreleme-algoritmalarini-acikladi--214870"
+    },
+    {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "01.01 18:15",
-      "ts": 1798816556,
+      "date": "01.01 19:13",
+      "ts": 1798819992,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -1156,7 +1164,7 @@
       "Google Haberler TR": 16,
       "Webtekno": 0,
       "ShiftDelete": 1,
-      "DonanımHaber": 5,
+      "DonanımHaber": 6,
       "Mynet": 6
     },
     "en": {
