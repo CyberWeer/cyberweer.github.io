@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027 04:56",
+  "updated_at": "01.01.2027 05:47",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -44,8 +44,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "01.01 04:57",
-      "ts": 1798768620,
+      "date": "01.01 05:47",
+      "ts": 1798771635,
       "title": "ABD'nin Virginia eyaletinde siber saldırılar nedeniyle OHAL ilan edildi",
       "url": "https://www.mynet.com/haber/abd-nin-virginia-eyaletinde-siber-saldirilar-nedeniyle-ohal-ilan-edildi-110107327379"
     },
@@ -92,8 +92,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "01.01 04:57",
-      "ts": 1798768620,
+      "date": "01.01 05:47",
+      "ts": 1798771635,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -124,8 +124,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "01.01 04:57",
-      "ts": 1798768620,
+      "date": "01.01 05:47",
+      "ts": 1798771635,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -156,8 +156,8 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "01.01 04:57",
-      "ts": 1798768620,
+      "date": "01.01 05:47",
+      "ts": 1798771635,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -188,8 +188,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "01.01 04:57",
-      "ts": 1798768620,
+      "date": "01.01 05:47",
+      "ts": 1798771635,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -212,8 +212,8 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "01.01 04:57",
-      "ts": 1798768620,
+      "date": "01.01 05:47",
+      "ts": 1798771635,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -341,11 +341,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "31.12 18:17",
-      "ts": 1798730246,
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+      "tag": "Ransomware",
+      "date": "01.01 05:03",
+      "ts": 1798769006,
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
     },
     {
       "source": "BleepingComputer",
@@ -478,10 +478,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "31.12 11:48",
-      "ts": 1798706915,
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+      "date": "31.12 18:17",
+      "ts": 1798730246,
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
     },
     {
       "source": "BleepingComputer",
@@ -605,11 +605,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Advisory",
-      "date": "31.12 05:17",
-      "ts": 1798683470,
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      "tag": "Zero-Day / CVE",
+      "date": "31.12 11:48",
+      "ts": 1798706915,
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
     },
     {
       "source": "BleepingComputer",
@@ -717,11 +717,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "30.12 18:18",
-      "ts": 1798643938,
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      "tag": "Advisory",
+      "date": "31.12 05:17",
+      "ts": 1798683470,
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
     },
     {
       "source": "BleepingComputer",
@@ -806,10 +806,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "30.12 18:07",
-      "ts": 1798643246,
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+      "date": "30.12 18:18",
+      "ts": 1798643938,
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
     },
     {
       "source": "BleepingComputer",
@@ -869,11 +869,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Phishing / IAM",
-      "date": "30.12 14:42",
-      "ts": 1798630968,
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+      "tag": "Zero-Day / CVE",
+      "date": "30.12 18:07",
+      "ts": 1798643246,
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
     },
     {
       "source": "BleepingComputer",
@@ -933,11 +933,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "30.12 08:18",
-      "ts": 1798607925,
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+      "tag": "Phishing / IAM",
+      "date": "30.12 14:42",
+      "ts": 1798630968,
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
     },
     {
       "source": "BleepingComputer",
@@ -982,10 +982,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 19:11",
-      "ts": 1798560708,
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      "date": "30.12 08:18",
+      "ts": 1798607925,
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
     },
     {
       "source": "BleepingComputer",
@@ -1030,10 +1030,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 15:46",
-      "ts": 1798548399,
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      "date": "29.12 19:11",
+      "ts": 1798560708,
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
     },
     {
       "source": "Dark Reading",
@@ -1062,10 +1062,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 15:31",
-      "ts": 1798547475,
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+      "date": "29.12 15:46",
+      "ts": 1798548399,
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
     },
     {
       "source": "Dark Reading",
@@ -1085,11 +1085,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Advisory",
-      "date": "29.12 15:03",
-      "ts": 1798545785,
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 15:31",
+      "ts": 1798547475,
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
     },
     {
       "source": "Dark Reading",
@@ -1109,11 +1109,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Zero-Day / CVE",
-      "date": "29.12 10:50",
-      "ts": 1798530625,
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      "tag": "Advisory",
+      "date": "29.12 15:03",
+      "ts": 1798545785,
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
     },
     {
       "source": "Dark Reading",
@@ -1134,10 +1134,10 @@
     {
       "source": "The Hacker News",
       "tag": "Zero-Day / CVE",
-      "date": "29.12 07:18",
-      "ts": 1798517884,
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+      "date": "29.12 10:50",
+      "ts": 1798530625,
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
     },
     {
       "source": "Dark Reading",
@@ -1149,11 +1149,11 @@
     },
     {
       "source": "The Hacker News",
-      "tag": "Veri İhlali",
-      "date": "29.12 07:07",
-      "ts": 1798517264,
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 07:18",
+      "ts": 1798517884,
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
     },
     {
       "source": "Dark Reading",
