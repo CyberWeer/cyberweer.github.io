@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 08:33",
+  "updated_at": "02.01.2027 09:37",
   "tr": [
     {
       "id": "Za7CbWkS9WM",
@@ -31,6 +31,42 @@
   ],
   "en": [
     {
+      "id": "bjT93NoS_ZA",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "OSINT Capture the Flag!",
+      "date": "17.12 22:07",
+      "ts": 1797534420,
+      "url": "https://youtu.be/bjT93NoS_ZA"
+    },
+    {
+      "id": "UOmlck8Q148",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "AI Copilot is Leaking Data",
+      "date": "16.12 17:00",
+      "ts": 1797429639,
+      "url": "https://youtu.be/UOmlck8Q148"
+    },
+    {
+      "id": "uOl963VB3oA",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "This Malware Hides Inside a Google DNS Lookup",
+      "date": "11.12 17:00",
+      "ts": 1796997622,
+      "url": "https://youtu.be/uOl963VB3oA"
+    },
+    {
+      "id": "c9PXZNY2zQ8",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+      "date": "08.12 09:34",
+      "ts": 1796711676,
+      "url": "https://youtu.be/c9PXZNY2zQ8"
+    },
+    {
       "id": "inWWhr5tnEA",
       "lang": "en",
       "channel": "NetworkChuck",
@@ -42,6 +78,24 @@
   ],
   "items": [
     {
+      "id": "bjT93NoS_ZA",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "OSINT Capture the Flag!",
+      "date": "17.12 22:07",
+      "ts": 1797534420,
+      "url": "https://youtu.be/bjT93NoS_ZA"
+    },
+    {
+      "id": "UOmlck8Q148",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "AI Copilot is Leaking Data",
+      "date": "16.12 17:00",
+      "ts": 1797429639,
+      "url": "https://youtu.be/UOmlck8Q148"
+    },
+    {
       "id": "Za7CbWkS9WM",
       "lang": "tr",
       "channel": "Bebar Bilim",
@@ -49,6 +103,24 @@
       "date": "13.12 00:00",
       "ts": 1797110400,
       "url": "https://youtu.be/Za7CbWkS9WM"
+    },
+    {
+      "id": "uOl963VB3oA",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "This Malware Hides Inside a Google DNS Lookup",
+      "date": "11.12 17:00",
+      "ts": 1796997622,
+      "url": "https://youtu.be/uOl963VB3oA"
+    },
+    {
+      "id": "c9PXZNY2zQ8",
+      "lang": "en",
+      "channel": "John Hammond",
+      "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+      "date": "08.12 09:34",
+      "ts": 1796711676,
+      "url": "https://youtu.be/c9PXZNY2zQ8"
     },
     {
       "id": "Q3Q526CvRUg",
@@ -81,11 +153,11 @@
   "stats": {
     "kept": {
       "tr": 0,
-      "en": 0
+      "en": 4
     },
     "dropped": {
       "tr": 0,
-      "en": 0
+      "en": 11
     }
   }
 }
