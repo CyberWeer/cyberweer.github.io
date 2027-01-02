@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 04:47",
+  "updated_at": "02.01.2027 05:38",
   "tr": [
     {
       "id": "Za7CbWkS9WM",
@@ -49,24 +49,6 @@
       "url": "https://youtu.be/UOmlck8Q148"
     },
     {
-      "id": "xYiE5qLtfp0",
-      "lang": "en",
-      "channel": "David Bombal",
-      "title": "This GitHub Bug Report Hid a Secret Message for an AI Agent",
-      "date": "13.12 18:00",
-      "ts": 1797174014,
-      "url": "https://youtu.be/xYiE5qLtfp0"
-    },
-    {
-      "id": "cY_L4BWX0P0",
-      "lang": "en",
-      "channel": "David Bombal",
-      "title": "AI Turns Stolen AWS Access Into a C2 Channel. Here's How",
-      "date": "11.12 18:00",
-      "ts": 1797001227,
-      "url": "https://youtu.be/cY_L4BWX0P0"
-    },
-    {
       "id": "uOl963VB3oA",
       "lang": "en",
       "channel": "John Hammond",
@@ -92,24 +74,6 @@
       "date": "07.12 20:30",
       "ts": 1796664613,
       "url": "https://youtu.be/Qsh7MimQoVs"
-    },
-    {
-      "id": "-NpQm8EsyDE",
-      "lang": "en",
-      "channel": "David Bombal",
-      "title": "Stop Giving AI Agents Full Access to Your PC",
-      "date": "06.12 18:00",
-      "ts": 1796569210,
-      "url": "https://youtu.be/-NpQm8EsyDE"
-    },
-    {
-      "id": "lOqIh3iZy6U",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "Docker made a VM?? (Docker Sandboxes)",
-      "date": "06.12 02:16",
-      "ts": 1796512569,
-      "url": "https://youtu.be/lOqIh3iZy6U"
     },
     {
       "id": "inWWhr5tnEA",
@@ -141,15 +105,6 @@
       "url": "https://youtu.be/UOmlck8Q148"
     },
     {
-      "id": "xYiE5qLtfp0",
-      "lang": "en",
-      "channel": "David Bombal",
-      "title": "This GitHub Bug Report Hid a Secret Message for an AI Agent",
-      "date": "13.12 18:00",
-      "ts": 1797174014,
-      "url": "https://youtu.be/xYiE5qLtfp0"
-    },
-    {
       "id": "Za7CbWkS9WM",
       "lang": "tr",
       "channel": "Bebar Bilim",
@@ -157,15 +112,6 @@
       "date": "13.12 00:00",
       "ts": 1797110400,
       "url": "https://youtu.be/Za7CbWkS9WM"
-    },
-    {
-      "id": "cY_L4BWX0P0",
-      "lang": "en",
-      "channel": "David Bombal",
-      "title": "AI Turns Stolen AWS Access Into a C2 Channel. Here's How",
-      "date": "11.12 18:00",
-      "ts": 1797001227,
-      "url": "https://youtu.be/cY_L4BWX0P0"
     },
     {
       "id": "uOl963VB3oA",
@@ -193,24 +139,6 @@
       "date": "07.12 20:30",
       "ts": 1796664613,
       "url": "https://youtu.be/Qsh7MimQoVs"
-    },
-    {
-      "id": "-NpQm8EsyDE",
-      "lang": "en",
-      "channel": "David Bombal",
-      "title": "Stop Giving AI Agents Full Access to Your PC",
-      "date": "06.12 18:00",
-      "ts": 1796569210,
-      "url": "https://youtu.be/-NpQm8EsyDE"
-    },
-    {
-      "id": "lOqIh3iZy6U",
-      "lang": "en",
-      "channel": "NetworkChuck",
-      "title": "Docker made a VM?? (Docker Sandboxes)",
-      "date": "06.12 02:16",
-      "ts": 1796512569,
-      "url": "https://youtu.be/lOqIh3iZy6U"
     },
     {
       "id": "Q3Q526CvRUg",
@@ -242,12 +170,12 @@
   ],
   "stats": {
     "kept": {
-      "tr": 4,
-      "en": 21
+      "tr": 0,
+      "en": 12
     },
     "dropped": {
-      "tr": 26,
-      "en": 54
+      "tr": 15,
+      "en": 33
     }
   }
 }
