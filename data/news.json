@@ -1,13 +1,13 @@
 {
-  "updated_at": "02.01.2027 07:38",
+  "updated_at": "02.01.2027 08:33",
   "tr": [
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "01.01 17:13",
-      "ts": 1798812815,
-      "title": "1 Ocak Zafiyet Günlüğü: iOS’un 27 sömürü kodu 14 saat sonra kullandı",
-      "url": "https://siberbulten.com/teknik/aciklik/1-ocak-zafiyet-gunlugu-iosun-27-somuru-kodu-14-saat-sonra-kullandi/"
+      "tag": "Ransomware",
+      "date": "02.01 08:00",
+      "ts": 1798866000,
+      "title": "Fiba Holding’i fidye yazılım şoku",
+      "url": "https://siberbulten.com/sektorel/trky/qilin-fiba-holdingi-kurban-listesine-koydu/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -44,18 +44,18 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 07:38",
-      "ts": 1798864712,
+      "date": "02.01 08:33",
+      "ts": 1798868023,
       "title": "ABD'nin Virginia eyaletinde siber saldırılar nedeniyle OHAL ilan edildi",
       "url": "https://www.mynet.com/haber/abd-nin-virginia-eyaletinde-siber-saldirilar-nedeniyle-ohal-ilan-edildi-110107327379"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "01.01 08:22",
-      "ts": 1798780920,
-      "title": "Türk sağlık sektörüne kritik saldırı: Hastane yazılımı geliştiren şirket vuruldu",
-      "url": "https://siberbulten.com/sektorel/trky/turk-saglik-sektorune-kritik-saldiri-hastane-yazilimi-gelistiren-sirket-vuruldu/"
+      "tag": "Zero-Day / CVE",
+      "date": "01.01 17:13",
+      "ts": 1798812815,
+      "title": "1 Ocak Zafiyet Günlüğü: iOS’un 27 sömürü kodu 14 saat sonra kullandı",
+      "url": "https://siberbulten.com/teknik/aciklik/1-ocak-zafiyet-gunlugu-iosun-27-somuru-kodu-14-saat-sonra-kullandi/"
     },
     {
       "source": "Invezz",
@@ -84,18 +84,18 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "02.01 07:38",
-      "ts": 1798864712,
+      "date": "02.01 08:33",
+      "ts": 1798868023,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "31.12 14:00",
-      "ts": 1798714829,
-      "title": "31 Aralık Zafiyet Günlüğü: Saldırgan NetScaler cihazlarından sekiz saniyede 94 oturum aldı",
-      "url": "https://siberbulten.com/teknik/aciklik/31-aralik-zafiyet-gunlugu-saldirgan-netscaler-cihazlarindan-sekiz-saniyede-94-oturum-aldi/"
+      "tag": "Ransomware",
+      "date": "01.01 08:22",
+      "ts": 1798780920,
+      "title": "Türk sağlık sektörüne kritik saldırı: Hastane yazılımı geliştiren şirket vuruldu",
+      "url": "https://siberbulten.com/sektorel/trky/turk-saglik-sektorune-kritik-saldiri-hastane-yazilimi-gelistiren-sirket-vuruldu/"
     },
     {
       "source": "NuvemMag",
@@ -124,18 +124,18 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 07:38",
-      "ts": 1798864712,
+      "date": "02.01 08:33",
+      "ts": 1798868023,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Malware / APT",
-      "date": "31.12 07:04",
-      "ts": 1798689840,
-      "title": "Pentagon’dan kritik adım: Siber operasyonlar için özel şirketlere görev verecek",
-      "url": "https://siberbulten.com/uluslararasi-iliskiler/abd/pentagondan-kritik-adim-siber-operasyonlar-icin-ozel-sirketlere-gorev-verecek/"
+      "tag": "Zero-Day / CVE",
+      "date": "31.12 14:00",
+      "ts": 1798714829,
+      "title": "31 Aralık Zafiyet Günlüğü: Saldırgan NetScaler cihazlarından sekiz saniyede 94 oturum aldı",
+      "url": "https://siberbulten.com/teknik/aciklik/31-aralik-zafiyet-gunlugu-saldirgan-netscaler-cihazlarindan-sekiz-saniyede-94-oturum-aldi/"
     },
     {
       "source": "ShiftDelete.Net",
@@ -156,18 +156,18 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "02.01 07:38",
-      "ts": 1798864712,
+      "date": "02.01 08:33",
+      "ts": 1798868023,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "30.12 14:10",
-      "ts": 1798629027,
-      "title": "30 Aralık Zafiyet Günlüğü: Web standartları kuruluşu W3C’ye sızmada kullanılan açık KEV’e girdi",
-      "url": "https://siberbulten.com/teknik/aciklik/30-aralik-zafiyet-gunlugu-web-standartlari-kurulusu-w3cye-sizmada-kullanilan-acik-keve-girdi/"
+      "tag": "Malware / APT",
+      "date": "31.12 07:04",
+      "ts": 1798689840,
+      "title": "Pentagon’dan kritik adım: Siber operasyonlar için özel şirketlere görev verecek",
+      "url": "https://siberbulten.com/uluslararasi-iliskiler/abd/pentagondan-kritik-adim-siber-operasyonlar-icin-ozel-sirketlere-gorev-verecek/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -188,18 +188,18 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 07:38",
-      "ts": 1798864712,
+      "date": "02.01 08:33",
+      "ts": 1798868023,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Malware / APT",
-      "date": "30.12 08:56",
-      "ts": 1798610160,
-      "title": "Artex ve NemesIIS’in son kurbanı ABD Adalet Bakanlığı: Kolluk kuvvetlerinin bilgisi çalındı",
-      "url": "https://siberbulten.com/uluslararasi-iliskiler/abd/artex-ve-nemesiisin-son-kurbani-abd-adalet-bakanligi-kolluk-kuvvetlerinin-bilgisi-calindi/"
+      "tag": "Zero-Day / CVE",
+      "date": "30.12 14:10",
+      "ts": 1798629027,
+      "title": "30 Aralık Zafiyet Günlüğü: Web standartları kuruluşu W3C’ye sızmada kullanılan açık KEV’e girdi",
+      "url": "https://siberbulten.com/teknik/aciklik/30-aralik-zafiyet-gunlugu-web-standartlari-kurulusu-w3cye-sizmada-kullanilan-acik-keve-girdi/"
     },
     {
       "source": "Andırın Postası",
@@ -212,18 +212,18 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 07:38",
-      "ts": 1798864712,
+      "date": "02.01 08:33",
+      "ts": 1798868023,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "29.12 11:47",
-      "ts": 1798534038,
-      "title": "29 Aralık Zafiyet Günlüğü: HaloPSA’daki sıfırıncı gün açığı sahada sömürülüyor",
-      "url": "https://siberbulten.com/teknik/aciklik/29-aralik-zafiyet-gunlugu-halopsadaki-sifirinci-gun-acigi-sahada-somuruluyor/"
+      "tag": "Malware / APT",
+      "date": "30.12 08:56",
+      "ts": 1798610160,
+      "title": "Artex ve NemesIIS’in son kurbanı ABD Adalet Bakanlığı: Kolluk kuvvetlerinin bilgisi çalındı",
+      "url": "https://siberbulten.com/uluslararasi-iliskiler/abd/artex-ve-nemesiisin-son-kurbani-abd-adalet-bakanligi-kolluk-kuvvetlerinin-bilgisi-calindi/"
     },
     {
       "source": "Meteora Web",
@@ -235,11 +235,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Siber Güvenlik",
-      "date": "29.12 09:18",
-      "ts": 1798525080,
-      "title": "Dikkat: Ceza öderken, kart bilgilerinizi çaldırmayın!",
-      "url": "https://siberbulten.com/siber-saldirilar-2/dikkat-ceza-oderken-kart-bilgilerinizi-caldirmayin/"
+      "tag": "Zero-Day / CVE",
+      "date": "29.12 11:47",
+      "ts": 1798534038,
+      "title": "29 Aralık Zafiyet Günlüğü: HaloPSA’daki sıfırıncı gün açığı sahada sömürülüyor",
+      "url": "https://siberbulten.com/teknik/aciklik/29-aralik-zafiyet-gunlugu-halopsadaki-sifirinci-gun-acigi-sahada-somuruluyor/"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -252,10 +252,10 @@
     {
       "source": "Siber Bülten",
       "tag": "Siber Güvenlik",
-      "date": "28.12 17:52",
-      "ts": 1798469520,
-      "title": "Türkiye’nin siber güvenlik fotoğrafı: İki kurumdan biri kendini olduğundan daha hazır sanıyor",
-      "url": "https://siberbulten.com/sektorel/trky/turkiyenin-siber-guvenlik-fotografi-iki-kurumdan-biri-kendini-oldugundan-daha-hazir-saniyor/"
+      "date": "29.12 09:18",
+      "ts": 1798525080,
+      "title": "Dikkat: Ceza öderken, kart bilgilerinizi çaldırmayın!",
+      "url": "https://siberbulten.com/siber-saldirilar-2/dikkat-ceza-oderken-kart-bilgilerinizi-caldirmayin/"
     },
     {
       "source": "Bugün Kıbrıs",
@@ -267,11 +267,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "28.12 10:14",
-      "ts": 1798442088,
-      "title": "28 Aralık Zafiyet Günlüğü: Vim’de açılan metin dosyası komut çalıştırabiliyor",
-      "url": "https://siberbulten.com/teknik/aciklik/28-aralik-zafiyet-gunlugu-vimde-acilan-metin-dosyasi-komut-calistirabiliyor/"
+      "tag": "Siber Güvenlik",
+      "date": "28.12 17:52",
+      "ts": 1798469520,
+      "title": "Türkiye’nin siber güvenlik fotoğrafı: İki kurumdan biri kendini olduğundan daha hazır sanıyor",
+      "url": "https://siberbulten.com/sektorel/trky/turkiyenin-siber-guvenlik-fotografi-iki-kurumdan-biri-kendini-oldugundan-daha-hazir-saniyor/"
     },
     {
       "source": "British Yaşam TV",
@@ -283,11 +283,11 @@
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "28.12 08:50",
-      "ts": 1798437000,
-      "title": "Fidye yazılım çetesi, Rusya’nın taşeronu mu oldu?",
-      "url": "https://siberbulten.com/siber-saldirilar-2/fidye-yazilim-cetesi-rusyanin-taseronu-mu-oldu/"
+      "tag": "Zero-Day / CVE",
+      "date": "28.12 10:14",
+      "ts": 1798442088,
+      "title": "28 Aralık Zafiyet Günlüğü: Vim’de açılan metin dosyası komut çalıştırabiliyor",
+      "url": "https://siberbulten.com/teknik/aciklik/28-aralik-zafiyet-gunlugu-vimde-acilan-metin-dosyasi-komut-calistirabiliyor/"
     },
     {
       "source": "Canlı Gaste",
@@ -300,10 +300,10 @@
     {
       "source": "Siber Bülten",
       "tag": "Ransomware",
-      "date": "27.12 17:29",
-      "ts": 1798381742,
-      "title": "Film gibi haber: Ransomware grubu, Google araştırmacısının peşine kiralık katil mi taktı?",
-      "url": "https://siberbulten.com/siber-saldirilar-2/film-gibi-haber-ransomware-grubu-google-arastirmacisinin-basina-odul-mu-koydu/"
+      "date": "28.12 08:50",
+      "ts": 1798437000,
+      "title": "Fidye yazılım çetesi, Rusya’nın taşeronu mu oldu?",
+      "url": "https://siberbulten.com/siber-saldirilar-2/fidye-yazilim-cetesi-rusyanin-taseronu-mu-oldu/"
     },
     {
       "source": "Turkville",
