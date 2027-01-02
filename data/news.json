@@ -1,21 +1,21 @@
 {
-  "updated_at": "02.01.2027 19:29",
+  "updated_at": "02.01.2027 20:07",
   "tr": [
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "02.01 08:00",
-      "ts": 1798866000,
-      "title": "Fiba Holding’e fidye yazılım şoku",
-      "url": "https://siberbulten.com/sektorel/trky/qilin-fiba-holdingi-kurban-listesine-koydu/"
+      "tag": "Malware / APT",
+      "date": "02.01 18:00",
+      "ts": 1798902000,
+      "title": "AI modellerine yılbaşında kötü haber: 2 Gemini modeli çalındı, Claude son anda kurtuldu, Mistral hedefte",
+      "url": "https://siberbulten.com/uluslararasi-iliskiler/abd/ai-modellerine-yilbasinda-kotu-haber-2-gemini-modeli-calindi-claude-son-anda-kurtuldu-mistral-hedefte/"
     },
     {
       "source": "Pasquale Pillitteri",
-      "tag": "Veri İhlali",
-      "date": "01.01 13:48",
-      "ts": 1798800483,
-      "title": "Zapier veri ihlali, hangi API anahtarları hemen değiştirilmeli - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjc1MVVMZXotUm1aT2FlTEo1dUt5ZVRxVmlWRlIyWHMxTGg3aVloQXdHTXVPcFVRS2QycDBvU215VE5RX1BhdDhwaXQ0a0M4aEtjaVJLSVh6dW9yY1hydUQzaV9mb0JCYVljallHX1hyU2xCY0VIUDBzNV9sbktfNUs2cExTVEdPQ3R2ZUtKSVJjUjhwcG1neHdyM01haFZ3MS1jS0ZZMGE?oc=5"
+      "tag": "Siber Güvenlik",
+      "date": "02.01 19:47",
+      "ts": 1798908456,
+      "title": "Litvanya'da siber saldırıda 2,7 milyon kişinin verileri çalındı - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMi13SlRzZ1ZGekVuVXhCY0dMVHRzelYzdzdwUmhOY2cybVJHOGVnNV9oVXptMFhBckEwekotcnlfMUI2MmJ3emFOMjRjRWpzZFQzYm03ak5jWk5CWjJUeTRTaGZaM3lhTUNXZkc5T0xtZDZiVDc4TF95OFVWTHR0MG1PV3ZZVHV4MEw0OEM0NXJBTERfR1ZBcXRNcHk?oc=5"
     },
     {
       "source": "Almanya Haberleri | ARTI49",
@@ -44,26 +44,26 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 19:29",
-      "ts": 1798907398,
+      "date": "02.01 20:07",
+      "ts": 1798909650,
       "title": "ABD'nin Virginia eyaletinde siber saldırılar nedeniyle OHAL ilan edildi",
       "url": "https://www.mynet.com/haber/abd-nin-virginia-eyaletinde-siber-saldirilar-nedeniyle-ohal-ilan-edildi-110107327379"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Zero-Day / CVE",
-      "date": "01.01 17:13",
-      "ts": 1798812815,
-      "title": "1 Ocak Zafiyet Günlüğü: iOS’un 27 sömürü kodu 14 saat sonra kullandı",
-      "url": "https://siberbulten.com/teknik/aciklik/1-ocak-zafiyet-gunlugu-iosun-27-somuru-kodu-14-saat-sonra-kullandi/"
+      "tag": "Ransomware",
+      "date": "02.01 08:00",
+      "ts": 1798866000,
+      "title": "Fiba Holding’e fidye yazılım şoku",
+      "url": "https://siberbulten.com/sektorel/trky/qilin-fiba-holdingi-kurban-listesine-koydu/"
     },
     {
-      "source": "Invezz",
+      "source": "Pasquale Pillitteri",
       "tag": "Veri İhlali",
-      "date": "31.12 23:13",
-      "ts": 1798748004,
-      "title": "Siber güvenlik endişeleri artarken veri ihlali haberi Datadog hisselerini düşürdü - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORzZaZ0dtLUZZd1RWZExiRnN6TnNlN05xV2lxTmVwdWFFQ0JrRmdoRnM2ZjFmaUg1TnRldm44Zm5aalVQN245dzN6cjh0SkNZUENhQUhyYWtteG9vX3dJazEyRUs5WXVLWlNaenRtOHhOaUstZlhaeUF3a0lrSkJ6ZnBxZld3ZU5kbE5aUVNwaVlUTzhoLXA0X1FjYW54RG1MYUxzbFFMbXNFRE00ZTlvS2Vrdnh1a0ktb0x5QXhR?oc=5"
+      "date": "01.01 13:48",
+      "ts": 1798800483,
+      "title": "Zapier veri ihlali, hangi API anahtarları hemen değiştirilmeli - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjc1MVVMZXotUm1aT2FlTEo1dUt5ZVRxVmlWRlIyWHMxTGg3aVloQXdHTXVPcFVRS2QycDBvU215VE5RX1BhdDhwaXQ0a0M4aEtjaVJLSVh6dW9yY1hydUQzaV9mb0JCYVljallHX1hyU2xCY0VIUDBzNV9sbktfNUs2cExTVEdPQ3R2ZUtKSVJjUjhwcG1neHdyM01haFZ3MS1jS0ZZMGE?oc=5"
     },
     {
       "source": "Çevre Gazetesi",
@@ -84,26 +84,26 @@
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "02.01 19:29",
-      "ts": 1798907398,
+      "date": "02.01 20:07",
+      "ts": 1798909650,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
     {
       "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "01.01 08:22",
-      "ts": 1798780920,
-      "title": "Türk sağlık sektörüne kritik saldırı: Hastane yazılımı geliştiren şirket vuruldu",
-      "url": "https://siberbulten.com/sektorel/trky/turk-saglik-sektorune-kritik-saldiri-hastane-yazilimi-gelistiren-sirket-vuruldu/"
+      "tag": "Zero-Day / CVE",
+      "date": "01.01 17:13",
+      "ts": 1798812815,
+      "title": "1 Ocak Zafiyet Günlüğü: iOS’un 27 sömürü kodu 14 saat sonra kullandı",
+      "url": "https://siberbulten.com/teknik/aciklik/1-ocak-zafiyet-gunlugu-iosun-27-somuru-kodu-14-saat-sonra-kullandi/"
     },
     {
-      "source": "NuvemMag",
-      "tag": "Siber Güvenlik",
-      "date": "31.12 14:05",
-      "ts": 1798715157,
-      "title": "2026’nın En Büyük Siber Saldırıları ve Veri İhlalleri - NuvemMag",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSa0xqamVIcDlkazlfS3FuRjc1ZzJFZzh3R1VuUFZ1dC0zNmw0NWZBYWlfTUsyeHVqOXlaUWtXeXZ4N1ZabkVyQXdGTkhRSHhvR3pZU2V6LVNhS3pmeHJyQlR0YWlFaTAtR00tOEdQeUd0cTZXb3Vza2lTbExFZm8?oc=5"
+      "source": "Invezz",
+      "tag": "Veri İhlali",
+      "date": "31.12 23:13",
+      "ts": 1798748004,
+      "title": "Siber güvenlik endişeleri artarken veri ihlali haberi Datadog hisselerini düşürdü - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORzZaZ0dtLUZZd1RWZExiRnN6TnNlN05xV2lxTmVwdWFFQ0JrRmdoRnM2ZjFmaUg1TnRldm44Zm5aalVQN245dzN6cjh0SkNZUENhQUhyYWtteG9vX3dJazEyRUs5WXVLWlNaenRtOHhOaUstZlhaeUF3a0lrSkJ6ZnBxZld3ZU5kbE5aUVNwaVlUTzhoLXA0X1FjYW54RG1MYUxzbFFMbXNFRE00ZTlvS2Vrdnh1a0ktb0x5QXhR?oc=5"
     },
     {
       "source": "Pasquale Pillitteri",
@@ -124,10 +124,42 @@
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 19:29",
-      "ts": 1798907398,
+      "date": "02.01 20:07",
+      "ts": 1798909650,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
+    },
+    {
+      "source": "Siber Bülten",
+      "tag": "Ransomware",
+      "date": "01.01 08:22",
+      "ts": 1798780920,
+      "title": "Türk sağlık sektörüne kritik saldırı: Hastane yazılımı geliştiren şirket vuruldu",
+      "url": "https://siberbulten.com/sektorel/trky/turk-saglik-sektorune-kritik-saldiri-hastane-yazilimi-gelistiren-sirket-vuruldu/"
+    },
+    {
+      "source": "NuvemMag",
+      "tag": "Siber Güvenlik",
+      "date": "31.12 14:05",
+      "ts": 1798715157,
+      "title": "2026’nın En Büyük Siber Saldırıları ve Veri İhlalleri - NuvemMag",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSa0xqamVIcDlkazlfS3FuRjc1ZzJFZzh3R1VuUFZ1dC0zNmw0NWZBYWlfTUsyeHVqOXlaUWtXeXZ4N1ZabkVyQXdGTkhRSHhvR3pZU2V6LVNhS3pmeHJyQlR0YWlFaTAtR00tOEdQeUd0cTZXb3Vza2lTbExFZm8?oc=5"
+    },
+    {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "01.01 18:30",
+      "ts": 1798817400,
+      "title": "Avukatların kullandığı Yargı PRO hacklendiği iddia edildi: Bazı veriler ele geçirildi",
+      "url": "https://www.donanimhaber.com/yargi-pro-hacklendigi-iddia-edildi-bazi-veriler-ele-gecirildi--214916"
+    },
+    {
+      "source": "Mynet",
+      "tag": "Advisory",
+      "date": "02.01 20:07",
+      "ts": 1798909650,
+      "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
+      "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
     {
       "source": "Siber Bülten",
@@ -148,18 +180,18 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "01.01 18:30",
-      "ts": 1798817400,
-      "title": "Avukatların kullandığı Yargı PRO hacklendiği iddia edildi: Bazı veriler ele geçirildi",
-      "url": "https://www.donanimhaber.com/yargi-pro-hacklendigi-iddia-edildi-bazi-veriler-ele-gecirildi--214916"
+      "date": "31.12 23:35",
+      "ts": 1798749300,
+      "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
+      "url": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907"
     },
     {
       "source": "Mynet",
-      "tag": "Advisory",
-      "date": "02.01 19:29",
-      "ts": 1798907398,
-      "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
-      "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
+      "tag": "Siber Güvenlik",
+      "date": "02.01 20:07",
+      "ts": 1798909650,
+      "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
+      "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
     {
       "source": "Siber Bülten",
@@ -180,18 +212,18 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "31.12 23:35",
-      "ts": 1798749300,
-      "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
-      "url": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907"
+      "date": "31.12 22:49",
+      "ts": 1798746540,
+      "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+      "url": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 19:29",
-      "ts": 1798907398,
-      "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
-      "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
+      "date": "02.01 20:07",
+      "ts": 1798909650,
+      "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
+      "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
     {
       "source": "Siber Bülten",
@@ -210,22 +242,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hY1M3TzdlVEZscTBxcTRQel90N3Z2OXRKa3l0UGtnWWRsaENsTl9Td3huLUc0cTVYRUp0YU1JMDRTNkg2a0ZpOElwa2sxQXExUFZwci1ZTzZ1bFdkcGJ5dnNTcUplRldUMUZQSXVWNmRxR21SWXpOcmc0bDNpWU3SAYQBQVVfeXFMTXhhd1RNcmN4ZVYybm9KU05GbEs4RmtlRWtrMk1YdXgyMlJnRHptOGpGajczaDYyWUlVSnlKVUJSTXNTYXlFTFZsOUcwN3RPZEJSbXotcWJDX2NicUxTeXF2bkNYeE9TRFlSaEpWUTRGbzB2a0d4YnBUZlFab0gxVXpuZ2o4?oc=5"
     },
     {
-      "source": "DonanımHaber",
-      "tag": "Siber Güvenlik",
-      "date": "31.12 22:49",
-      "ts": 1798746540,
-      "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
-      "url": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905"
-    },
-    {
-      "source": "Mynet",
-      "tag": "Siber Güvenlik",
-      "date": "02.01 19:29",
-      "ts": 1798907398,
-      "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
-      "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
-    },
-    {
       "source": "Siber Bülten",
       "tag": "Malware / APT",
       "date": "30.12 08:56",
@@ -240,14 +256,6 @@
       "ts": 1798655754,
       "title": "İtalya siber saldırılar – Ekim 2026'dan bu yana 1.422 olay - Meteora Web",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2RBUngzTlQ0Nlp0LU5OaEpWbGs5bnNJRGhVQThsR2d2TGw0ZVpzYUllZFpremdtcVhWb3BrbmFuLWVPZFZ4eUtScDVMajJTUHhTOHpQeEYzODV0MXpMMlNWNENpZVhON0c5RzlUX28tVHM4aTRTYmYzd0wxa011S1dlTGlMY0E?oc=5"
-    },
-    {
-      "source": "DonanımHaber",
-      "tag": "Siber Güvenlik",
-      "date": "31.12 19:29",
-      "ts": 1798734540,
-      "title": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
-      "url": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883"
     },
     {
       "source": "Siber Bülten",
@@ -314,14 +322,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDVpSWFTWHhSRVd4SGV0VHlIWjNxVDFLWXNXYzR6eUVqdXNkcktRR2R0ZGV2RGkzdW5ZcGFlNHdXRXRONWNianB3Q1RILWRqWUpadDlncFRsaDJTVll5d0JtdkNYWTF4cjFEVktIdWtBci16RHNsc2FJeWI1TEFGU0ZIcGp3RDlRQ3BGNlNOZ210SmZLdHd0RUtka2o3M00yQURCd0ZaT2I1dXJyUlZ3UDJwYUxKcW1kSkhXT3ZIcjZqMUpEMENubWMzemhmeFJEeU8xOTBYNFhEa2xPaWc?oc=5"
     },
     {
-      "source": "Siber Bülten",
-      "tag": "Ransomware",
-      "date": "28.12 08:50",
-      "ts": 1798437000,
-      "title": "Fidye yazılım çetesi, Rusya’nın taşeronu mu oldu?",
-      "url": "https://siberbulten.com/siber-saldirilar-2/fidye-yazilim-cetesi-rusyanin-taseronu-mu-oldu/"
-    },
-    {
       "source": "Turkville",
       "tag": "Siber Güvenlik",
       "date": "29.12 00:01",
@@ -336,14 +336,6 @@
       "ts": 1798481429,
       "title": "yii2-grid'de kritik güvenlik açığı, CVE-2026-151466 için yama yok - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2lkcjlMblVmaTMzUHhFX3RYNXg5NWFXTVBzY1NoSFl3cFRPbV9lRVV2bEQtTmFuY2luWjFfQWtrY18wR0djTEFMU1hrajNNVXM4Q3RYLVZrbmYtRzFwbjFkZEVNYlU4UjZXdXprMnpzQ3J0TDVsaFBHc0EwWVVoQkRqNG5zXzFCa0xGQVQxQ29tSk1aYnc?oc=5"
-    },
-    {
-      "source": "Pasquale Pillitteri",
-      "tag": "Phishing / IAM",
-      "date": "28.12 12:10",
-      "ts": 1798449016,
-      "title": "adesso SE siber saldırıya uğradı, projelerde kullanılan Jira ve Confluence kapalı - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWhlcVdZUkxPT0daR1F1LTBfa3pDb0ZuWGM5UG1Mc0tVX0Y5Z1dyVkdZYmZtQzlMUnNYQ0VuVTFwNXNaa3RQamp5VzVocDhvTVFwV2lLSk9ncnI1QVVNdWlibDZkMTNONnYxM2JucHh5UHRqajdleVZjZGJWX0hzeU9OTW95dEk2X3hRUDlOdnE?oc=5"
     }
   ],
   "en": [
@@ -1156,7 +1148,7 @@
       "Google Haberler TR": 17,
       "Webtekno": 0,
       "ShiftDelete": 1,
-      "DonanımHaber": 7,
+      "DonanımHaber": 6,
       "Mynet": 6
     },
     "en": {
