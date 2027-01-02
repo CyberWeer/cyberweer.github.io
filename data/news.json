@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 12:28",
+  "updated_at": "02.01.2027 13:06",
   "tr": [
     {
       "source": "Siber Bülten",
@@ -36,16 +36,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "01.01 18:30",
-      "ts": 1798817400,
-      "title": "Avukatların kullandığı Yargı PRO hacklendiği iddia edildi: Bazı veriler ele geçirildi",
-      "url": "https://www.donanimhaber.com/yargi-pro-hacklendigi-iddia-edildi-bazi-veriler-ele-gecirildi--214916"
+      "date": "02.01 13:00",
+      "ts": 1798884000,
+      "title": "Yapay zekâ destekli siber saldırılar dört ayda 91 kat arttı",
+      "url": "https://www.donanimhaber.com/yapay-zek-destekli-siber-saldirilar-dort-ayda-91-kat-artti--214943"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 12:28",
-      "ts": 1798882103,
+      "date": "02.01 13:06",
+      "ts": 1798884413,
       "title": "ABD'nin Virginia eyaletinde siber saldırılar nedeniyle OHAL ilan edildi",
       "url": "https://www.mynet.com/haber/abd-nin-virginia-eyaletinde-siber-saldirilar-nedeniyle-ohal-ilan-edildi-110107327379"
     },
@@ -76,16 +76,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "31.12 23:35",
-      "ts": 1798749300,
-      "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
-      "url": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907"
+      "date": "02.01 12:30",
+      "ts": 1798882200,
+      "title": "ABD İran’a saldırdı, kripto da 2026 senaryosu mu?",
+      "url": "https://www.donanimhaber.com/bitcoin-yeni-yilda-da-dusuyor--214941"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "02.01 12:28",
-      "ts": 1798882103,
+      "date": "02.01 13:06",
+      "ts": 1798884413,
       "title": "Siber Güvenlik Başkanlığı'ndan uyarı! Ulusal ölçekte güvenlik taramaları başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanligi-ndan-uyari-ulusal-olcekte-guvenlik-taramalari-baslatildi-110107324485"
     },
@@ -116,16 +116,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "31.12 22:49",
-      "ts": 1798746540,
-      "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
-      "url": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905"
+      "date": "01.01 18:30",
+      "ts": 1798817400,
+      "title": "Avukatların kullandığı Yargı PRO hacklendiği iddia edildi: Bazı veriler ele geçirildi",
+      "url": "https://www.donanimhaber.com/yargi-pro-hacklendigi-iddia-edildi-bazi-veriler-ele-gecirildi--214916"
     },
     {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 12:28",
-      "ts": 1798882103,
+      "date": "02.01 13:06",
+      "ts": 1798884413,
       "title": "İGÜ’nün AR CHIP projesinde yapay zeka ve siber güvenlik buluşuyor",
       "url": "https://www.mynet.com/haber/igu-nun-ar-chip-projesinde-yapay-zeka-ve-siber-guvenlik-bulusuyor-110107323358"
     },
@@ -148,16 +148,16 @@
     {
       "source": "DonanımHaber",
       "tag": "Siber Güvenlik",
-      "date": "31.12 19:29",
-      "ts": 1798734540,
-      "title": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
-      "url": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883"
+      "date": "31.12 23:35",
+      "ts": 1798749300,
+      "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
+      "url": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907"
     },
     {
       "source": "Mynet",
       "tag": "Advisory",
-      "date": "02.01 12:28",
-      "ts": 1798882103,
+      "date": "02.01 13:06",
+      "ts": 1798884413,
       "title": "WhatsApp hesaplarını ele geçirip vatandaşları hedef alıyorlar! Siber Güvenlik Başkanlığı'ndan uyarı... Yapılması gerekenler tek tek anlatıldı",
       "url": "https://www.mynet.com/haber/whatsapp-hesaplarini-ele-gecirip-vatandaslari-hedef-aliyorlar-siber-guvenlik-baskanligi-ndan-uyari-yapilmasi-gerekenler-tek-tek-an-110107319928"
     },
@@ -178,10 +178,18 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMkpfNFM5NXl0QU85QUFHcG1Ib3lxRmxoaHlYb2FIRkEwNmxwRmI2SWFTOVZZaWUtMWdjTVhuNjRHQVNJZ0xWN3B0d0JFRm0xdTZIU19uenVTUXp2MWFnR3ZIM0k4dEliSzViQWtNTEo2WFBiLU5hekdZVVIzM3ZCaFNNc0lrbEE?oc=5"
     },
     {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "31.12 22:49",
+      "ts": 1798746540,
+      "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+      "url": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905"
+    },
+    {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 12:28",
-      "ts": 1798882103,
+      "date": "02.01 13:06",
+      "ts": 1798884413,
       "title": "Siber Güvenlik Kurulu, Cumhurbaşkanı Erdoğan başkanlığında toplandı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-kurulu-cumhurbaskani-erdogan-baskanliginda-toplandi-110107318795"
     },
@@ -202,10 +210,18 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hY1M3TzdlVEZscTBxcTRQel90N3Z2OXRKa3l0UGtnWWRsaENsTl9Td3huLUc0cTVYRUp0YU1JMDRTNkg2a0ZpOElwa2sxQXExUFZwci1ZTzZ1bFdkcGJ5dnNTcUplRldUMUZQSXVWNmRxR21SWXpOcmc0bDNpWU3SAYQBQVVfeXFMTXhhd1RNcmN4ZVYybm9KU05GbEs4RmtlRWtrMk1YdXgyMlJnRHptOGpGajczaDYyWUlVSnlKVUJSTXNTYXlFTFZsOUcwN3RPZEJSbXotcWJDX2NicUxTeXF2bkNYeE9TRFlSaEpWUTRGbzB2a0d4YnBUZlFab0gxVXpuZ2o4?oc=5"
     },
     {
+      "source": "DonanımHaber",
+      "tag": "Siber Güvenlik",
+      "date": "31.12 19:29",
+      "ts": 1798734540,
+      "title": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
+      "url": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883"
+    },
+    {
       "source": "Mynet",
       "tag": "Siber Güvenlik",
-      "date": "02.01 12:28",
-      "ts": 1798882103,
+      "date": "02.01 13:06",
+      "ts": 1798884413,
       "title": "Siber Güvenlik Başkanlı harekete geçti: Ulusal ölçekte tarama başlatıldı",
       "url": "https://www.mynet.com/haber/siber-guvenlik-baskanliginca-kritik-guvenlik-zafiyetlerine-karsi-ulusal-olcekte-tarama-baslatildi-110107317995"
     },
@@ -1148,7 +1164,7 @@
       "Google Haberler TR": 17,
       "Webtekno": 0,
       "ShiftDelete": 1,
-      "DonanımHaber": 4,
+      "DonanımHaber": 6,
       "Mynet": 6
     },
     "en": {
